@@ -1,0 +1,92 @@
+{
+  "weekOf": "2026-11-29",
+  "title": "Week of November 29",
+  "meals": [
+    {
+      "id": "custom-orange-chicken-broccoli-mx2c88tzk1st",
+      "custom": true,
+      "icon": "🍽",
+      "name": "Orange Chicken & Broccoli",
+      "meta": "",
+      "ings": [],
+      "steps": [],
+      "day": "Monday",
+      "label": "Meal A",
+      "date": "11/30"
+    },
+    {
+      "id": "healthy-chicken-pot-pie",
+      "icon": "🥧",
+      "name": "Healthy Chicken Pot Pie",
+      "meta": "~55 min · Oven · Serves 6",
+      "ings": [
+        "1 tbsp olive oil",
+        "8 oz cremini mushrooms, sliced",
+        "3 medium carrots, diced",
+        "3 stalks celery, diced",
+        "½ small onion, diced",
+        "1 tsp garlic powder",
+        "1 tsp salt",
+        "½ tsp black pepper",
+        "¼ cup all-purpose flour",
+        "1½ cups chicken broth (regular)",
+        "1 cup unsweetened almond milk (or low-fat milk)",
+        "1 - 1.25 pounds boneless skinless chicken thighs (or 3 cups of rotisserie)",
+        "1 cup frozen peas",
+        "½ tsp dried thyme",
+        "1 store-bought deep dish pie crust (Great Value works — use as top crust only)",
+        "1 egg, beaten (for egg wash)"
+      ],
+      "steps": [
+        "Preheat oven to 425°F. Lightly grease a 9-inch pie dish or use a cast iron skillet.",
+        "Heat olive oil in a large Dutch oven or deep skillet over medium-high. Add mushrooms and cook 8 min until browned and sweated. Add onion, carrots, celery, garlic powder, a good amount of salt, and pepper. Cook 3 more min until carrots begin to soften.",
+        "Sprinkle flour over the vegetables and stir well. Cook 2 minutes so the flour loses its raw taste.",
+        "Pour in chicken broth slowly, stirring constantly to avoid lumps. Add almond milk. Cook over medium heat, stirring regularly, until sauce thickens — about 5–6 minutes. Do not boil hard.",
+        "Stir in shredded chicken, frozen peas, pearl onions, and thyme. Taste and adjust salt. Remove from heat.",
+        "Transfer filling to your prepared pie dish (or leave in cast iron if oven-safe).",
+        "Unroll the pie crust from the package. Lay it over the top of the dish, trimming to leave about ½ inch overhang. Press edges to seal and crimp with a fork. Cut 3–4 small slits to vent steam.",
+        "Brush crust all over with beaten egg wash.",
+        "Bake 20–25 minutes until crust is deeply golden and filling is bubbling at the edges. Let rest 5–10 minutes before serving — the filling will thicken as it sits."
+      ],
+      "day": "Tuesday",
+      "note": "💡 Top-crust only keeps this lighter and the crust stays flaky (no soggy bottom). Rotisserie chicken is the easy shortcut here. The Great Value deep dish crust works perfectly as a top-only crust — just unroll it over the dish.",
+      "label": "Meal B",
+      "date": "12/1"
+    },
+    {
+      "id": "creamy-sausage-and-peppers-pasta",
+      "icon": "🍝",
+      "name": "Creamy Sausage and Peppers Pasta",
+      "meta": "40 min · Stovetop · Serves 4",
+      "ings": [
+        "8 oz uncooked pasta (bucatini recommended)",
+        "1 lb Italian sausage",
+        "1 Tbsp olive oil",
+        "½ medium onion, chopped",
+        "1 medium red bell pepper, chopped",
+        "1 medium yellow bell pepper, chopped",
+        "1 Tbsp butter",
+        "2–3 cloves garlic, minced",
+        "1 tsp flour",
+        "1 cup heavy cream",
+        "½ tsp Dijon mustard",
+        "2 cups fresh baby spinach",
+        "Salt, pepper, freshly grated Parmesan to taste"
+      ],
+      "steps": [
+        "Boil salted pasta water and cook pasta al dente per package.",
+        "Brown sausage in skillet over medium-high, breaking it up, 8–10 min. Transfer to paper towel–lined plate.",
+        "Add oil, onion, and peppers to same skillet. Cook until onion is lightly browned, 7–8 min.",
+        "Reduce to medium. Add butter and garlic; once melted, sprinkle in flour and cook 1 min.",
+        "Stir in cream and Dijon — no lumps. Sauce thickens quickly; don't overcook.",
+        "Add sausage and spinach. Splash in pasta water, drain pasta, add to skillet. Toss until spinach wilts."
+      ],
+      "day": "Wednesday",
+      "label": "Meal C",
+      "date": "12/2"
+    }
+  ],
+  "groceries": [],
+  "subhead": "3 dinners",
+  "updatedAt": 1795987056662
+}
