@@ -86,5 +86,299 @@
   "title": "Week of November 29",
   "updatedAt": 1795987073414,
   "weekOf": "2026-11-29",
-  "groceriesRequested": "2026-11-29T21:17:53.328Z"
+  "groceriesRequested": "2026-11-29T21:17:53.328Z",
+  "groceries": [
+    {
+      "icon": "🥦",
+      "label": "Produce",
+      "items": [
+        {
+          "name": "8 oz cremini mushrooms, sliced",
+          "detail": "browned and sweated into the filling",
+          "amazon": "cremini mushrooms 8 oz",
+          "from": [
+            "healthy-chicken-pot-pie"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "3 medium carrots, diced",
+          "detail": "cooked into the filling with onion and celery",
+          "amazon": "carrots",
+          "from": [
+            "healthy-chicken-pot-pie"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "3 stalks celery, diced",
+          "detail": "cooked into the filling with onion and carrots",
+          "amazon": "celery",
+          "from": [
+            "healthy-chicken-pot-pie"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 medium onion",
+          "detail": "½ diced into the pot pie filling · ½ chopped into the pasta sauce",
+          "amazon": "yellow onion",
+          "from": [
+            "healthy-chicken-pot-pie",
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        },
+        {
+          "name": "1 medium red bell pepper, chopped",
+          "detail": "sautéed into the pasta sauce",
+          "amazon": "red bell pepper",
+          "from": [
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "1 medium yellow bell pepper, chopped",
+          "detail": "sautéed into the pasta sauce",
+          "amazon": "yellow bell pepper",
+          "from": [
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "2 cups fresh baby spinach",
+          "detail": "stirred in at the end until wilted",
+          "amazon": "fresh baby spinach",
+          "from": [
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "2–3 cloves garlic, minced",
+          "detail": "cooked into the cream sauce",
+          "amazon": "garlic",
+          "from": [
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        }
+      ]
+    },
+    {
+      "icon": "🥩",
+      "label": "Protein",
+      "items": [
+        {
+          "name": "1–1.25 lbs boneless skinless chicken thighs",
+          "detail": "cooked and shredded into the filling (or swap rotisserie)",
+          "amazon": "boneless skinless chicken thighs",
+          "from": [
+            "healthy-chicken-pot-pie"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 lb Italian sausage",
+          "detail": "browned and broken up into the pasta sauce",
+          "amazon": "italian sausage",
+          "from": [
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        }
+      ]
+    },
+    {
+      "icon": "🧈",
+      "label": "Dairy & Refrigerated",
+      "items": [
+        {
+          "name": "1 cup unsweetened almond milk",
+          "detail": "stirred into the filling to make the creamy sauce",
+          "amazon": "unsweetened almond milk",
+          "from": [
+            "healthy-chicken-pot-pie"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "2 eggs",
+          "detail": "1 beaten for the egg wash on the crust",
+          "amazon": "eggs",
+          "from": [
+            "healthy-chicken-pot-pie"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 cup heavy cream",
+          "detail": "base of the pasta cream sauce",
+          "amazon": "heavy cream",
+          "from": [
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "1 tbsp butter",
+          "detail": "melted with garlic as the base of the cream sauce",
+          "amazon": "unsalted butter",
+          "from": [
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "Parmesan, freshly grated, to taste",
+          "detail": "grated over the finished pasta",
+          "amazon": "parmesan cheese wedge",
+          "from": [
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        }
+      ]
+    },
+    {
+      "icon": "🫙",
+      "label": "Pantry & Canned",
+      "items": [
+        {
+          "name": "2 tbsp olive oil",
+          "detail": "1 tbsp for sautéing the pot pie vegetables · 1 tbsp for sautéing the pasta onion and peppers",
+          "amazon": "olive oil",
+          "from": [
+            "healthy-chicken-pot-pie",
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        },
+        {
+          "name": "¼ cup + 1 tsp all-purpose flour",
+          "detail": "¼ cup stirred into the pot pie filling to thicken · 1 tsp sprinkled into the pasta cream sauce",
+          "amazon": "all purpose flour",
+          "from": [
+            "healthy-chicken-pot-pie",
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        },
+        {
+          "name": "1½ cups chicken broth",
+          "detail": "poured into the pot pie filling to make the sauce",
+          "amazon": "chicken broth",
+          "from": [
+            "healthy-chicken-pot-pie"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 cup frozen peas",
+          "detail": "stirred into the pot pie filling",
+          "amazon": "frozen peas",
+          "from": [
+            "healthy-chicken-pot-pie"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 store-bought deep dish pie crust",
+          "detail": "unrolled and laid over the filling as a top-only crust",
+          "amazon": "deep dish pie crust",
+          "from": [
+            "healthy-chicken-pot-pie"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "8 oz uncooked bucatini pasta",
+          "detail": "boiled al dente and tossed with the sauce",
+          "amazon": "bucatini pasta",
+          "from": [
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "½ tsp Dijon mustard",
+          "detail": "stirred into the cream sauce for depth",
+          "amazon": "dijon mustard",
+          "from": [
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        }
+      ]
+    },
+    {
+      "icon": "🌿",
+      "label": "Spices",
+      "items": [
+        {
+          "name": "1 tsp garlic powder",
+          "detail": "seasoned into the pot pie filling",
+          "from": [
+            "healthy-chicken-pot-pie"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "Salt and black pepper",
+          "detail": "seasoned throughout the pot pie filling · seasoned throughout the pasta",
+          "from": [
+            "healthy-chicken-pot-pie",
+            "creamy-sausage-and-peppers-pasta"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        },
+        {
+          "name": "½ tsp dried thyme",
+          "detail": "stirred into the pot pie filling",
+          "from": [
+            "healthy-chicken-pot-pie"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        }
+      ],
+      "note": "Check pantry before ordering — you likely have most of these."
+    }
+  ],
+  "groceriesFor": [
+    "healthy-chicken-pot-pie",
+    "creamy-sausage-and-peppers-pasta"
+  ],
+  "groceriesIngs": {
+    "healthy-chicken-pot-pie": "1:1mql8xqnde8",
+    "creamy-sausage-and-peppers-pasta": "1:szsl2mkjl5"
+  },
+  "groceriesAt": "2026-11-29T21:18:43.259Z",
+  "groceriesServed": "2026-11-29T21:17:53.328Z"
 }
