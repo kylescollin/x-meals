@@ -2,6 +2,338 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "3a95d1c36d6f",
+      "id": "explore-3a95d1c36d6f",
+      "url": "https://www.bonappetit.com/recipe/tortellini-in-green-brodo",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-03T11:00:00.000Z",
+      "fetched": "2026-12-03T15:21:19.057Z",
+      "name": "Tortellini in Green Brodo",
+      "image": "https://assets.bonappetit.com/photos/6aa84c86864e607472098f8d/4:3/w_3596,h_2697,c_limit/tortellini-green-brodo_RECIPE_V1_090326_6038_VOG_final.jpg",
+      "icon": "🍗",
+      "course": "dinner",
+      "tags": [
+        "Soup",
+        "Italian"
+      ],
+      "meta": "Stovetop · Serves 4",
+      "ingredients": [
+        "2 qt. low-sodium chicken or vegetable broth",
+        "5 oz. frozen peas",
+        "2 garlic cloves, smashed",
+        "5 oz. baby spinach",
+        "1 oz. Parmesan, finely grated (about ½ cup)",
+        "2 tsp. finely grated lemon zest",
+        "3 Tbsp. extra-virgin olive oil, plus more for serving",
+        "½ tsp. freshly ground pepper, plus more",
+        "¼ tsp. Diamond Crystal or Morton kosher salt, plus more",
+        "1–1¼ lb. frozen or fresh tortellini (meat or cheese)",
+        "1 Tbsp. (or more) fresh lemon juice"
+      ],
+      "steps": [
+        "Pour 2 qt. low-sodium chicken or vegetable broth into a medium heavy pot, cover, and bring to a boil. Add 5 oz. frozen peas and cook, uncovered, until bright green, about 4 minutes. Using a slotted spoon or a spider, transfer peas to a blender. Transfer 1 cup hot broth to blender. Reduce heat under pot to low and partially cover pot.",
+        "Add 2 garlic cloves, smashed, 5 oz. baby spinach, 1 oz. Parmesan, finely grated (about ½ cup), 2 tsp. finely grated lemon zest, 3 Tbsp. extra-virgin olive oil, ½ tsp. freshly ground pepper, and ¼ tsp. Diamond Crystal or Morton kosher salt to blender. Blend until smooth; taste pea purée and season with more salt if needed. Set aside.",
+        "Uncover broth, increase heat to high, and return to a simmer. Add 1–1¼ lb. frozen or fresh tortellini (meat or cheese) and cook 1 minute less than package directions. Stir in 1 Tbsp. fresh lemon juice and reserved pea purée. Cook 1 minute, then remove pot from heat. Taste brodo and season with more salt and pepper and/or add more lemon juice if needed.",
+        "Ladle tortellini and brodo into bowls; drizzle with oil and season with more pepper."
+      ],
+      "note": "",
+      "source": "https://www.bonappetit.com/recipe/tortellini-in-green-brodo",
+      "recipe": true
+    },
+    {
+      "key": "dc9c30829f7f",
+      "id": "explore-dc9c30829f7f",
+      "url": "https://www.bonappetit.com/recipe/weeknight-panang-chicken-curry",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-03T11:00:00.000Z",
+      "fetched": "2026-12-03T15:21:19.057Z",
+      "name": "Weeknight Panang Chicken Curry",
+      "image": "https://assets.bonappetit.com/photos/6aa84f65743acb43d3a83c0b/16:9/w_4798,h_2699,c_limit/coconut-chicken-panang-curry_RECIPE_V3_090326_6186_VOG_final.jpg",
+      "icon": "🍛",
+      "course": "dinner",
+      "tags": [
+        "Curry",
+        "Indian"
+      ],
+      "meta": "Stovetop · Serves 4",
+      "ingredients": [
+        "1¼ lb. skinless, boneless chicken thighs (4–5), cut into 1\" pieces",
+        "1 tsp. Diamond Crystal or ½ tsp. Morton kosher salt",
+        "¼ cup red curry paste (preferably Maesri)",
+        "2 Tbsp. natural creamy or crunchy peanut butter",
+        "2 Tbsp. vegetable oil",
+        "1 tsp. ground coriander",
+        "1 tsp. ground cumin",
+        "1 13.5-oz. can unsweetened coconut milk",
+        "1 Tbsp. (or more) fish sauce",
+        "1 Tbsp. (or more) fresh lime juice",
+        "1 Tbsp. (or more) light or dark brown sugar",
+        "Thai or sweet basil leaves, thinly sliced Fresno chile, steamed white rice, and sliced cucumbers (for serving)"
+      ],
+      "steps": [
+        "Toss 1¼ lb. skinless, boneless chicken thighs (4–5), cut into 1\" pieces, with 1 tsp. Diamond Crystal or ½ tsp. Morton kosher salt in a medium bowl to coat and set aside.",
+        "Stir ¼ cup red curry paste, 2 Tbsp. natural creamy or crunchy peanut butter, 2 Tbsp. vegetable oil, 1 tsp. ground coriander, and 1 tsp. ground cumin in a cold medium Dutch oven or a large straight-sided skillet, preferably nonstick, until a smooth paste forms.",
+        "Set pot over medium heat and cook, stirring often, until paste turns 2–3 shades darker (it should be about the color of a raisin), about 5 minutes.",
+        "Add reserved seasoned chicken and cook, stirring often, until well coated in paste and partially cooked through, about 4 minutes. Pour in one 13.5-oz.",
+        "can unsweetened coconut milk and cook, stirring occasionally, until sauce is about the consistency of heavy cream and small pools of oil appear on surface, 6–8 minutes. Remove from heat; add 1 Tbsp. fish sauce, 1 Tbsp. fresh lime juice, and 1 Tbsp. light or dark brown sugar and stir well.",
+        "Taste curry and add more fish sauce, lime juice, and/or brown sugar if needed.",
+        "Top curry with Thai or sweet basil leaves and thinly sliced Fresno chile and serve with steamed white rice and sliced cucumbers."
+      ],
+      "note": "",
+      "source": "https://www.bonappetit.com/recipe/weeknight-panang-chicken-curry",
+      "recipe": true
+    },
+    {
+      "key": "a533f34e0ce5",
+      "id": "explore-a533f34e0ce5",
+      "url": "https://www.bonappetit.com/recipe/30-minute-chorizo-chili",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-03T11:00:00.000Z",
+      "fetched": "2026-12-03T15:21:19.057Z",
+      "name": "30-Minute Chorizo Chili",
+      "image": "https://assets.bonappetit.com/photos/6aa846c67e507a05f4060bf2/16:9/w_4010,h_2255,c_limit/chicken-chorizo-chili_RECIPE_V1_090326_6077_VOG_final.jpg",
+      "icon": "🌶️",
+      "course": "dinner",
+      "tags": [
+        "Chili",
+        "American"
+      ],
+      "meta": "Serves 4",
+      "ingredients": [
+        "2 Tbsp. vegetable oil",
+        "1 lb. fresh chorizo, preferably bulk, casings removed if needed",
+        "1 large red onion, finely chopped, plus more thinly sliced for serving",
+        "5 garlic cloves, finely chopped",
+        "1 tsp. sugar",
+        "1 tsp. Diamond Crystal or ½ tsp. Morton kosher salt, plus more",
+        "½ cup double-concentrated tomato paste",
+        "2 Tbsp. chili powder",
+        "1½ cups low-sodium chicken broth, divided",
+        "1 15-oz. can red kidney beans, rinsed",
+        "Chopped avocado, cilantro leaves with tender stems, and sour cream (for serving)"
+      ],
+      "steps": [
+        "Heat 2 Tbsp. vegetable oil in a medium heavy pot over high. Cook 1 lb. fresh chorizo, preferably bulk, casings removed if needed, stirring occasionally and breaking up with a wooden spoon, until lightly browned, 5–7 minutes.",
+        "Reduce heat to medium-low and add 1 large red onion, finely chopped, 5 garlic cloves, finely chopped, 1 tsp. sugar, and 1 tsp. Diamond Crystal or ½ tsp. Morton kosher salt. Cook, stirring often, until onion is very tender and turning golden around the edges, 8–10 minutes.",
+        "Add ½ cup double-concentrated tomato paste, 2 Tbsp. chili powder, and ½ cup low-sodium chicken broth and cook, stirring often, until tomato paste has darkened and small beads of oil are forming on surface, 5–7 minutes. Add one 15-oz. can red kidney beans, rinsed, and remaining 1 cup low-sodium chicken broth and cook, stirring occasionally, until chili has thickened slightly, 10–12 minutes.",
+        "Ladle chili into bowls and top with chopped avocado, cilantro leaves with tender stems, sour cream, and thinly sliced red onion. Do Ahead: Chili (without toppings) can be made 4 days ahead. Let cool; cover and chill, or freeze airtight up to 1 month and thaw in fridge overnight before using. Reheat over medium, adding a splash or so of broth or water to loosen if needed."
+      ],
+      "note": "",
+      "source": "https://www.bonappetit.com/recipe/30-minute-chorizo-chili",
+      "recipe": true
+    },
+    {
+      "key": "dfe2d1b9af73",
+      "id": "explore-dfe2d1b9af73",
+      "url": "https://www.bonappetit.com/recipe/pumpkin-pasta-e-fagioli",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-03T11:00:00.000Z",
+      "fetched": "2026-12-03T15:21:19.057Z",
+      "name": "Pumpkin Pasta e Fagioli",
+      "image": "https://assets.bonappetit.com/photos/6aa849438daa638de06a4934/16:9/w_4237,h_2383,c_limit/pumpkin-pasta-fazool_RECIPE_V1_090326_6135_VOG_final.jpg",
+      "icon": "🍝",
+      "course": "dinner",
+      "tags": [
+        "Stew",
+        "Italian"
+      ],
+      "meta": "Stovetop · Serves 4",
+      "ingredients": [
+        "¼ cup extra-virgin olive oil",
+        "2 medium onions, finely chopped",
+        "4 garlic cloves, thinly sliced",
+        "1 tsp. Diamond Crystal or ½ tsp. Morton kosher salt, divided, plus more",
+        "½ tsp. freshly ground pepper, plus more",
+        "1 15-oz. can pumpkin purée",
+        "½ cup dry white wine",
+        "2 tsp. dried oregano",
+        "1 15-oz. can white beans (such as cannellini), rinsed",
+        "4 cups low-sodium chicken or vegetable broth",
+        "1 cup ditalini",
+        "1 Tbsp. red wine vinegar"
+      ],
+      "steps": [
+        "Heat ¼ cup extra-virgin olive oil in a medium heavy pot over medium. Add 2 medium onions, finely chopped, 4 garlic cloves, thinly sliced, and ½ tsp. Diamond Crystal or ¼ tsp. Morton kosher salt; season with freshly ground pepper. Cook, stirring often, until onions are translucent, about 5 minutes.",
+        "Add one 15-oz. can pumpkin purée, ½ cup dry white wine, 2 tsp. dried oregano, and ½ tsp. freshly ground pepper. Cook, stirring often, until wine is almost completely evaporated and moisture in purée is mostly cooked out and purée is starting to stick to pot, 6–8 minutes.",
+        "Add one 15-oz. can white beans (such as cannellini), rinsed, 4 cups low-sodium chicken or vegetable broth, ½ tsp. Diamond Crystal or ¼ tsp. Morton kosher salt, and 2½ cups water. Increase heat to high and bring to a boil. Cook until flavors have melded, 9–11 minutes.",
+        "Add 1 cup ditalini and reduce heat to medium-high. Cook, stirring often, until al dente, 5–7 minutes. Remove from heat; stir in 1 Tbsp. red wine vinegar. Season stew with more salt if needed. Ladle into bowls; season with more pepper."
+      ],
+      "note": "",
+      "source": "https://www.bonappetit.com/recipe/pumpkin-pasta-e-fagioli",
+      "recipe": true
+    },
+    {
+      "key": "d0acac8ba50d",
+      "id": "explore-d0acac8ba50d",
+      "url": "https://www.bonappetit.com/recipe/bas-best-hot-chocolate",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-02T23:44:43.000Z",
+      "fetched": "2026-12-03T15:21:19.057Z",
+      "name": "BA’s Best Homemade Hot Chocolate",
+      "image": "https://assets.bonappetit.com/photos/57accdd1f1c801a1038bc794/16:9/w_1615,h_908,c_limit/Hot-Chocolate-2-of-5.jpg",
+      "icon": "🍽️",
+      "course": "drink",
+      "tags": [],
+      "meta": "Stovetop · Serves 4",
+      "ingredients": [
+        "3 Tbsp. unsweetened cocoa powder, preferably Dutch-processed, plus more for serving",
+        "3 cups whole milk",
+        "6 oz. semisweet chocolate, preferably 60% cacao, finely chopped",
+        "3 Tbsp. demerara or granulated sugar",
+        "Lightly sweetened whipped cream (for serving)"
+      ],
+      "steps": [
+        "Bring ¾ cup water to a simmer in a medium saucepan over medium-high heat. Whisk in 3 Tbsp. unsweetened cocoa powder, preferably Dutch-processed, until no lumps remain. Add 3 cups whole milk and return to a simmer. Whisk in 6 oz. semisweet chocolate, preferably 60% cacao, finely chopped, and 3 Tbsp.",
+        "demerara or granulated sugar and cook, whisking frequently, until mixture is smooth and creamy and chocolate is melted, about 5 minutes.",
+        "Divide hot chocolate among mugs. Top with lightly sweetened whipped cream and dust with cocoa powder. Editor’s note: This hot chocolate recipe was first published in December 2015 as part of BA’s Best, our Test Kitchen’s definitive takes on iconic dishes. We’ve updated it for style and have added tips from Rick’s original development."
+      ],
+      "note": "",
+      "source": "https://www.bonappetit.com/recipe/bas-best-hot-chocolate",
+      "recipe": true
+    },
+    {
+      "key": "34f713e4f6f2",
+      "id": "explore-34f713e4f6f2",
+      "url": "https://www.skinnytaste.com/lighter-chicken-francese-83-pts/",
+      "site": "Skinnytaste",
+      "sourceId": "skinnytaste",
+      "published": "2026-12-02T18:01:54.000Z",
+      "fetched": "2026-12-03T15:21:19.057Z",
+      "name": "Chicken Francese",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2013/04/Chicken-Francese-07.jpg",
+      "icon": "🍗",
+      "course": "dinner",
+      "tags": [
+        "Skillet Dinner",
+        "Italian"
+      ],
+      "meta": "25 min · Stovetop · Serves 6",
+      "ingredients": [
+        "2 pounds boneless skinless chicken breasts ((4 large), each sliced horizontally into 3 thin cutlets)",
+        "5 tablespoons unbleached flour (all purpose or gluten-free flour)",
+        "½ cup egg whites (beaten)",
+        "1 large lemon (juice of (about 3 tbsp) or more, to taste)",
+        "½ lemon ( sliced thin)",
+        "⅓ cup light white wine (I used Matua Light Sauvignon Blanc)",
+        "15 ounces low sodium chicken broth",
+        "cooking spray",
+        "2 teaspoons kosher salt ( and fresh black pepper, to taste)",
+        "3 tablespoons fresh parsley (chopped )",
+        "1 tablespoon butter (or dairy-free butter)"
+      ],
+      "steps": [
+        "Season the chicken with salt and pepper on all sides.",
+        "Place ¼ cup of the flour in a bowl, and the beaten egg whites in another bowl.",
+        "Heat a very large non stick skillet over medium heat. When hot, spray with olive oil spray to lightly coat the bottom of the pan.",
+        "Lightly flour the chicken, shaking off any excess then dip into the egg whites, then add to the hot pan a few at a time. Saute chicken 2 to 3 minutes on each side. When cooked, transfer to a plate.",
+        "Repeat with the remaining chicken and set aside.",
+        "Once all chicken is cooked, place the chicken broth in the bowl with 1 tablespoon of flour and whisk.",
+        "Add to the pan along with the juice of the lemon, white wine, lemon slices, parsley and butter and simmer over medium heat for about 2 minutes so it reduces slightly and thickens. Turn off heat.",
+        "Return chicken to the pan to combine with the sauce.",
+        "Serve immediately."
+      ],
+      "note": "",
+      "source": "https://www.skinnytaste.com/lighter-chicken-francese-83-pts/",
+      "recipe": true
+    },
+    {
+      "key": "8d569f6515ef",
+      "id": "explore-8d569f6515ef",
+      "url": "https://www.budgetbytes.com/honey-dijon-slow-cooker-meatballs/",
+      "site": "Budget Bytes",
+      "sourceId": "budgetbytes",
+      "published": "2026-12-02T14:30:00.000Z",
+      "fetched": "2026-12-03T15:21:19.057Z",
+      "name": "Honey Dijon Slow Cooker Meatballs",
+      "image": "https://www.budgetbytes.com/wp-content/uploads/2026/01/Honey-Dijon-Slow-Cooker-Meatballs-Overhead-in-Slow-Cooker-Wide.jpg",
+      "icon": "🍗",
+      "course": "dinner",
+      "tags": [],
+      "meta": "3 hrs 20 min · Slow cooker · Serves 4",
+      "ingredients": [
+        "1 lb. ground turkey",
+        "½ cup cottage cheese",
+        "½ cup panko breadcrumbs",
+        "2 Tbsp onion finely chopped,",
+        "1 Tbsp fresh parsley finely chopped,",
+        "½ tsp garlic powder",
+        "¼ tsp poultry seasoning",
+        "¾ tsp salt",
+        "½ tsp black pepper coarsely ground,",
+        "1 tsp Worcestershire sauce",
+        "¾ cup Dijon mustard",
+        "½ cup honey",
+        "¼ cup ketchup",
+        "2 tsp apple cider vinegar"
+      ],
+      "steps": [
+        "Gather and prep the ingredients.",
+        "In a medium bowl, combine ground turkey, cottage cheese, panko, onion, parsley, garlic powder, salt, pepper, poultry seasoning, and Worcestershire. Mix gently until just combined.*",
+        "Roll mixture into 1–1½ inch meatballs (about 20 total) and place on a large baking sheet or plate.**",
+        "In a small bowl, whisk together Dijon, honey, ketchup, vinegar, and pepper.***",
+        "Place meatballs in the slow cooker and pour sauce over them. Stir gently to coat.",
+        "Cover and cook on low 3–4 hours or high 2–2½ hours, until the meatballs reach an internal temperature of 165°F.",
+        "Garnish with extra parsley. Serve as an appetizer or over rice, pasta, or mashed potatoes for a full meal."
+      ],
+      "note": "",
+      "source": "https://www.budgetbytes.com/honey-dijon-slow-cooker-meatballs/",
+      "recipe": true
+    },
+    {
+      "key": "9eac25b44d13",
+      "id": "explore-9eac25b44d13",
+      "url": "https://www.themediterraneandish.com/mini-meatballs/",
+      "site": "The Mediterranean Dish",
+      "sourceId": "mediterraneandish",
+      "published": "2026-12-02T13:00:00.000Z",
+      "fetched": "2026-12-03T15:21:19.057Z",
+      "name": "Juiciest Baked Mini Meatballs with Feta and Sun-Dried Tomato",
+      "image": "https://www.themediterraneandish.com/wp-content/uploads/2026/12/TMD-Mini-Meatballs-Lead-02-Overhead.jpg",
+      "icon": "🍳",
+      "course": "dinner",
+      "tags": [
+        "Bake",
+        "Mediterranean"
+      ],
+      "meta": "45 min · Sheet pan · Serves 70",
+      "ingredients": [
+        "1 tablespoon extra virgin olive oil, plus more for the pan and brushing",
+        "2 tablespoons plain Greek yogurt",
+        "½ teaspoon chicken bouillon powder or paste (optional)",
+        "¾ cup plain panko breadcrumbs",
+        "1 medium onion, grated or pureed",
+        "2 garlic cloves, grated or pureed",
+        "2 pounds ground meat (can use turkey, chicken, or lean ground beef)",
+        "2 large eggs",
+        "1 tablespoon Italian seasoning or Greek seasoning",
+        "½ teaspoon sweet or smoked paprika",
+        "2 teaspoons kosher salt",
+        "1 teaspoon ground black pepper",
+        "1 ½ cups (7 ounces) finely crumbled feta cheese",
+        "1 cup (3 ounces) minced dry-packed sun-dried tomatoes",
+        "Romesco sauce (optional), for dipping",
+        "Zhoug sauce (optional), for dipping"
+      ],
+      "steps": [
+        "Get ready. Position racks in the upper and lower thirds of the oven. Preheat the oven to 400°F using the bake setting or, preferably, to 375°F using the convection bake or air fry setting. Line 2 rimmed baking sheets with foil and, if you like, with baking racks. Spray or brush the foil/rack with olive oil.",
+        "Make the panade. In a large bowl, combine 1 tablespoon extra virgin olive oil, yogurt, and chicken bouillon, if using. Mix well. Add breadcrumbs and stir to combine. Set aside to hydrate for 3 to 5 minutes.",
+        "Make the meatball mixture. Add the onion, garlic, meat, eggs, Italian or Greek seasoning, paprika, salt, and pepper to the bowl with the breadcrumb mixture. Using your hands, mix well until thoroughly combined. Add the feta and sun-dried tomatoes and incorporate gently until evenly distributed.",
+        "Form the meatballs. Dampen your hands with cold water, pinch off small (2 to 3 teaspoons) pieces of the mixture, and roll them into balls, setting them on the prepared baking sheets as you go. Alternatively, use a cookie scoop (0.5-ounce) or a mini (0.",
+        "3-ounce) cookie scoop to form the meatballs, then use wet hands to roll them into rounded shapes. You will end up with about 70 (0.5-ounce scoop, walnut-sized) to 120 (0.3-ounce scoop, olive-sized) meatballs, depending on how small you roll them.",
+        "Bake the meatballs. Spray or brush the meatballs with olive oil. Bake the meatballs for 10 minutes, then switch the positions of the pans. Bake another 8 to 12 minutes (larger meatballs will take slightly longer) until nicely browned on all sides and the internal temperature registers 160°F for ground beef and 165°F for ground chicken or turkey.",
+        "Broil the meatballs (optional). If using the regular bake setting, switch the oven to broil and, one pan at a time, broil the meatballs for a minute or two to brown the tops. Watch them closely as the sun-dried tomatoes are prone to burning.",
+        "Finish and serve. Serve the meatballs with toothpicks and small dishes of romesco and/or zhoug for dipping."
+      ],
+      "note": "",
+      "source": "https://www.themediterraneandish.com/mini-meatballs/",
+      "recipe": true
+    },
+    {
       "key": "dd7b7488bbb4",
       "id": "explore-dd7b7488bbb4",
       "url": "https://www.bonappetit.com/recipe/almond-croissant-crumb-cake",
@@ -69,7 +401,7 @@
       "name": "SATG Christmas Party 2026",
       "image": "https://www.recipetineats.com/tachyon/2026/12/SATG-2026-banquet-table.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "ca7efa6c7e72",
@@ -82,7 +414,7 @@
       "name": "89 Christmas Cookies Full of Sparkly Holiday Cheer",
       "image": "https://assets.bonappetit.com/photos/65564d52d30ec7f28830ef52/master/pass/20231003-1223-COOKIES-1744.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "d38628093f52",
