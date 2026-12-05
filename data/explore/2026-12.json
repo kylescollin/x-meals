@@ -2,6 +2,75 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "ad5eb9dde7a2",
+      "id": "explore-ad5eb9dde7a2",
+      "url": "https://www.budgetbytes.com/brunch-recipes/",
+      "site": "Budget Bytes",
+      "sourceId": "budgetbytes",
+      "published": "2026-12-05T14:30:00.000Z",
+      "fetched": "2026-12-05T20:58:02.362Z",
+      "name": "32 Brunch Recipes Worth Staying Home For",
+      "image": "https://www.budgetbytes.com/wp-content/uploads/2024/05/Best-Brunch-Recipes-Featured.jpg",
+      "recipe": false,
+      "tries": 1
+    },
+    {
+      "key": "404aadd5dd9e",
+      "id": "explore-404aadd5dd9e",
+      "url": "https://www.bonappetit.com/recipes/slideshow/winter-recipes",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-05T11:00:00.000Z",
+      "fetched": "2026-12-05T20:58:02.362Z",
+      "name": "41 Winter Recipes To Distract You From 4:30 Sunsets",
+      "image": "https://assets.bonappetit.com/photos/6734d80c0ee52e6076f0ab3e/master/pass/dis-beef-barley-stew-LEDE_091824_3713_VOG_final.jpg",
+      "recipe": false,
+      "tries": 1
+    },
+    {
+      "key": "c3611ee04991",
+      "id": "explore-c3611ee04991",
+      "url": "https://damndelicious.net/2026/12/04/mini-quiches/",
+      "site": "Damn Delicious",
+      "sourceId": "damndelicious",
+      "published": "2026-12-05T05:00:00.000Z",
+      "fetched": "2026-12-05T20:58:02.362Z",
+      "name": "Mini Quiches",
+      "image": "https://damndelicious.net/wp-content/uploads/2026/10/260331_DD_mini-quiches_467-768x1151.jpg",
+      "icon": "🍳",
+      "course": "breakfast",
+      "tags": [],
+      "meta": "45 min · Oven · Serves 24",
+      "ingredients": [
+        "1 (14.1-ounce) package rolled pie dough",
+        "3 large eggs",
+        "½ cup half and half",
+        "1 tablespoon all-purpose flour",
+        "1 teaspoon Dijon mustard",
+        "2 green onions finely chopped",
+        "¼ teaspoon garlic powder",
+        "Kosher salt and freshly ground black pepper to taste",
+        "½ cup finely diced ham",
+        "2 ounces finely shredded Gruyere cheese",
+        "½ cup finely chopped sautéed mushrooms",
+        "1 teaspoon fresh thyme leaves",
+        "½ cup chopped sautéed spinach",
+        "3 slices bacon cooked and crumbled"
+      ],
+      "steps": [
+        "Preheat oven to 375 degrees F. Arrange an oven rack on the lowest part of the oven. Lightly oil a mini muffin pan or coat with nonstick spray.",
+        "Unroll both pie doughs on a lightly floured surface. Cut out 24 rounds using a 2 ½-inch biscuit or cookie cutter, discarding the trimmings or rolling for another use. Place each dough round into the mini muffin pan, pressing in the bottoms and sides of each cup.",
+        "In a large bowl, whisk together eggs, half and half, flour, Dijon, green onions, garlic powder, ½ teaspoon salt and ¼ teaspoon pepper.",
+        "Choose your filling option, gently tossing the ingredients until well combined. Divide the filling mixture evenly into the muffin pan.",
+        "Top with the egg mixture and stir each cup with a toothpick or small spoon.",
+        "Place into oven and bake until the crust is golden brown around the edges, about 25-28 minutes.",
+        "Let stand 5 minutes. Serve warm or at room temperature."
+      ],
+      "note": "",
+      "source": "https://damndelicious.net/2026/12/04/mini-quiches/",
+      "recipe": true
+    },
+    {
       "key": "f489bc225f1a",
       "id": "explore-f489bc225f1a",
       "url": "https://www.skinnytaste.com/free-7-day-healthy-meal-plan-dec-7-13/",
@@ -12,7 +81,7 @@
       "name": "Free 7 Day Healthy Meal Plan (Dec 7-13)",
       "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Week_571_Dec-7-Dec-13-600x750.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "855dd52027de",
