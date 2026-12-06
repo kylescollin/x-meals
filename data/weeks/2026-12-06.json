@@ -101,5 +101,348 @@
   "title": "Week of December 6",
   "updatedAt": 1796596254424,
   "weekOf": "2026-12-06",
-  "groceriesRequested": "2026-12-06T22:30:54.323Z"
+  "groceriesRequested": "2026-12-06T22:30:54.323Z",
+  "groceries": [
+    {
+      "icon": "🥦",
+      "label": "Produce",
+      "items": [
+        {
+          "name": "1 large cucumber, diced",
+          "detail": "diced into the fresh salad",
+          "amazon": "english cucumber",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "1 pint + 1 cup cherry tomatoes",
+          "detail": "halved and tossed into the salad · halved for the bean and vegetable mix",
+          "amazon": "cherry tomatoes",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus",
+            "sweet-potato-taco-bowls"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals A+B"
+        },
+        {
+          "name": "1 red onion",
+          "detail": "half thinly sliced for the cucumber salad · half finely diced into the bean and vegetable mix",
+          "amazon": "red onion",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus",
+            "sweet-potato-taco-bowls"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals A+B"
+        },
+        {
+          "name": "1 bunch fresh parsley",
+          "detail": "¼ cup chopped into the cucumber salad · chopped for garnish",
+          "amazon": "fresh flat leaf parsley",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus",
+            "shakshuka"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals A+C"
+        },
+        {
+          "name": "1 lemon",
+          "detail": "2 Tbsp juice squeezed into the cucumber salad",
+          "amazon": "fresh lemon",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "2 large sweet potatoes, peeled and cubed",
+          "detail": "roasted on a sheet pan as the base",
+          "amazon": "sweet potatoes",
+          "from": [
+            "sweet-potato-taco-bowls"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 avocado, diced",
+          "detail": "diced into the bean and vegetable mix",
+          "amazon": "hass avocado",
+          "from": [
+            "sweet-potato-taco-bowls"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 lime",
+          "detail": "juiced into the bean and vegetable mix",
+          "amazon": "fresh lime",
+          "from": [
+            "sweet-potato-taco-bowls"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 bunch fresh cilantro",
+          "detail": "¼ cup chopped into the bean and vegetable mix · chopped for garnish",
+          "amazon": "fresh cilantro",
+          "from": [
+            "sweet-potato-taco-bowls",
+            "shakshuka"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals B+C"
+        },
+        {
+          "name": "1 medium onion, diced",
+          "detail": "sautéed as the base of the sauce",
+          "amazon": "yellow onion",
+          "from": [
+            "shakshuka"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "1 red bell pepper, seeded and diced",
+          "detail": "sautéed alongside the onion",
+          "amazon": "red bell pepper",
+          "from": [
+            "shakshuka"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "8 cloves garlic",
+          "detail": "4 cloves minced and tossed with the chicken · 4 cloves finely chopped into the sauce",
+          "amazon": "garlic bulb",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus",
+            "shakshuka"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals A+C"
+        }
+      ]
+    },
+    {
+      "icon": "🥩",
+      "label": "Protein",
+      "items": [
+        {
+          "name": "1 lb boneless skinless chicken thighs, cubed",
+          "detail": "seasoned and pan-seared as the main protein",
+          "amazon": "boneless skinless chicken thighs",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        }
+      ]
+    },
+    {
+      "icon": "🧈",
+      "label": "Dairy & Refrigerated",
+      "items": [
+        {
+          "name": "6 large eggs",
+          "detail": "cracked into wells in the tomato sauce and poached",
+          "amazon": "large eggs",
+          "from": [
+            "shakshuka"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "¼ cup crumbled feta or cotija cheese (optional)",
+          "detail": "sprinkled on top to finish",
+          "amazon": "crumbled feta cheese",
+          "from": [
+            "sweet-potato-taco-bowls"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        }
+      ]
+    },
+    {
+      "icon": "🫙",
+      "label": "Pantry & Canned",
+      "items": [
+        {
+          "name": "6 Tbsp olive oil",
+          "detail": "2 Tbsp used to coat the chicken · 2 Tbsp used to toss the sweet potatoes · 2 Tbsp used to build the sauce",
+          "amazon": "extra virgin olive oil",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus",
+            "sweet-potato-taco-bowls",
+            "shakshuka"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        },
+        {
+          "name": "1 cup hummus",
+          "detail": "scooped into each bowl to serve",
+          "amazon": "store bought hummus",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "Rice or quinoa for serving",
+          "detail": "cooked as the base of each bowl",
+          "amazon": "white rice",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "1 can (15 oz) black beans, drained and rinsed",
+          "detail": "stirred into the bean and vegetable mix",
+          "amazon": "canned black beans",
+          "from": [
+            "sweet-potato-taco-bowls"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 cup corn kernels",
+          "detail": "stirred into the bean and vegetable mix",
+          "amazon": "canned or frozen corn kernels",
+          "from": [
+            "sweet-potato-taco-bowls"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "4 small flour or corn tortillas",
+          "detail": "warmed in a dry skillet and used as the bowl base",
+          "amazon": "small flour tortillas",
+          "from": [
+            "sweet-potato-taco-bowls"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "Salsa or hot sauce, for serving",
+          "detail": "served on the side",
+          "amazon": "salsa jar mild",
+          "from": [
+            "sweet-potato-taco-bowls"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 (28 oz) can whole peeled tomatoes",
+          "detail": "poured in and broken down to form the sauce",
+          "amazon": "canned whole peeled tomatoes",
+          "from": [
+            "shakshuka"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        }
+      ]
+    },
+    {
+      "icon": "🌿",
+      "label": "Spices",
+      "items": [
+        {
+          "name": "Paprika",
+          "detail": "1 tsp rubbed on the chicken · 1 tsp tossed with the sweet potatoes · 2 tsp stirred into the sauce",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus",
+            "sweet-potato-taco-bowls",
+            "shakshuka"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        },
+        {
+          "name": "Ground cumin",
+          "detail": "1 tsp rubbed on the chicken · 1 tsp tossed with the sweet potatoes · 1 tsp stirred into the sauce",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus",
+            "sweet-potato-taco-bowls",
+            "shakshuka"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        },
+        {
+          "name": "Cayenne pepper",
+          "detail": "½ tsp rubbed on the chicken",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "Smoked paprika",
+          "detail": "1 tsp tossed with the sweet potatoes",
+          "from": [
+            "sweet-potato-taco-bowls"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "Chili powder",
+          "detail": "½ tsp tossed with the sweet potatoes · ¼ tsp stirred into the sauce",
+          "from": [
+            "sweet-potato-taco-bowls",
+            "shakshuka"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals B+C"
+        },
+        {
+          "name": "Salt and black pepper",
+          "detail": "seasoning throughout",
+          "from": [
+            "spicy-garlic-chicken-bowl-with-hummus",
+            "sweet-potato-taco-bowls",
+            "shakshuka"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        }
+      ],
+      "note": "Check pantry before ordering — you likely have most of these."
+    }
+  ],
+  "groceriesFor": [
+    "spicy-garlic-chicken-bowl-with-hummus",
+    "sweet-potato-taco-bowls",
+    "shakshuka"
+  ],
+  "groceriesIngs": {
+    "spicy-garlic-chicken-bowl-with-hummus": "1:2995h3sr6tu",
+    "sweet-potato-taco-bowls": "1:11mv0shsuse",
+    "shakshuka": "1:1242cn4pmn7"
+  },
+  "groceriesAt": "2026-12-06T22:31:37.055Z",
+  "groceriesServed": "2026-12-06T22:30:54.323Z"
 }
