@@ -1,0 +1,105 @@
+{
+  "weekOf": "2026-12-06",
+  "title": "Week of December 6",
+  "meals": [
+    {
+      "id": "spicy-garlic-chicken-bowl-with-hummus",
+      "icon": "🫕",
+      "name": "Spicy Garlic Chicken Bowl with Hummus",
+      "meta": "~20 min · Stovetop · Serves 4",
+      "ings": [
+        "1 lb boneless skinless chicken thighs, cubed",
+        "2 Tbsp olive oil",
+        "4 cloves garlic, minced",
+        "1 tsp paprika",
+        "½ tsp cayenne",
+        "1 tsp cumin",
+        "Salt and black pepper",
+        "1 cup hummus",
+        "1 large cucumber, diced",
+        "1 pint of cherry tomatoes",
+        "½ red onion, thinly sliced",
+        "¼ cup fresh parsley, chopped",
+        "2 Tbsp lemon juice",
+        "Cooked rice or quinoa for serving"
+      ],
+      "steps": [
+        "Toss chicken with oil, garlic, paprika, cayenne, cumin, salt, and pepper.",
+        "Heat skillet over medium-high; cook chicken until browned and cooked through, 8–10 min.",
+        "Combine cucumber, red onion, parsley, and lemon juice for the salad.",
+        "Divide rice or quinoa among bowls. Top with chicken, a scoop of hummus, and the cucumber salad. Serve immediately."
+      ],
+      "day": "Monday",
+      "label": "Meal A",
+      "date": "12/7"
+    },
+    {
+      "id": "sweet-potato-taco-bowls",
+      "icon": "🌮",
+      "name": "Sweet Potato Taco Bowls",
+      "meta": "45 min · Sheet pan",
+      "ings": [
+        "2 large sweet potatoes, peeled and cubed",
+        "2 tablespoons olive oil",
+        "1 teaspoon ground cumin",
+        "1 teaspoon smoked paprika",
+        "½ teaspoon chili powder",
+        "Salt and pepper to taste",
+        "1 can (15 oz) black beans, drained and rinsed",
+        "1 cup cherry tomatoes, halved",
+        "½ red onion, finely diced",
+        "1 avocado, diced",
+        "1 cup corn kernels (fresh, frozen, or canned)",
+        "Juice of 1 lime",
+        "¼ cup chopped fresh cilantro",
+        "4 small flour or corn tortillas",
+        "¼ cup crumbled feta or cotija cheese (optional)",
+        "Salsa or hot sauce, for serving"
+      ],
+      "steps": [
+        "Preheat your oven to 400°F (200°C).",
+        "In a large bowl, toss the cubed sweet potatoes with olive oil, ground cumin, smoked paprika, chili powder, salt, and pepper until they are well coated.",
+        "Spread the sweet potatoes in an even layer on a baking sheet. Roast them in the preheated oven for 20-25 minutes, or until they are tender and lightly browned, stirring halfway through cooking.",
+        "While the sweet potatoes are roasting, prepare the other components. In a medium bowl, combine the black beans, cherry tomatoes, red onion, avocado, corn, lime juice, and cilantro. Mix gently to combine and add salt and pepper to taste.",
+        "Heat the tortillas in a dry skillet over medium heat for about 30 seconds on each side or until warm and pliable.",
+        "To assemble the taco bowls, start by placing a warm tortilla in a bowl or on a plate. Add a generous scoop of the roasted sweet potatoes followed by the black bean and vegetable mixture.",
+        "If using, sprinkle some crumbled cheese on top for added flavor.",
+        "Serve with your favorite salsa or hot sauce on the side."
+      ],
+      "day": "Tuesday",
+      "label": "Meal B",
+      "date": "12/8"
+    },
+    {
+      "id": "shakshuka",
+      "icon": "🍳",
+      "name": "Shakshuka",
+      "meta": "30 min · Stovetop · Serves 6",
+      "ings": [
+        "2 Tbsp olive oil",
+        "1 medium onion, diced",
+        "1 red bell pepper, seeded and diced",
+        "4 garlic cloves, finely chopped",
+        "2 tsp paprika, 1 tsp cumin, ¼ tsp chili powder",
+        "1 (28 oz) can whole peeled tomatoes",
+        "6 large eggs",
+        "Salt and pepper",
+        "Fresh cilantro and parsley, chopped"
+      ],
+      "steps": [
+        "Heat oil in large sauté pan over medium. Cook bell pepper and onion 5 min until onion is translucent.",
+        "Add garlic and spices; cook 1 more min.",
+        "Pour in tomatoes with juice, breaking down with a spoon. Season; bring to simmer.",
+        "Make small wells; crack eggs into each. Cover and cook 5–8 min until eggs are done to your liking.",
+        "Garnish with cilantro and parsley. Serve with pita."
+      ],
+      "day": "Wednesday",
+      "note": "💡 Crumbled feta or goat cheese on top is a delicious addition. Use stainless steel — tomatoes can damage cast iron seasoning.",
+      "label": "Meal C",
+      "date": "12/9"
+    }
+  ],
+  "groceries": [],
+  "subhead": "3 dinners",
+  "updatedAt": 1796596247706
+}
