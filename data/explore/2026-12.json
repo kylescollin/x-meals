@@ -2,6 +2,74 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "90c42befb79a",
+      "id": "explore-90c42befb79a",
+      "url": "https://www.skinnytaste.com/pistachio-date-balls/",
+      "site": "Skinnytaste",
+      "sourceId": "skinnytaste",
+      "published": "2026-12-06T18:56:36.000Z",
+      "fetched": "2026-12-06T20:58:58.710Z",
+      "name": "Pistachio Date Balls",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Pistachio-Date-Balls-13.jpg",
+      "icon": "🍽️",
+      "course": "dessert",
+      "tags": [
+        "Bake",
+        "American"
+      ],
+      "meta": "35 min · Sheet pan · Serves 18",
+      "ingredients": [
+        "⅓ cup almond flour",
+        "⅓ cup unsweetened shredded coconut",
+        "1 ½ cups medjool dates (pitted (about 16 dates))",
+        "1 tablespoon honey (or maple syrup)",
+        "¼ teaspoon kosher salt",
+        "2 tablespoons walnuts (roughly chopped)",
+        "2 tablespoons slivered almonds",
+        "⅓ cup + 2 tbsp raw pistachios"
+      ],
+      "steps": [
+        "Add the almond flour and coconut to the bowl of a food processor. Pulse until the coconut is finally chopped and evenly incorporated. Add the dates and pulse until finely chopped. Add the honey and salt and process until the mixture starts to come together into a ball.",
+        "Transfer the “dough” to a mixing bowl. Add in the walnuts, almonds, and 2 tablespoons of the pistachios, roughly chopped. Knead together until everything is incorporated. Refrigerate or freeze for 15 minutes.",
+        "Wipe out the food processor bowl and add the ⅓ cup of pistachios. Process until very finely chopped. Transfer to a rimmed baking sheet.",
+        "Remove the date dough from the refrigerator/freezer. Form into balls, 1-tablespoon in size (1 ounce each). Roll in the pistachio crumbs. Store in an airtight container in the fridge for up to 1 week."
+      ],
+      "note": "",
+      "source": "https://www.skinnytaste.com/pistachio-date-balls/",
+      "recipe": true
+    },
+    {
+      "key": "02cf4a1a5f61",
+      "id": "explore-02cf4a1a5f61",
+      "url": "https://www.bonappetit.com/recipe/olive-oil-fudge",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-06T11:00:00.000Z",
+      "fetched": "2026-12-06T20:58:58.710Z",
+      "name": "3-Ingredient Olive Oil Fudge",
+      "image": "https://assets.bonappetit.com/photos/6aee2a142fc3fbbb3c82e7d6/16:9/w_3229,h_1817,c_limit/3-ingredient-fudge_RECIPE_V1_110426_5512_VOG_final.jpg",
+      "icon": "🍽️",
+      "course": "dessert",
+      "tags": [],
+      "meta": "Serves 16",
+      "ingredients": [
+        "½ cup extra-virgin olive oil, plus more for pan",
+        "1 14-oz. can sweetened condensed milk",
+        "4 cups semisweet chocolate chips",
+        "1½ tsp. Diamond Crystal or ¾ tsp. Morton kosher salt",
+        "Flaky sea salt (optional)"
+      ],
+      "steps": [
+        "Lightly coat an 8x8\" pan with extra-virgin olive oil and line with 2 overlapping strips parchment paper, leaving overhang on all sides. Open one 14-oz. can sweetened condensed milk and pour into a large microwave-safe bowl.",
+        "Mix in 4 cups semisweet chocolate chips, ½ cup extra-virgin olive oil, 1½ tsp. Diamond Crystal or ¾ tsp. Morton kosher salt, and 3 Tbsp. water. Microwave on high in 30-second bursts, stirring after each burst, until chocolate is almost completely melted, 2–3 minutes. Whisk until smooth and glossy.",
+        "Scrape into prepared pan and spread into an even layer. Chill at least 6 hours.",
+        "Just before serving, cut fudge into small pieces and sprinkle with flaky sea salt if desired. Do Ahead: Fudge (uncut and without sea salt) can be made 1 week ahead. Wrap tightly and keep chilled."
+      ],
+      "note": "",
+      "source": "https://www.bonappetit.com/recipe/olive-oil-fudge",
+      "recipe": true
+    },
+    {
       "key": "ad5eb9dde7a2",
       "id": "explore-ad5eb9dde7a2",
       "url": "https://www.budgetbytes.com/brunch-recipes/",
@@ -12,7 +80,7 @@
       "name": "32 Brunch Recipes Worth Staying Home For",
       "image": "https://www.budgetbytes.com/wp-content/uploads/2024/05/Best-Brunch-Recipes-Featured.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "404aadd5dd9e",
@@ -25,7 +93,7 @@
       "name": "41 Winter Recipes To Distract You From 4:30 Sunsets",
       "image": "https://assets.bonappetit.com/photos/6734d80c0ee52e6076f0ab3e/master/pass/dis-beef-barley-stew-LEDE_091824_3713_VOG_final.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "c3611ee04991",
@@ -81,7 +149,7 @@
       "name": "Free 7 Day Healthy Meal Plan (Dec 7-13)",
       "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Week_571_Dec-7-Dec-13-600x750.jpg",
       "recipe": false,
-      "tries": 2
+      "tries": 3
     },
     {
       "key": "855dd52027de",
