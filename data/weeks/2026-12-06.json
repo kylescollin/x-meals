@@ -1,12 +1,10 @@
 {
-  "weekOf": "2026-12-06",
-  "title": "Week of December 6",
   "meals": [
     {
-      "id": "spicy-garlic-chicken-bowl-with-hummus",
+      "date": "12/7",
+      "day": "Monday",
       "icon": "🫕",
-      "name": "Spicy Garlic Chicken Bowl with Hummus",
-      "meta": "~20 min · Stovetop · Serves 4",
+      "id": "spicy-garlic-chicken-bowl-with-hummus",
       "ings": [
         "1 lb boneless skinless chicken thighs, cubed",
         "2 Tbsp olive oil",
@@ -23,21 +21,21 @@
         "2 Tbsp lemon juice",
         "Cooked rice or quinoa for serving"
       ],
+      "label": "Meal A",
+      "meta": "~20 min · Stovetop · Serves 4",
+      "name": "Spicy Garlic Chicken Bowl with Hummus",
       "steps": [
         "Toss chicken with oil, garlic, paprika, cayenne, cumin, salt, and pepper.",
         "Heat skillet over medium-high; cook chicken until browned and cooked through, 8–10 min.",
         "Combine cucumber, red onion, parsley, and lemon juice for the salad.",
         "Divide rice or quinoa among bowls. Top with chicken, a scoop of hummus, and the cucumber salad. Serve immediately."
-      ],
-      "day": "Monday",
-      "label": "Meal A",
-      "date": "12/7"
+      ]
     },
     {
-      "id": "sweet-potato-taco-bowls",
+      "date": "12/8",
+      "day": "Tuesday",
       "icon": "🌮",
-      "name": "Sweet Potato Taco Bowls",
-      "meta": "45 min · Sheet pan",
+      "id": "sweet-potato-taco-bowls",
       "ings": [
         "2 large sweet potatoes, peeled and cubed",
         "2 tablespoons olive oil",
@@ -56,6 +54,9 @@
         "¼ cup crumbled feta or cotija cheese (optional)",
         "Salsa or hot sauce, for serving"
       ],
+      "label": "Meal B",
+      "meta": "45 min · Sheet pan",
+      "name": "Sweet Potato Taco Bowls",
       "steps": [
         "Preheat your oven to 400°F (200°C).",
         "In a large bowl, toss the cubed sweet potatoes with olive oil, ground cumin, smoked paprika, chili powder, salt, and pepper until they are well coated.",
@@ -65,16 +66,13 @@
         "To assemble the taco bowls, start by placing a warm tortilla in a bowl or on a plate. Add a generous scoop of the roasted sweet potatoes followed by the black bean and vegetable mixture.",
         "If using, sprinkle some crumbled cheese on top for added flavor.",
         "Serve with your favorite salsa or hot sauce on the side."
-      ],
-      "day": "Tuesday",
-      "label": "Meal B",
-      "date": "12/8"
+      ]
     },
     {
-      "id": "shakshuka",
+      "date": "12/9",
+      "day": "Wednesday",
       "icon": "🍳",
-      "name": "Shakshuka",
-      "meta": "30 min · Stovetop · Serves 6",
+      "id": "shakshuka",
       "ings": [
         "2 Tbsp olive oil",
         "1 medium onion, diced",
@@ -86,20 +84,22 @@
         "Salt and pepper",
         "Fresh cilantro and parsley, chopped"
       ],
+      "label": "Meal C",
+      "meta": "30 min · Stovetop · Serves 6",
+      "name": "Shakshuka",
+      "note": "💡 Crumbled feta or goat cheese on top is a delicious addition. Use stainless steel — tomatoes can damage cast iron seasoning.",
       "steps": [
         "Heat oil in large sauté pan over medium. Cook bell pepper and onion 5 min until onion is translucent.",
         "Add garlic and spices; cook 1 more min.",
         "Pour in tomatoes with juice, breaking down with a spoon. Season; bring to simmer.",
         "Make small wells; crack eggs into each. Cover and cook 5–8 min until eggs are done to your liking.",
         "Garnish with cilantro and parsley. Serve with pita."
-      ],
-      "day": "Wednesday",
-      "note": "💡 Crumbled feta or goat cheese on top is a delicious addition. Use stainless steel — tomatoes can damage cast iron seasoning.",
-      "label": "Meal C",
-      "date": "12/9"
+      ]
     }
   ],
-  "groceries": [],
   "subhead": "3 dinners",
-  "updatedAt": 1796596247706
+  "title": "Week of December 6",
+  "updatedAt": 1796596254424,
+  "weekOf": "2026-12-06",
+  "groceriesRequested": "2026-12-06T22:30:54.323Z"
 }
