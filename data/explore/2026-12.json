@@ -2,6 +2,85 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "b24dd22edd7d",
+      "id": "explore-b24dd22edd7d",
+      "url": "https://www.skinnytaste.com/date-bark/",
+      "site": "Skinnytaste",
+      "sourceId": "skinnytaste",
+      "published": "2026-12-08T14:52:25.000Z",
+      "fetched": "2026-12-08T23:49:45.259Z",
+      "name": "Date Bark",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Date-Bark-9.jpg",
+      "icon": "🍽️",
+      "course": "dessert",
+      "tags": [
+        "Bake",
+        "American"
+      ],
+      "meta": "2 hrs 20 min · Sheet pan · Serves 20",
+      "ingredients": [
+        "½ cup sugar free dark chocolate chips",
+        "1 teaspoon coconut oil",
+        "16 medjool dates (pitted)",
+        "¼ cup nut butter (I used pistachio butter, any nut butter can be used)",
+        "2 tablespoons chopped nuts (pistachios, peanuts, etc)",
+        "Flaky sea salt (for garnish)"
+      ],
+      "steps": [
+        "Add the chocolate chips and coconut oil to a microwave safe bowl. Heat in 15-second increments, stirring after each interval, until melted. Set aside.",
+        "Arrange the pitted dates on a piece of wax paper, skin side down. Spread them slightly so they are open and as close together as possible. Place a second piece of wax paper on top of the dates and use a rolling pin to roll the dates into an even sheet.",
+        "As you press the dates together they should form a cohesive layer with as few gaps as possible. Carefully remove the top piece of wax paper. If there’s any gaps you can push the edges together to fill them. Gently slide the wax paper with the date layer onto a rimmed baking sheet.",
+        "Smooth the nut butter on top of the dates, spreading to the edge. Pour the melted chocolate over the peanut butter layer and use a spoon or offset spatula to spread the chocolate into an even layer. Top with the chopped nuts, evenly dispersing them.",
+        "Sprinkle with flake salt and transfer to the freezer to set for 2 to 3 hours. Remove from the freezer and cut into squares. Serve immediately or store in the freezer until ready to eat."
+      ],
+      "note": "",
+      "source": "https://www.skinnytaste.com/date-bark/",
+      "recipe": true
+    },
+    {
+      "key": "d636a2be7767",
+      "id": "explore-d636a2be7767",
+      "url": "https://www.bonappetit.com/recipe/sheet-pan-sausage-greens-croutons",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-08T11:00:00.000Z",
+      "fetched": "2026-12-08T23:49:45.259Z",
+      "name": "Sheet-Pan Sausage, Greens, and Croutons",
+      "image": "https://assets.bonappetit.com/photos/6aee2d85097fb3d5407d6681/16:9/w_4532,h_2549,c_limit/sheet-pan-sausage-croutons-greens_RECIPE_V1_110426_5534_VOG_final.jpg",
+      "icon": "🥓",
+      "course": "dinner",
+      "tags": [
+        "Bake",
+        "Italian"
+      ],
+      "meta": "Sheet pan · Serves 4",
+      "ingredients": [
+        "1 lb. hot or sweet Italian sausage, preferably bulk, casings removed if needed",
+        "1 cup low-sodium chicken or vegetable broth",
+        "3 garlic cloves, finely grated",
+        "¼ cup plus 1 Tbsp. extra-virgin olive oil",
+        "1 tsp. dried oregano",
+        "¾ tsp. freshly ground pepper, divided",
+        "½ tsp. Diamond Crystal or Morton kosher salt, divided",
+        "1 7–8-oz. seeded or plain semolina baguette, torn or cut into 1\" pieces",
+        "1 large bunch Tuscan kale or head of escarole (about 1 lb.), ribs and stems removed if needed, leaves torn into bite-size pieces",
+        "Finely grated Parmesan and lemon wedges (for serving)"
+      ],
+      "steps": [
+        "Place a rack in middle of oven; preheat to 400°. Pinch off pieces (about 1 Tbsp.) from 1 lb. hot or sweet Italian sausage, casings removed if needed, and roll into 1\"-diameter balls. Arrange in a single layer on a rimmed baking sheet (do not line).",
+        "Pour 1 cup low-sodium chicken or vegetable broth onto baking sheet (it should surround meatballs). Bake until meatballs are nearly cooked through and some fat is released onto baking sheet, about 15 minutes.",
+        "Meanwhile, whisk together 3 garlic cloves, finely grated, ¼ cup extra-virgin olive oil, 1 tsp. dried oregano, ½ tsp. freshly ground pepper, and ¼ tsp. Diamond Crystal or Morton kosher salt in a large bowl. Add one 7–8-oz. seeded or plain semolina baguette, torn or cut into 1\" pieces, and toss until bread is saturated.",
+        "Carefully remove baking sheet from oven (there will be a lot of liquid) and turn meatballs over with tongs. Arrange bread around meatballs, using tongs to toss bread in pan juices. Reserve bowl.",
+        "Increase oven temperature to 425°. Return baking sheet to oven and bake bread and meatballs until just starting to take on color and crisp, 11–13 minutes.",
+        "Combine 1 large bunch Tuscan kale or head of escarole (about 1 lb.), ribs and stems removed, leaves torn into bite-size pieces, and remaining 1 Tbsp. extra-virgin olive oil, ¼ tsp. Diamond Crystal or Morton kosher salt, and ¼ tsp. freshly ground pepper in reserved bowl. Using your hands, toss mixture to combine, rubbing oil into greens to gently soften.",
+        "Carefully remove baking sheet from oven and add kale mixture to baking sheet. Using tongs, toss with meatballs, bread, and pan juices. Return baking sheet to oven and bake until bread is golden and crisp, meatballs are browned, and kale is softened and deep green, 14–17 minutes.",
+        "Remove baking sheet from oven and top meatball mixture with finely grated Parmesan. Serve with lemon wedges for squeezing over."
+      ],
+      "note": "",
+      "source": "https://www.bonappetit.com/recipe/sheet-pan-sausage-greens-croutons",
+      "recipe": true
+    },
+    {
       "key": "eb5f0fb03789",
       "id": "explore-eb5f0fb03789",
       "url": "https://www.themediterraneandish.com/baked-halloumi/",
