@@ -2,6 +2,137 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "eb5f0fb03789",
+      "id": "explore-eb5f0fb03789",
+      "url": "https://www.themediterraneandish.com/baked-halloumi/",
+      "site": "The Mediterranean Dish",
+      "sourceId": "mediterraneandish",
+      "published": "2026-12-07T13:00:00.000Z",
+      "fetched": "2026-12-08T02:43:31.844Z",
+      "name": "Honey-Glazed Baked Halloumi with Orange and Olives",
+      "image": "https://www.themediterraneandish.com/wp-content/uploads/2026/12/TMD-Baked-Halloumi-Leads-01-Angle.jpg",
+      "icon": "🧀",
+      "course": "side",
+      "tags": [
+        "Bake",
+        "Mediterranean"
+      ],
+      "meta": "35 min · Oven · Serves 4",
+      "ingredients": [
+        "1 navel orange",
+        "2 tablespoons extra virgin olive oil",
+        "2 tablespoons honey, plus more to serve",
+        "Freshly ground black pepper",
+        "8 ounces halloumi cheese, patted dry",
+        "½ cup pitted Castelvetrano olives, sliced into ¼-inch rounds",
+        "5 to 6 fresh thyme sprigs, plus more leaves to finish",
+        "Crusty bread, for serving"
+      ],
+      "steps": [
+        "Heat the oven. Position a rack in the middle and heat the oven to 400°F.",
+        "Prep the orange. Cut the orange in half crosswise. Very thinly slice one half into rounds, peel on. Juice the other half; you should have about 3 tablespoons of orange juice.",
+        "Make the glaze. In a small bowl, whisk together the orange juice, 2 tablespoons extra virgin olive oil, the honey, and a big pinch (about ¼ to ½ teaspoon) of black pepper.",
+        "Arrange in a baking dish. Arrange the orange slices, slightly overlapping, in an even layer in an 8-inch, broiler-safe baking dish. Set the halloumi on top in the center and scatter the olive rounds and thyme sprigs around it. Lightly score the top of the halloumi in a crisscross pattern.",
+        "Glaze and bake. Spoon the glaze (reserving 1 tablespoon for later) over the halloumi, oranges, and olives. Bake until the halloumi cheese is soft and golden and the orange slices are starting to caramelize at the edges, 20 to 25 minutes. For more color on top, broil for 1 to 2 minutes at the end (watch it closely).",
+        "Finish and serve. Drizzle the reserved glaze over the top and scatter on some fresh thyme leaves. Serve immediately, while hot, with crusty bread and a little extra honey on the side for anyone who wants more."
+      ],
+      "note": "",
+      "source": "https://www.themediterraneandish.com/baked-halloumi/",
+      "recipe": true
+    },
+    {
+      "key": "b27c1cd69348",
+      "id": "explore-b27c1cd69348",
+      "url": "https://www.wellplated.com/gingerbread-cake/",
+      "site": "Well Plated",
+      "sourceId": "wellplated",
+      "published": "2026-12-07T11:05:00.000Z",
+      "fetched": "2026-12-08T02:43:31.844Z",
+      "name": "Gingerbread Cake",
+      "image": "https://www.wellplated.com/wp-content/uploads/2026/11/Best-Gingerbread-Cake.jpg",
+      "icon": "🍳",
+      "course": "dessert",
+      "tags": [
+        "Mediterranean"
+      ],
+      "meta": "1 hr 30 min · Oven · Serves 9",
+      "ingredients": [
+        "½ cup unsalted butter 113g",
+        "2 large eggs",
+        "½ cup plain Greek yogurt",
+        "3 tablespoons milk",
+        "½ cup dark brown sugar 100g",
+        "¼ cup unsulfured molasses not blackstrap – 80g",
+        "2 teaspoons finely grated fresh ginger",
+        "1 tablespoon ground ginger",
+        "1 teaspoon ground cinnamon",
+        "⅛ teaspoon ground cloves",
+        "¾ teaspoon kosher salt",
+        "1 ½ cups all-purpose flour",
+        "1 teaspoon baking powder",
+        "½ teaspoon baking soda",
+        "4 ounces ⅓ less fat cream cheese Neufchâtel, at room temperature",
+        "3 tablespoons unsalted butter at room temperature",
+        "¾ cup powdered sugar",
+        "1 ½ teaspoons pure vanilla extract",
+        "⅛ teaspoon kosher salt"
+      ],
+      "steps": [
+        "Melt the butter in a small saucepan or in the microwave, then set it aside to cool to room temperature. Set out the eggs, yogurt, and milk and allow to come to room temperature.",
+        "Position a rack in the center of your oven and preheat to 350°F. Butter or coat an 8-inch square baking pan with nonstick spray. Line the pan with a strip of parchment paper that hangs over two of the edges like handles, then butter or spray the paper.",
+        "In a large bowl, whisk the brown sugar and eggs until slightly paler in color and foamy, about 1 minute.",
+        "Whisk in the Greek yogurt and milk until no lumps of yogurt remain.",
+        "Whisk in the molasses, fresh ginger, and melted, cooled butter until smoothly blended.",
+        "In a separate bowl, whisk together the flour, ground ginger, cinnamon, cloves, salt, baking powder, and baking soda.",
+        "Add the dry ingredients to the wet ingredients and, with a wooden spoon or rubber spatula, fold to combine until no white specks of flour remain. The batter will be lumpy.",
+        "Pour the batter into the prepared pan and smooth the top. Bake the gingerbread cake until a toothpick inserted into the center comes out mostly clean but still has crumbs clinging to it, 25 to 30 minutes (do not overbake or the cake will be dry).",
+        "Set the cake on a rack to cool in the pan for about 15 minutes. Use the parchment paper to lift the cake out of the pan and set it on the rack to cool completely before frosting.",
+        "For the frosting: In a medium bowl with an electric mixer, beat the butter and powdered sugar on medium speed until smooth and creamy, about 1 minute. Add the cream cheese, vanilla, and salt. Beat on low just until combined and smooth, about 30 seconds. Spread over the cooled cake."
+      ],
+      "note": "",
+      "source": "https://www.wellplated.com/gingerbread-cake/",
+      "recipe": true
+    },
+    {
+      "key": "cf07433dce62",
+      "id": "explore-cf07433dce62",
+      "url": "https://www.bonappetit.com/recipe/hot-pot-for-one",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-07T11:00:00.000Z",
+      "fetched": "2026-12-08T02:43:31.844Z",
+      "name": "Hot Pot for One",
+      "image": "https://assets.bonappetit.com/photos/6ae8d610a2fb2fefadc88169/16:9/w_4992,h_2808,c_limit/hot-pot-for-one_RECIPE_V1_102126_6476_VOG_final.jpg",
+      "icon": "🍜",
+      "course": "dinner",
+      "tags": [
+        "Noodles",
+        "Asian"
+      ],
+      "meta": "Stovetop · Serves 1",
+      "ingredients": [
+        "1 Tbsp. creamy peanut butter",
+        "1 Tbsp. low-sodium chicken broth or ¼ tsp. Better Than Boullion mixed with 1 Tbsp. hot water",
+        "½ tsp. soy sauce",
+        "½ 1.76-oz. square hot pot soup base (such as Hao Ren Jia)",
+        "2–4 fried tofu puffs",
+        "1 head of baby bok choy, leaves separated",
+        "Handful of Korean rice cakes or 1 nest of rice vermicelli noodles",
+        "4–8 oz. shaved meat (such as rib eye, brisket, or pork belly)",
+        "Cooked white rice (for serving; optional)"
+      ],
+      "steps": [
+        "Bring 3 cups water to a boil in a small saucepan.",
+        "Meanwhile, whisk 1 Tbsp. creamy peanut butter, 1 Tbsp. low-sodium chicken broth or ¼ tsp. Better Than Boullion mixed with 1 Tbsp. hot water, and ½ tsp. soy sauce in a small bowl, adding water as needed to thin to desired consistency, until smooth. Set dipping sauce aside.",
+        "Add one half 1.76-oz. square hot pot base to boiling water and stir to dissolve. Add 2–4 fried tofu puffs, then 1 head of baby bok choy, leaves separated. Cook until leaves are bright green and stems are starting to soften, about 2 minutes.",
+        "Add a handful of Korean rice cakes or 1 nest of rice vermicelli noodles and cook 1 minute. Add 4–8 oz. shaved meat (such as rib eye, brisket, or pork belly) and cook just until meat is cooked through, 30–60 seconds.",
+        "Transfer pot to a trivet on table and serve with cooked white rice (if using) and reserved dipping sauce."
+      ],
+      "note": "",
+      "source": "https://www.bonappetit.com/recipe/hot-pot-for-one",
+      "recipe": true
+    },
+    {
       "key": "90c42befb79a",
       "id": "explore-90c42befb79a",
       "url": "https://www.skinnytaste.com/pistachio-date-balls/",
@@ -80,7 +211,7 @@
       "name": "32 Brunch Recipes Worth Staying Home For",
       "image": "https://www.budgetbytes.com/wp-content/uploads/2024/05/Best-Brunch-Recipes-Featured.jpg",
       "recipe": false,
-      "tries": 2
+      "tries": 3
     },
     {
       "key": "404aadd5dd9e",
@@ -93,7 +224,7 @@
       "name": "41 Winter Recipes To Distract You From 4:30 Sunsets",
       "image": "https://assets.bonappetit.com/photos/6734d80c0ee52e6076f0ab3e/master/pass/dis-beef-barley-stew-LEDE_091824_3713_VOG_final.jpg",
       "recipe": false,
-      "tries": 2
+      "tries": 3
     },
     {
       "key": "c3611ee04991",
