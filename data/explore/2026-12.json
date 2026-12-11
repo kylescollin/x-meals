@@ -2,6 +2,125 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "a2469b6eaf05",
+      "id": "explore-a2469b6eaf05",
+      "url": "https://www.recipetineats.com/crispy-cheese-balls/",
+      "site": "RecipeTin Eats",
+      "sourceId": "recipetineats",
+      "published": "2026-12-11T05:00:00.000Z",
+      "fetched": "2026-12-11T06:14:23.749Z",
+      "name": "JB’s Crispy Cheese Balls",
+      "image": "https://www.recipetineats.com/tachyon/2026/12/Crispy-cheese-balls-4.jpg",
+      "icon": "🧀",
+      "course": "side",
+      "tags": [
+        "Italian"
+      ],
+      "meta": "44 min · Stovetop · Serves 12",
+      "ingredients": [
+        "Cheese – either option 1 or 2 below",
+        "3 tbsp plain flour / all-purpose flour (we use 15 ml tablespoons – Note 1) – can use gluten free flour",
+        "1 large egg (50-55g/2oz) (Note 2)",
+        "¼ tsp black pepper",
+        "3 – 3 ½ cups oil for frying – 4cm / 1.6\" depth in 16 cm / 6.5\" small saucepan (vegetable, peanut, canola)",
+        "125g (1 ¼ cups tightly packed) mozzarella cheese , shredded using box grater",
+        "50g (½ cup tightly packed) aged cheddar cheese , shredded using box grater",
+        "25g (¼ cup tightly packed) parmesan , finely grated using microplane",
+        "175g (1 ¾ cup tightly packed) shredded cheese blend (my favourite is Devondale 3 cheese blend mozzarella, Colby and parmesan)",
+        "25g (¼ cup) pre-shredded parmesan , either the sandy type (from fridge not aisle) or the finely shredded thin batons"
+      ],
+      "steps": [
+        "Mix flour, egg, pepper and cheeses, refrigerate 30 min. Roll balls, fry 2 min until deep golden.",
+        "Mix – Put the cheeses (either Option 1 or 2), flour, egg and pepper into a bowl then mix with your hands, kind of smushing the cheese to break it down a bit to make a soft sticky dough.",
+        "Refrigerate for 30 minutes – this firms it up a bit to make it easier to roll.",
+        "Roll 12 balls – Scoop and roll 1 tablespoon of the mixture into a 3cm ball using wet hands to prevent from sticking – you should get 12 balls. Roll to make the surface smooth. (See tip in Note 2 if your mixture is a bit sticky).",
+        "Heat oil to 170°C (338°F) – Heat 4 cm / 1.6\" of oil in a small 16 cm / 6.5\" saucepan over medium high heat to 170°C (338°F).",
+        "Fry 2 minutes – Place 6 balls into the oil gently – they will sink and stay on the base – spacing them apart as much as you can. Leave them undisturbed for 45 seconds to form a crust then start agitating them with a slotted spoon, separating any balls that stick (due to the cheese). Fry for 2 minutes in total until they are deep golden brown (not shorter, else inside won't melt).",
+        "Drain – Remove onto a paper towel lined plate. Then cook the 2nd batch. (See Note 4 for keeping larger batches warm)",
+        "Serve straight away, piling them into a bowl (put the freshly cooked ones underneath!). The inside is at it's melty perfection for the first couple of minutes out of the fryer, then they stay crispy and warm for a good 5 minutes. Pile them into a bowl, or see Note 5 for a more formal passed-can ape style!"
+      ],
+      "note": "",
+      "source": "https://www.recipetineats.com/crispy-cheese-balls/",
+      "recipe": true
+    },
+    {
+      "key": "5405abc7bdab",
+      "id": "explore-5405abc7bdab",
+      "url": "https://www.skinnytaste.com/slow-cooker-lemon-feta-chicken/",
+      "site": "Skinnytaste",
+      "sourceId": "skinnytaste",
+      "published": "2026-12-10T17:06:06.000Z",
+      "fetched": "2026-12-11T06:14:23.749Z",
+      "name": "Slow Cooker Lemon Feta Drumsticks",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2014/11/Slow-Cooker-Lemon-Feta-Chicken-Drumsticks-34.jpg",
+      "icon": "🍗",
+      "course": "dinner",
+      "tags": [
+        "Mediterranean"
+      ],
+      "meta": "4 hrs 10 min · Slow cooker · Serves 4",
+      "ingredients": [
+        "8 chicken drumsticks (skin removed (about 30 oz total after))",
+        "1 teaspoon kosher salt ( and fresh ground pepper)",
+        "2 teaspoons garlic powder",
+        "1 tablespoon dried oregano",
+        "1 lemon (juice of )",
+        "⅓ cup feta cheese (fresh grated from a block )"
+      ],
+      "steps": [
+        "Season chicken with salt, pepper, garlic powder, oregano, and lemon juice.",
+        "Place in the slow cooker and cook on HIGH 4 hours, or LOW 6 to 8, until chicken is no longer pink in the center near the bone.",
+        "When chicken is cooked through, sprinkle with grated feta and cover until cheese is melted."
+      ],
+      "note": "",
+      "source": "https://www.skinnytaste.com/slow-cooker-lemon-feta-chicken/",
+      "recipe": true
+    },
+    {
+      "key": "4c8c30811fb0",
+      "id": "explore-4c8c30811fb0",
+      "url": "https://www.budgetbytes.com/air-fryer-meatballs/",
+      "site": "Budget Bytes",
+      "sourceId": "budgetbytes",
+      "published": "2026-12-10T14:30:00.000Z",
+      "fetched": "2026-12-11T06:14:23.749Z",
+      "name": "Air Fryer Meatballs",
+      "image": "https://www.budgetbytes.com/wp-content/uploads/2026/12/1-Air-Fryer-Meatballs-Overhead-Wide.jpg",
+      "icon": "🍳",
+      "course": "dinner",
+      "tags": [
+        "Italian"
+      ],
+      "meta": "1 hr · Air fryer · Serves 10",
+      "ingredients": [
+        "½ cup plain breadcrumbs $0.43*",
+        "½ cup whole milk ricotta cheese",
+        "2 garlic cloves finely minced,",
+        "1 tsp onion powder",
+        "1 tsp Italian seasoning",
+        "¼ tsp black pepper coarsely ground,",
+        "½ tsp salt",
+        "2 Tbsp fresh parsley minced,",
+        "2 large eggs",
+        "⅓ cup whole milk",
+        "1 lb. ground beef $5.94**",
+        "½ lb. ground mild Italian pork sausage"
+      ],
+      "steps": [
+        "Preheat air fryer to 375°F for 4 minutes. Gather ingredients.",
+        "Combine breadcrumbs, ricotta cheese, garlic, onion powder, Italian seasoning, salt, pepper, minced fresh parsley, 2 large eggs, and whole milk in a mixing bowl.",
+        "Stir until a consistent, thick paste forms.",
+        "Add the ground beef and ground mild Italian pork sausage and gently mix with a fork until combined.",
+        "Don’t overmix (to avoid tough meatballs!) but make sure both kinds of meat are equally worked in.",
+        "Using a cookie scoop, measure a “rounded scoop” (this ended up being 1.5 Tablespoons) of meatball mix into your hand and roll it into a ball. Do this from start to finish so all the meatballs are done being shaped; it helps me keep my kitchen cleaner!",
+        "Add 10-13 meatballs to your preheated air fryer basket, giving them some room for the air to circulate so they cook evenly.",
+        "Air fry the meatballs for 10-12 minutes total, shaking each batch halfway through, until evenly browned and cooked to an internal temperature of at least 160°F."
+      ],
+      "note": "",
+      "source": "https://www.budgetbytes.com/air-fryer-meatballs/",
+      "recipe": true
+    },
+    {
       "key": "1878a1a0f945",
       "id": "explore-1878a1a0f945",
       "url": "https://www.skinnytaste.com/instant-pot-lentils/",
@@ -191,7 +310,7 @@
       "name": "Best beef cuts for roast beef",
       "image": "https://www.recipetineats.com/tachyon/2026/12/Best-beef-cuts-for-roast-beef-thumbnail-v2-square.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "b24dd22edd7d",
