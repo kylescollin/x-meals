@@ -2,6 +2,113 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "97619d4f0693",
+      "id": "explore-97619d4f0693",
+      "url": "https://www.themediterraneandish.com/gnocchi-alla-romana/",
+      "site": "The Mediterranean Dish",
+      "sourceId": "mediterraneandish",
+      "published": "2026-12-11T17:37:41.000Z",
+      "fetched": "2026-12-12T06:12:45.951Z",
+      "name": "Gnocchi alla Romana (Baked Semolina Gnocchi)",
+      "image": "https://www.themediterraneandish.com/wp-content/uploads/2026/11/TMD-Gnocchi-alla-Romana-Lead-01-Angle.jpg",
+      "icon": "🍳",
+      "course": "dinner",
+      "tags": [
+        "Pasta",
+        "Italian"
+      ],
+      "meta": "2 hrs 55 min · Sheet pan · Serves 8",
+      "ingredients": [
+        "3 ½ cups whole milk",
+        "1 ½ cups semolina flour (not semola rimacinata, see below)",
+        "1 ½ teaspoons kosher salt",
+        "5 tablespoons butter, divided",
+        "2 large egg yolks",
+        "1 ½ cups freshly grated Parmigiano-Reggiano cheese, divided",
+        "Pinch freshly grated nutmeg",
+        "Extra virgin olive oil, for greasing the parchment"
+      ],
+      "steps": [
+        "Combine the milk and semolina. Pour the milk into a heavy-bottomed saucepan. Slowly whisk in the semolina, then the salt.",
+        "Cook until thick. Bring to a boil over medium heat, whisking constantly to prevent the semolina from sticking to the bottom of the pan. Watch out for spatters as the mixture boils, or use a splatter screen. Simmer, stirring, for 10 to 15 minutes, until stiff and pulling away from the pan.",
+        "Season the semolina. Remove the pan from the heat and stir in 2 tablespoons butter until melted. Lightly beat the yolks, then quickly stir them in until smooth. Stir in 1 cup Parmigiano and the nutmeg.",
+        "Spread the semolina out. Line a rimmed baking sheet with parchment and brush with olive oil. Spread the semolina ½ to ¾ inch thick.",
+        "Chill the semolina. Brush a second sheet of parchment with olive oil and lay it directly on top. Refrigerate for several hours or overnight, until completely cold and firm.",
+        "Get ready to bake. Arrange a rack in the upper third of the oven and preheat the oven to 400°F. Coat an ovenproof 13×9-inch (3-quart) baking dish with 1 tablespoon butter.",
+        "Stamp out the gnocchi. Remove the semolina from the refrigerator and peel off the top piece of parchment. Use a 2- to 2 ½-inch round cutter to stamp out disks of semolina. Gather up the scraps and pat them back together into a single piece. Flatten it slightly with the palm of your hand and cut out more disks.",
+        "Arrange and top. Slightly overlap the semolina rounds in the baking dish. Sprinkle with the remaining ½ cup Parmigiano, then melt the remaining 2 tablespoons butter and drizzle it over.",
+        "Bake, rest, and serve. Bake for about 30 minutes, until golden. For more color, broil for 1 to 2 minutes. Let stand for 5 to 10 minutes before serving."
+      ],
+      "note": "",
+      "source": "https://www.themediterraneandish.com/gnocchi-alla-romana/",
+      "recipe": true
+    },
+    {
+      "key": "827948d1469d",
+      "id": "explore-827948d1469d",
+      "url": "https://www.skinnytaste.com/7-day-high-protein-diet-meal-plan-59/",
+      "site": "Skinnytaste",
+      "sourceId": "skinnytaste",
+      "published": "2026-12-11T15:54:00.000Z",
+      "fetched": "2026-12-12T06:12:45.951Z",
+      "name": "7 Day High Protein Diet Meal Plan",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Week_572_Dec-14-Dec-20_High-Protein-600x750.jpg",
+      "recipe": false,
+      "tries": 1
+    },
+    {
+      "key": "5127730f5b84",
+      "id": "explore-5127730f5b84",
+      "url": "https://www.budgetbytes.com/crockpot-lasagna/",
+      "site": "Budget Bytes",
+      "sourceId": "budgetbytes",
+      "published": "2026-12-11T14:30:00.000Z",
+      "fetched": "2026-12-12T06:12:45.951Z",
+      "name": "Crockpot Lasagna",
+      "image": "https://www.budgetbytes.com/wp-content/uploads/2026/12/1-Overhead-Crock-Pot-Crock-Pot-Lasagna.jpg",
+      "icon": "🍝",
+      "course": "dinner",
+      "tags": [
+        "Pasta",
+        "Italian"
+      ],
+      "meta": "4 hrs 50 min · Slow cooker · Serves 6",
+      "ingredients": [
+        "1 lb mild Italian sausage $3.47*",
+        "1 medium yellow onion diced, (about 1 cup)",
+        "2 garlic cloves minced,",
+        "28 oz. can crushed tomatoes",
+        "5 Tbsp tomato paste 3 oz.,",
+        "1 tsp Italian seasoning",
+        "½ tsp salt",
+        "¼ tsp black pepper coarsely ground,",
+        "2 cups cottage cheese 16 oz.,",
+        "½ cup Parmesan cheese grated,",
+        "12 oz mozzarella cheese shredded & divided, (about 3 cups)",
+        "½ tsp garlic powder",
+        "½ tsp dried parsley",
+        "9 regular lasagna noodles uncooked, $0.94**"
+      ],
+      "steps": [
+        "Gather all your ingredients.",
+        "Prep fresh ingredients: Dice the onion and mince the garlic.",
+        "Brown the Italian sausage and onion in a large skillet over medium heat, breaking the sausage into small pieces as it cooks, until the sausage is cooked through and the onion is softened, about 8-10 minutes. Drain excess grease if needed.",
+        "Add the garlic, tomato paste, Italian seasoning, salt, and black pepper. Cook for 30 seconds, stirring to combine.",
+        "Stir in the crushed tomatoes and cook for 2-3 minutes, allowing the sauce to heat through and the flavors to combine.",
+        "In a medium bowl, stir together the cottage cheese, Parmesan cheese, 1½ cups of shredded mozzarella (reserving the remaining 1½ cups for the topping), garlic powder, and dried parsley.",
+        "Lightly grease a 6-quart slow cooker. Spread about one-fourth of the meat sauce evenly over the bottom of the slow cooker.",
+        "Break the lasagna noodles as needed to fit and arrange them in an even layer, overlapping slightly if needed.***",
+        "Spread about one third of the cottage cheese mixture evenly over the noodles.",
+        "Repeat the noodle and cottage cheese layers two more times, adding about one-third of the remaining meat sauce between each layer and finishing with the remaining meat sauce on top.",
+        "Cover and cook on LOW for 3½-4 hours****, checking around 3 ½ hours, until the noodles are tender and the center is hot.",
+        "Sprinkle the reserved 1½ cups of shredded mozzarella evenly over the top. Cover and cook for another 10-15 minutes, or until the cheese is melted.",
+        "Turn off the slow cooker and let the lasagna rest uncovered for about 30 minutes to fully set before slicing and serving. This resting time allows the layers to set, making the crockpot lasagna easier to slice and serve.*****"
+      ],
+      "note": "",
+      "source": "https://www.budgetbytes.com/crockpot-lasagna/",
+      "recipe": true
+    },
+    {
       "key": "a2469b6eaf05",
       "id": "explore-a2469b6eaf05",
       "url": "https://www.recipetineats.com/crispy-cheese-balls/",
@@ -310,7 +417,7 @@
       "name": "Best beef cuts for roast beef",
       "image": "https://www.recipetineats.com/tachyon/2026/12/Best-beef-cuts-for-roast-beef-thumbnail-v2-square.jpg",
       "recipe": false,
-      "tries": 2
+      "tries": 3
     },
     {
       "key": "b24dd22edd7d",
