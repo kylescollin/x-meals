@@ -2,6 +2,19 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "8d764f8d9e8f",
+      "id": "explore-8d764f8d9e8f",
+      "url": "https://www.budgetbytes.com/dutch-oven-recipes/",
+      "site": "Budget Bytes",
+      "sourceId": "budgetbytes",
+      "published": "2026-12-12T14:30:00.000Z",
+      "fetched": "2026-12-13T04:56:59.343Z",
+      "name": "15 Easy Dutch Oven Recipes",
+      "image": "https://www.budgetbytes.com/wp-content/uploads/2026/12/Dutch-Oven-Recipes-featured.jpg",
+      "recipe": false,
+      "tries": 1
+    },
+    {
       "key": "97619d4f0693",
       "id": "explore-97619d4f0693",
       "url": "https://www.themediterraneandish.com/gnocchi-alla-romana/",
@@ -54,7 +67,7 @@
       "name": "7 Day High Protein Diet Meal Plan",
       "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Week_572_Dec-14-Dec-20_High-Protein-600x750.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "5127730f5b84",
