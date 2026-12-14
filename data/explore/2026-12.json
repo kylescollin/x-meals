@@ -2,6 +2,45 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "bf49fd2b9d6d",
+      "id": "explore-bf49fd2b9d6d",
+      "url": "https://www.skinnytaste.com/chocolate-pizzelle/",
+      "site": "Skinnytaste",
+      "sourceId": "skinnytaste",
+      "published": "2026-12-13T13:53:48.000Z",
+      "fetched": "2026-12-14T04:00:59.078Z",
+      "name": "Chocolate Pizzelle Recipe",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Chocolate-Pizzelle-9.jpg",
+      "icon": "🍳",
+      "course": "dessert",
+      "tags": [
+        "Italian"
+      ],
+      "meta": "45 min · Oven · Serves 20",
+      "ingredients": [
+        "1 large egg",
+        "1 large egg white",
+        "⅓ cup granulated sugar",
+        "2 tablespoons salted butter (melted)",
+        "2 tablespoons skim milk ( or milk of choice)",
+        "1½ teaspoons vanilla extract",
+        "½ cup plus 2 tablespoons all-purpose flour",
+        "2 tablespoons unsweetened cocoa powder",
+        "1 teaspoon baking powder",
+        "Cooking spray",
+        "1 tablespoon powdered sugar (for dusting)"
+      ],
+      "steps": [
+        "In a large bowl, beat the egg, egg white, and sugar until thickened. Stir in the melted butter, milk, and vanilla.",
+        "Sift the flour, cocoa powder, and baking powder together. Add to the egg mixture and mix until smooth.",
+        "Heat the pizzelle iron and lightly coat it with cooking spray. Drop 1 to 2 tablespoons of batter onto each circle (all machines vary, I used 1 heaping tablespoon). Close the iron and cook for about 50 to 60 seconds, or until the steam subsides, the cook time will also vary by machine. Check the first pair and adjust the timing for your iron.",
+        "Transfer the pizzelle to a wire rack and let them cool completely so they crisp up. Dust with powdered sugar before serving."
+      ],
+      "note": "",
+      "source": "https://www.skinnytaste.com/chocolate-pizzelle/",
+      "recipe": true
+    },
+    {
       "key": "8d764f8d9e8f",
       "id": "explore-8d764f8d9e8f",
       "url": "https://www.budgetbytes.com/dutch-oven-recipes/",
@@ -12,7 +51,7 @@
       "name": "15 Easy Dutch Oven Recipes",
       "image": "https://www.budgetbytes.com/wp-content/uploads/2026/12/Dutch-Oven-Recipes-featured.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "97619d4f0693",
@@ -67,7 +106,7 @@
       "name": "7 Day High Protein Diet Meal Plan",
       "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Week_572_Dec-14-Dec-20_High-Protein-600x750.jpg",
       "recipe": false,
-      "tries": 2
+      "tries": 3
     },
     {
       "key": "5127730f5b84",
