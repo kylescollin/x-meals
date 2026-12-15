@@ -21,8 +21,12 @@
  * box is AND-ed on top through textMatch(). Selections are not persisted — a
  * filter that silently survives a reload is confusing on a phone.
  *
- * The parsing and matching are pure and require()-able from scripts/, so
- * scripts/test-recipe-filters.js covers them. Must load after recipe-card.js
+ * The Recipes page also has a SORT button beside the filter one — a small
+ * pick-one sheet (attachSort) over a pure sortByLastCooked(). It lives here
+ * because it wears the same sheet styles.
+ *
+ * The parsing, matching and sorting are pure and require()-able from scripts/,
+ * so scripts/test-recipe-filters.js covers them. Must load after recipe-card.js
  * (for familyOf) and ingredient-format.js.
  */
 (function (root) {
@@ -214,6 +218,33 @@
     });
   }
 
+  // ── Sorting (pure) ─────────────────────────────────────────────────────────
+  // The Recipes page can order its cards by when each was last cooked.
+  // dateOf(item) gives 'YYYY-MM-DD', or '' for never; ISO strings sort as
+  // dates. Never-cooked recipes go to the END in both directions: "oldest
+  // first" answers "what haven't we had in a while", and a recipe with no
+  // date isn't an answer to that (the Never chip is). Ties, and that
+  // never-cooked tail, keep the order they came in. Returns a new array.
+  var SORTS = [
+    { key: 'default',    label: 'Default order' },
+    { key: 'cooked-new', label: 'Last cooked, newest first' },
+    { key: 'cooked-old', label: 'Last cooked, oldest first' }
+  ];
+  function sortByLastCooked(items, mode, dateOf) {
+    var rows = (items || []).map(function (item, i) {
+      return { item: item, i: i, d: dateOf(item) || '' };
+    });
+    if (mode === 'cooked-new' || mode === 'cooked-old') {
+      var dir = mode === 'cooked-new' ? -1 : 1;
+      rows.sort(function (a, b) {
+        if (!a.d !== !b.d) return a.d ? -1 : 1;            // never cooked → last
+        if (a.d !== b.d) return (a.d < b.d ? -1 : 1) * dir;
+        return a.i - b.i;
+      });
+    }
+    return rows.map(function (r) { return r.item; });
+  }
+
   // ── The sheet ──────────────────────────────────────────────────────────────
   var CSS =
     '.filt-btn{position:relative;flex-shrink:0;width:46px;height:46px;display:flex;align-items:center;justify-content:center;background:#fff;border:1.5px solid var(--border);border-radius:10px;color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:border-color .15s,background .15s,transform .12s;}' +
@@ -249,11 +280,25 @@
     '.filt-clear{background:none;border:none;color:var(--muted);font-family:"DM Sans",sans-serif;font-size:13px;font-weight:400;padding:8px 4px;cursor:pointer;-webkit-tap-highlight-color:transparent;}' +
     '.filt-clear:active{color:var(--ink);}' +
     '.filt-apply{background:var(--accent);color:#fff;border:none;border-radius:100px;font-family:"DM Sans",sans-serif;font-size:14px;font-weight:500;padding:11px 22px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .12s,background .15s;}' +
-    '.filt-apply:active{transform:scale(.96);background:#b3581f;}';
+    '.filt-apply:active{transform:scale(.96);background:#b3581f;}' +
+    /* The sort sheet: the same sheet, with pick-one rows instead of chips. */
+    '.sort-opts{display:flex;flex-direction:column;gap:8px;}' +
+    '.sort-opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;background:#fff;border:1.5px solid var(--border);border-radius:12px;color:var(--ink);font-family:"DM Sans",sans-serif;font-size:15px;font-weight:400;text-align:left;padding:14px 16px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:border-color .15s,background .15s,transform .12s;}' +
+    '.sort-opt:active{transform:scale(.98);}' +
+    '.sort-opt.selected{border-color:var(--accent);background:var(--accent-light);font-weight:500;}' +
+    '.sort-check{width:18px;height:18px;flex-shrink:0;stroke:var(--accent);stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round;visibility:hidden;}' +
+    '.sort-opt.selected .sort-check{visibility:visible;}' +
+    '.sort-note{margin-top:14px;font-size:12px;color:var(--muted);font-weight:300;}';
 
   var BUTTON_HTML =
     '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4"/></svg>' +
     '<span class="filt-count">0</span>';
+
+  // Sort: an arrow down and an arrow up.
+  var SORT_BUTTON_HTML =
+    '<svg viewBox="0 0 24 24" aria-hidden="true" stroke-linejoin="round"><path d="M7 5v14M3.5 15.5 7 19l3.5-3.5M17 19V5M13.5 8.5 17 5l3.5 3.5"/></svg>';
+  var CHECK_SVG =
+    '<svg class="sort-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 
   function injectStyles() {
     if (document.getElementById('rf-style')) return;
@@ -416,6 +461,74 @@
     };
   }
 
+  /* attachSort(opts) — a pick-one sheet behind a second icon button, in the
+   * same clothes as the filter sheet.
+   *   button     a .filt-btn element (its icon is filled in here)
+   *   title      "Sort recipes"
+   *   options    [{ key, label }] — the first one is the default (SORTS if omitted)
+   *   note       optional small print under the options
+   *   onChange(key)  a different option was picked — re-order
+   * Picking an option applies it and closes the sheet. The button lights up
+   * while anything but the default is on. Like the filters, not persisted.
+   */
+  function attachSort(opts) {
+    var options = opts.options || SORTS;
+    var value = options[0].key;
+
+    injectStyles();
+    var btn = opts.button;
+    if (btn && !btn.innerHTML.trim()) btn.innerHTML = SORT_BUTTON_HTML;
+
+    var ov = document.createElement('div');
+    ov.className = 'filt-ov';
+    ov.innerHTML =
+      '<div class="filt-sheet">' +
+        '<div class="filt-grab"></div>' +
+        '<div class="filt-head"><div class="filt-title">' + escHtml(opts.title || 'Sort recipes') + '</div>' +
+          '<button type="button" class="filt-close" aria-label="Close">✕</button></div>' +
+        '<div class="filt-body"><div class="sort-opts"></div>' +
+          (opts.note ? '<div class="sort-note">' + escHtml(opts.note) + '</div>' : '') +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(ov);
+    var wrap = ov.querySelector('.sort-opts');
+
+    options.forEach(function (o) {
+      var row = document.createElement('button');
+      row.type = 'button';
+      row.className = 'sort-opt';
+      row.setAttribute('data-key', o.key);
+      row.innerHTML = '<span class="sort-opt-t"></span>' + CHECK_SVG;
+      row.querySelector('.sort-opt-t').textContent = o.label;
+      row.addEventListener('click', function () { set(o.key); close(); });
+      wrap.appendChild(row);
+    });
+
+    function paint() {
+      wrap.querySelectorAll('.sort-opt').forEach(function (row) {
+        var on = row.getAttribute('data-key') === value;
+        row.classList.toggle('selected', on);
+        row.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      if (btn) btn.classList.toggle('active', value !== options[0].key);
+    }
+    function set(key) {
+      if (key === value) return;
+      value = key;
+      paint();
+      if (opts.onChange) opts.onChange(value);
+    }
+    function open() { ov.classList.add('open'); }
+    function close() { ov.classList.remove('open'); }
+
+    if (btn) btn.addEventListener('click', open);
+    ov.querySelector('.filt-close').addEventListener('click', close);
+    ov.addEventListener('click', function (e) { if (e.target === ov) close(); });
+    paint();
+
+    return { get value() { return value; }, set: set, open: open, close: close };
+  }
+
   var API = {
     parseMinutes: parseMinutes,
     parseMethods: parseMethods,
@@ -429,6 +542,9 @@
     activeCount: activeCount,
     matches: matches,
     attach: attach,
+    SORTS: SORTS,
+    sortByLastCooked: sortByLastCooked,
+    attachSort: attachSort,
     familyOf: null   // set under Node when RecipeCard isn't loaded
   };
 

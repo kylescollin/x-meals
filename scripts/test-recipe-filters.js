@@ -136,5 +136,31 @@ console.log('\nfavorites chip beside a defaulted group');
   check('starring adds it at once', RF.matches(gs, sel, rice), true);
 }
 
+// ── 7. Sorting by last cooked ────────────────────────────────────────────
+// The Recipes page's sort button. A recipe that has never been cooked has no
+// date, and it goes to the end whichever way the dates run.
+console.log('\nsortByLastCooked');
+{
+  const DATES = { chili: '2026-09-14', pasta: '2026-12-02', soup: '', tacos: '2026-04-06', curry: '', bowl: '2026-12-02' };
+  const ids = ['chili', 'pasta', 'soup', 'tacos', 'curry', 'bowl'];
+  const dateOf = (id) => DATES[id];
+
+  check('default leaves the order alone', RF.sortByLastCooked(ids, 'default', dateOf), ids);
+  check('newest first, never cooked last',
+    RF.sortByLastCooked(ids, 'cooked-new', dateOf), ['pasta', 'bowl', 'chili', 'tacos', 'soup', 'curry']);
+  check('oldest first, never cooked STILL last',
+    RF.sortByLastCooked(ids, 'cooked-old', dateOf), ['tacos', 'chili', 'pasta', 'bowl', 'soup', 'curry']);
+  check('the same night keeps the order it came in',
+    RF.sortByLastCooked(['bowl', 'pasta'], 'cooked-new', dateOf), ['bowl', 'pasta']);
+  check('a year boundary sorts as a date',
+    RF.sortByLastCooked(['a', 'b'], 'cooked-new', (id) => ({ a: '2025-12-30', b: '2026-01-02' })[id]), ['b', 'a']);
+  check('an unknown mode is the default', RF.sortByLastCooked(ids, 'nonsense', dateOf), ids);
+  check('a missing date counts as never', RF.sortByLastCooked(['x', 'chili'], 'cooked-old', dateOf), ['chili', 'x']);
+  const before = ids.slice();
+  RF.sortByLastCooked(ids, 'cooked-new', dateOf);
+  check('the input is not reordered', ids, before);
+  check('the first option is the default', RF.SORTS[0].key, 'default');
+}
+
 console.log(failed ? `\n${failed} failing` : '\nAll recipe-filters tests passed.');
 process.exit(failed ? 1 : 0);

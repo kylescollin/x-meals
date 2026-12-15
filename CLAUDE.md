@@ -95,6 +95,8 @@ This is **Fox & Bear Kitchen** — a personal meal planning and recipe site for 
   dish type and cuisine from `tags`, time and equipment out of `meta`, the protein out of the
   ingredients; each page hands it an ordered list of groups and adds its own (Favorites and
   Cooked on Recipes; Course, Saved and Blog on Explore). See **Filtering** under **Explore feed**.
+  Also holds the Recipes page's **sort** sheet (`attachSort`) and the pure `sortByLastCooked`
+  behind it — see **Recipe cards**.
 
 **Scripts & Automation:**
 - `scripts/sync-firebase.js` — Syncs `data/weeks/*.json` → `/meals/weeks/*`, mirrors the
@@ -570,6 +572,15 @@ star just ahead of the name.
   **Favorites** chip and a **Cooked in the last 6 months** group (Never / Once / Twice / 3 times /
   4+ times); both read the same `isFavorite` / `cookedRecentCount` the cards and detail view use,
   exposed on `window.RecipeCard`. (There is no longer a "Saved by us" toggle.)
+- **Sorting.** A second icon button on `recipes.html`, between the search field and the filter
+  button, opens a pick-one sheet: **Default order** (the order of `data/recipes.json`), **Last
+  cooked, newest first**, or **Last cooked, oldest first**. It sorts by
+  `RecipeCard.lastCookedDate(id)` — the same date the card prints — and a recipe that has never
+  been cooked goes to the **end in both directions** (the *Never* chip is how to find those).
+  Picking an option applies it and closes the sheet; the button turns orange while a sort is on.
+  It works alongside search and the filters, and like them is **not persisted**. A recipe added
+  this session stays pinned to the top with its "New" tag whatever the sort. The search
+  placeholder is the short "Search recipes…" so it still fits beside two buttons on a phone.
 - **"Last cooked"** comes from `/meals/cooked` — `{safeId: ["YYYY-MM-DD", …]}`, newest first —
   which `scripts/sync-firebase.js` rebuilds from the week files on every run via
   `scripts/lib/cooked-index.js`. A night's date is `Week.startOf(weekOf)` + the meal's day (the

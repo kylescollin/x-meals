@@ -513,9 +513,13 @@
     return (cookedDates[fbSafeKey(id)] || []).filter(function (d) { return d < today; });
   }
 
+  // The newest night before today, 'YYYY-MM-DD'; '' if never. The Recipes
+  // page sorts by this, so the order always agrees with the line on the card.
+  function lastCookedDate(id) { return cookedBefore(id)[0] || ''; }
+
   // "Last cooked Sep 14", with the year once it isn't this one; '' if never.
   function lastCookedLabel(id) {
-    var last = cookedBefore(id)[0];
+    var last = lastCookedDate(id);
     if (!last) return '';
     var p = last.split('-'), y = +p[0], m = +p[1], d = +p[2];
     return 'Last cooked ' + MON[m - 1] + ' ' + d + (y !== new Date().getFullYear() ? ', ' + y : '');
@@ -3821,6 +3825,9 @@
     /** The star icon the favorites use, for pages that draw their own. */
     STAR_SVG: STAR_SVG,
     cookedRecentCount: cookedRecentCount,
+    /** The last night a recipe was cooked, 'YYYY-MM-DD' ('' if never) — what
+     *  the Recipes page sorts by. Empty until onReady has fired. */
+    lastCookedDate: lastCookedDate,
     tagsFor: tagsFor,
     sortTags: sortTags,
     familyOf: familyOf,

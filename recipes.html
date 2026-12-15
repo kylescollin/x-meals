@@ -51,9 +51,10 @@
 </div>
 <div class="srch-wrap">
   <div class="srch-field">
-    <input type="search" id="srch" placeholder="Search recipes or ingredients…" autocomplete="off" autocorrect="off" spellcheck="false">
+    <input type="search" id="srch" placeholder="Search recipes…" autocomplete="off" autocorrect="off" spellcheck="false">
     <button class="srch-x" id="srch-x" aria-label="Clear">✕</button>
   </div>
+  <button class="filt-btn" id="sort-btn" aria-label="Sort recipes"></button>
   <button class="filt-btn" id="filt-btn" aria-label="Filter recipes"></button>
 </div>
 <div class="srch-empty" id="srch-empty"></div>
@@ -143,6 +144,38 @@ var filters = RecipeFilters.attach({
   onChange:  function() { runFilter(); }
 });
 
+/* ---- Sort ----------------------------------------------------------------
+   A second button beside the filter one: the default order, or by when each
+   recipe was last cooked (the same date its card prints), either direction.
+   Recipes never cooked go to the end both ways. Every card is stamped with
+   its place in the default order as it's created, so "Default order" can put
+   things back; a recipe added this session (stamped below zero) stays pinned
+   to the top whatever the sort, where its "New" tag can be seen. Like the
+   filters, not persisted. */
+var orderSeq = 0, newSeq = 0;
+function stampOrder(card, atTop) { card._order = atTop ? --newSeq : orderSeq++; }
+function orderOf(card) { return typeof card._order === 'number' ? card._order : 1e9; }
+
+var sorter = RecipeFilters.attachSort({
+  button:   document.getElementById('sort-btn'),
+  title:    'Sort recipes',
+  note:     "Recipes you haven't cooked yet go at the end.",
+  onChange: function() { applySort(); }
+});
+
+function applySort() {
+  var current = Array.from(list.querySelectorAll('.rc-card'));
+  var inOrder = current.slice().sort(function(a, b) { return orderOf(a) - orderOf(b); });
+  var pinned  = inOrder.filter(function(c) { return orderOf(c) < 0; });
+  var rest    = inOrder.filter(function(c) { return orderOf(c) >= 0; });
+  var sorted  = pinned.concat(RecipeFilters.sortByLastCooked(rest, sorter.value, function(c) {
+    return RecipeCard.lastCookedDate(c.getAttribute('data-recipe-id'));
+  }));
+  // Already in place (the usual case on the default order) — leave the DOM alone.
+  if (sorted.every(function(c, i) { return c === current[i]; })) return;
+  sorted.forEach(function(c) { list.appendChild(c); });
+}
+
 RecipeCard.init({
     coreIds: CORE_IDS,
     userEmail: user.email,
@@ -174,6 +207,7 @@ RecipeCard.init({
         badge.textContent = 'New';
         var right = card.querySelector('.rc-card-right');
         if (right) right.insertBefore(badge, right.firstChild);
+        stampOrder(card, true);
         list.insertBefore(card, list.firstChild);
         filters.rebuild();
         runFilter();
@@ -188,6 +222,9 @@ RecipeCard.init({
     },
     onReady: function() {
       RecipeCard.applyBadges();
+      // The cooked dates have only just arrived — a sort picked before now
+      // had nothing to go on.
+      applySort();
       // Recipes saved earlier that haven't been promoted into data/recipes.json
       // yet (the commit is still landing, or failed). They sort in with the rest,
       // at the end — which is where recipes.json puts a new recipe anyway — with
@@ -202,11 +239,13 @@ RecipeCard.init({
             var card = RecipeCard.makeCard(r);
             var id = RecipeCard.idOf(r);
             card.setAttribute('data-saved-id', id);
+            stampOrder(card);
             list.appendChild(card);
           });
           updateCount(newlySaved.length);
         }
         RecipeCard.applyBadges();
+        applySort();
         filters.rebuild();
         runFilter();
       });
@@ -214,7 +253,12 @@ RecipeCard.init({
   });
 
 // Render core recipes
-RECIPES.forEach(function(r) { indexRecipe(r); list.appendChild(RecipeCard.makeCard(r)); });
+RECIPES.forEach(function(r) {
+  indexRecipe(r);
+  var card = RecipeCard.makeCard(r);
+  stampOrder(card);
+  list.appendChild(card);
+});
 
 // Add recipe button → the three-way chooser (link / type it in / from Explore)
 document.getElementById('add-recipe').addEventListener('click', function() {
