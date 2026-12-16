@@ -2,6 +2,181 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "9553c3754f90",
+      "id": "explore-9553c3754f90",
+      "url": "https://damndelicious.net/2026/12/15/cranberry-brie-bites/",
+      "site": "Damn Delicious",
+      "sourceId": "damndelicious",
+      "published": "2026-12-16T05:00:00.000Z",
+      "fetched": "2026-12-16T06:10:14.501Z",
+      "name": "Cranberry Brie Bites",
+      "image": "https://damndelicious.net/wp-content/uploads/2026/11/261027_DD_cranberry-brie-bites_951-768x1151.jpg",
+      "icon": "🧀",
+      "course": "side",
+      "tags": [],
+      "meta": "30 min · Sheet pan · Serves 30",
+      "ingredients": [
+        "2 (1.9 ounce) packages frozen mini phyllo shells",
+        "½ cup cranberry sauce",
+        "2 teaspoons balsamic vinegar",
+        "1 green onion minced",
+        "1 teaspoon minced fresh rosemary",
+        "Kosher salt and freshly ground black pepper to taste",
+        "4 ounces brie cheese trimmed and cut into 30 pieces",
+        "¼ cup roasted salted pecans chopped"
+      ],
+      "steps": [
+        "Preheat the oven to 350 degrees F. Arrange phyllo shells in a single layer on a baking sheet. Place into oven and bake until the cups are just thawed and beginning to crisp, about 2-3 minutes.",
+        "In a large bowl, combine cranberry sauce, balsamic vinegar, green onion, rosemary, ¼ teaspoon kosher salt and ¼ teaspoon pepper.",
+        "Spoon ¾ teaspoon cranberry mixture into each phyllo cup; top with 1 piece of brie per cup.",
+        "Place into oven and bake until the cheese is melted and bubbly, about 8-10 minutes. Let cool 5 minutes.",
+        "Sprinkle with pecans and garnish with rosemary, if desired. Serve warm."
+      ],
+      "note": "",
+      "source": "https://damndelicious.net/2026/12/15/cranberry-brie-bites/",
+      "recipe": true
+    },
+    {
+      "key": "50c607a22cc1",
+      "id": "explore-50c607a22cc1",
+      "url": "https://www.bonappetit.com/recipe/baked-ham-with-brown-sugar-glaze",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-15T21:52:37.000Z",
+      "fetched": "2026-12-16T06:10:14.501Z",
+      "name": "Baked Ham With Brown Sugar Glaze",
+      "image": "https://assets.bonappetit.com/photos/6357f43f9710ad21f31b395d/16:9/w_5967,h_3356,c_limit/1021-glazed-ham-lede.jpg",
+      "icon": "🍽️",
+      "course": "dinner",
+      "tags": [
+        "Bake"
+      ],
+      "meta": "Sheet pan · Serves 8–10",
+      "ingredients": [
+        "¾ cup (packed; 150 g) dark brown sugar",
+        "⅓ cup fresh orange juice",
+        "¼ cup honey",
+        "Kosher salt",
+        "1 7–8-lb. smoked, bone-in ham half (not spiral cut)",
+        "4½ tsp. cumin seeds",
+        "4½ tsp. fennel seeds",
+        "2 tsp. smoked paprika",
+        "Freshly ground pepper",
+        "A spice mill or mortar and pestle"
+      ],
+      "steps": [
+        "Cook ¾ cup (packed; 150 g) dark brown sugar, ⅓ cup fresh orange juice, ¼ cup honey, and a pinch of kosher salt in a small saucepan over medium heat, stirring occasionally, until sugar is dissolved and glaze is thickened and syrupy, about 5 minutes. Remove from heat.",
+        "Place a rack in lower third of oven; preheat to 350°. Pat one 7–8-lb. smoked, bone-in ham half (not spiral cut) dry with paper towels and place, cut side down, on a wire rack set inside a rimmed baking sheet. Using a knife, score fat in a crosshatch pattern, cutting 1\" apart and about ½\" deep.",
+        "Coarsely crush 4½ tsp. cumin seeds and 4½ tsp. fennel seeds with 2 tsp. smoked paprika and a few cranks of freshly ground pepper in a spice mill or mortar and pestle (you just want to break up the seeds a bit—bigger pieces are okay). Rub spice mixture all over ham, working into score marks. Bake 1½ hours.",
+        "Reheat glaze over medium if it has set up. Carefully slide ham out of oven and spoon or brush with half of glaze, making sure it drips into score marks. Cook 1 hour, then spoon or brush with remaining glaze.",
+        "Continue to cook ham until deeply browned and an instant-read thermometer inserted into the thickest part registers 135°, about 30 minutes more (about 3 hours total). Let ham cool slightly before slicing.",
+        "Editor’s note: This glazed ham recipe was originally published in October 2022 and has been updated for clarity, with additional guidance on selecting, cooking, and storing ham. Head this way for more dinner party ideas →"
+      ],
+      "note": "",
+      "source": "https://www.bonappetit.com/recipe/baked-ham-with-brown-sugar-glaze",
+      "recipe": true
+    },
+    {
+      "key": "8dc13dd8e3f4",
+      "id": "explore-8dc13dd8e3f4",
+      "url": "https://www.skinnytaste.com/french-toast-casserole/",
+      "site": "Skinnytaste",
+      "sourceId": "skinnytaste",
+      "published": "2026-12-15T17:39:31.000Z",
+      "fetched": "2026-12-16T06:10:14.501Z",
+      "name": "French Toast Casserole",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/French-Toast-Casserole-29.jpg",
+      "icon": "🍞",
+      "course": "breakfast",
+      "tags": [
+        "Bake",
+        "French"
+      ],
+      "meta": "2 hrs · Oven · Serves 12",
+      "ingredients": [
+        "16 ounces French bread (cut into 1-inch cubes (about 13 cups, loosely measured))",
+        "8 large egg yolks",
+        "3 large whole eggs",
+        "2 ½ cups 2% milk",
+        "2 ½ cups 2% cottage cheese",
+        "1 tablespoon vanilla extract",
+        "1 ¼ teaspoons ground cinnamon",
+        "1 cup sugar-free sweetener (such as monk fruit or granulated sugar*)",
+        "1 cup fresh blueberries",
+        "Cooking spray",
+        "Powdered sugar, whipped cream and maple syrup (optional for serving)"
+      ],
+      "steps": [
+        "Spray a 9 × 13-inch baking dish with cooking spray. Add the cubed bread, spreading it evenly in the dish.",
+        "In a large blender mix together the eggs, egg yolks, milk, cottage cheese, vanilla, cinnamon, and sugar until well combined.",
+        "Pour the custard evenly over the bread allowing it to soak 10 minutes. Gently toss and press the cubes down to ensure all the bread is coated and begins absorbing the liquid.",
+        "Scatter the blueberries evenly over the top, gently pressing some between the bread cubes.",
+        "When ready to bake, preheat the oven to 350°F.",
+        "Cover the baking dish loosely with foil, tenting it so the foil doesn't touch the bread. Poke a few small holes in the foil to allow steam to escape.",
+        "Place the baking dish inside a larger roasting pan. Carefully pour hot water into the roasting pan until it reaches about halfway up the sides of the baking dish.",
+        "Bake in the water bath for 45 minutes. Carefully remove the foil, then continue baking for another 35 to 40 minutes, until the top is golden brown and the center is set.",
+        "Carefully remove the casserole from the water bath and let it rest for 10 minutes before serving. Dust with powdered sugar and serve warm with maple syrup, if desired."
+      ],
+      "note": "",
+      "source": "https://www.skinnytaste.com/french-toast-casserole/",
+      "recipe": true
+    },
+    {
+      "key": "b19658f1c2b9",
+      "id": "explore-b19658f1c2b9",
+      "url": "https://smittenkitchen.com/2026/12/dinner-party-pot-roast/",
+      "site": "Smitten Kitchen",
+      "sourceId": "smittenkitchen",
+      "published": "2026-12-15T17:05:48.000Z",
+      "fetched": "2026-12-16T06:10:14.501Z",
+      "name": "Dinner Party Pot Roast",
+      "image": "https://i0.wp.com/smittenkitchen.com/wp-content/uploads/2026/12/dinner-party-pot-roast-5-scaled.jpg?fit=1200%2C800&quality=89&ssl=1",
+      "icon": "🥩",
+      "course": "dinner",
+      "tags": [
+        "Roast Dinner",
+        "American"
+      ],
+      "meta": "Oven · Serves 6",
+      "ingredients": [
+        "Glug of oil for the pan",
+        "1 (3 to 3.5-pound) boneless beef chuck roast, tied with a string to keep it snug",
+        "Kosher salt (see Note at end about how I measure)",
+        "Freshly ground black pepper",
+        "1 large yellow onion, diced",
+        "3 garlic cloves, crushed or minced",
+        "1 15-ounce can diced or crushed tomatoes",
+        "1 cup red wine",
+        "2 cups beef broth",
+        "A few sprigs of thyme",
+        "1 bay leaf",
+        "1 pound rainbow carrots, scrubbed, trimmed, halved if thicker",
+        "1 cup sour cream",
+        "2 tablespoons prepared horseradish",
+        "Salt and pepper to taste",
+        "Handful chopped parsley",
+        "Mashed potatoes, such as these"
+      ],
+      "steps": [
+        "Prepare the roast: Heat oven to 325°F. Season beef well on all sides with salt (see Note) and freshly ground black pepper. Heat a 4- to 5-quart Dutch oven (I’m using my favorite braiser ) over medium-high heat until very hot, then lightly coat with oil. Add the roast, browning it well on all sides.",
+        "This will take about 10 minutes. Transfer browned meat to a plate, or you can use the lid of your braiser as one, and set aside.",
+        "Add onion to the empty pan, season it with salt and pepper, and cook until softened and beginning to brown at the edges, about 5 to 7 minutes. Add garlic, and cook for one minute more. Add wine, scrape up stuck bits, and simmer it until reduced by two-thirds.",
+        "Add tomatoes and broth, bring mixture to a simmer, and season with any salt remaining and more pepper. Return the browned beef, and any juices that have collected, to the pan. Add thyme and bay leaf. Cover and transfer to the oven.",
+        "Braise the roast: Bake for 2 hours, then pull the pan out just long enough to add the carrots. Return to the oven for another 1-2 hours, checking the roast after the first hour. A perfectly-braised roast can be easily pulled apart with a fork. Add the remaining hour, 30 minutes at a time, if needed. [In my oven, it’s extremely rare to need the full 4 hours.]",
+        "To finish: Remove meat from pan and transfer to cutting board. Discard bay leaf and any thyme sprigs left. Snip and discard string, then cut roast into thick 1-inch slices, ideally across the grain. If the braising liquid looks oily, you can spoon some off now while the liquid has settled.",
+        "If you like a smooth sauce briefly remove the carrots as well and use an immersion blender to blend the sauce. Adjust seasoning if needed, then return sliced roast and carrots to the pan and gently rewarm in the oven or over a low heat on the stove for 5 minutes.",
+        "Combine sour cream and horseradish. Season sauce to taste with salt and pepper.",
+        "To serve: Finish the dish with dollops of horseradish cream and chopped parsley. Bring to the table and serve right from your cooking vessel. Spoon meat, carrots, and braising liquid generously over mashed potatoes, with extra horseradish cream on the side.",
+        "Do ahead: Pot roast keeps fantastically for up to 3 to 4 days. It can even be made 1 to 2 days before serving the first time; it tastes fantastic after an overnight rest. Rewarm in a 350-degree for 25 to 30 minutes before serving.",
+        "Note: Measuring salt: There is nothing more crushing than cutting into a gorgeously cooked roast that’s filled your home with a meltingly good aroma and finding it bland and under-seasoned. I don’t want this to happen to us.",
+        "As we cannot taste the inside of the meat as we go, our best bet is to use a correctly measured amount of salt for the dish, at the outset. To measure, I estimate 1 teaspoon per pound of meat, plus 1 additional for the liquid, i.e. I’ll measure 4.5 teaspoons total for a 3.5-pound roast.",
+        "(This measurement is for Diamond brand kosher salt. For any other brand, begin with half.) At every place we add seasoning, pull from this dish, and if there’s anything left before the pan goes in the oven, sprinkle it in. This ensures a correctly seasoned braise every time, promise."
+      ],
+      "note": "",
+      "source": "https://smittenkitchen.com/2026/12/dinner-party-pot-roast/",
+      "recipe": true
+    },
+    {
       "key": "d679e6510dc7",
       "id": "explore-d679e6510dc7",
       "url": "https://www.bonappetit.com/recipes/chicken/slideshow/boneless-skinless-chicken-breast-recipes",
@@ -12,7 +187,7 @@
       "name": "29 Easy Chicken Breast Recipes for Dinner",
       "image": "https://assets.bonappetit.com/photos/5fdbe110607088d75a57bc54/master/pass/BA0221coverfinal01_rev.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "c675adb81a6a",
@@ -188,7 +363,7 @@
       "name": "9 Party Dips that Take 10 Minutes or Less",
       "image": "https://www.themediterraneandish.com/wp-content/uploads/2026/04/TMD-Haydari-Leads-01.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "91e6ea544fdf",
