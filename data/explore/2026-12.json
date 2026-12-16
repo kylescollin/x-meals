@@ -2,6 +2,194 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "e70c258cd36f",
+      "id": "explore-e70c258cd36f",
+      "url": "https://www.bonappetit.com/gallery/lasagna-recipes",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-16T21:20:13.000Z",
+      "fetched": "2026-12-16T21:26:22.435Z",
+      "name": "19 Lasagna Recipes, From Sunday Projects to Weeknight Shortcuts",
+      "image": "https://assets.bonappetit.com/photos/63dadf5316330e47d621f630/master/pass/0201023-spinach-ricotta-lasagna-lede.jpg",
+      "recipe": false,
+      "tries": 1
+    },
+    {
+      "key": "4ff90b485449",
+      "id": "explore-4ff90b485449",
+      "url": "https://www.bonappetit.com/recipe/brown-butter-and-toffee-chocolate-chip-cookies",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-16T20:10:15.000Z",
+      "fetched": "2026-12-16T21:26:22.435Z",
+      "name": "Brown Butter Chocolate Chip Cookies",
+      "image": "https://assets.bonappetit.com/photos/58e2844b65366d7ba90812ea/16:9/w_4030,h_2267,c_limit/0417-Brown-Butter-Toffee-ChocolateChip%20Cookie-group.jpg",
+      "icon": "🍳",
+      "course": "dessert",
+      "tags": [
+        "Bowl"
+      ],
+      "meta": "Sheet pan · Serves 20",
+      "ingredients": [
+        "1 cup (2 sticks; 227 g) unsalted butter",
+        "2 cups (250 g) all-purpose flour",
+        "1 tsp. baking soda",
+        "¾ tsp. Diamond Crystal or ½ tsp. Morton kosher salt",
+        "1 cup (packed; 215 g) dark brown sugar",
+        "⅓ cup (73 g) granulated sugar",
+        "2 large eggs, room temperature",
+        "2 tsp. vanilla extract",
+        "2 1.4-oz. (80 g total) chocolate toffee bars (preferably Skor), chopped into ¼\" pieces",
+        "1½ cups (216 g) chocolate wafers (disks, pistoles, fèves; preferably 72% cacao)",
+        "Flaky sea salt"
+      ],
+      "steps": [
+        "Cook 1 cup (2 sticks; 227 g) unsalted butter in a medium saucepan over medium heat, stirring often, until it foams, then browns, 5–8 minutes. Scrape into a large bowl and let cool slightly, until cool enough to touch (like the temperature of a warm bath), about 10 minutes.",
+        "Meanwhile, whisk 2 cups (250 g) all-purpose flour, 1 tsp. baking soda, and ¾ tsp. Diamond Crystal or ½ tsp. Morton kosher salt in a medium bowl.",
+        "Add 1 cup (packed; 215 g) dark brown sugar and ⅓ cup (73 g) granulated sugar to the browned butter. Using an electric mixer (either a stand mixer or hand mixer) on medium speed, beat until incorporated, about 1 minute. Add 2 large eggs, room temperature and 2 tsp.",
+        "vanilla extract, increase mixer speed to medium-high, and beat until mixture lightens and begins to thicken, about 1 minute. Reduce mixer speed to low; add dry ingredients and beat just to combine. Mix in 2 1.4-oz.",
+        "(80 g total) chocolate toffee bars (preferably Skor), chopped into ¼\" pieces and 1½ cups (216 g) chocolate wafers (disks, pistoles, fèves; preferably 72% cacao) with a wooden spoon or rubber spatula. Let dough sit in the mixing bowl at room temperature at least 30 minutes to allow flour to hydrate.",
+        "Dough will look very loose at first, but will thicken as it sits.",
+        "Place a rack in middle of oven; preheat to 375°, and line a baking sheet with parchment paper. Using a 1-oz. ice cream scoop, portion out balls of dough and place on prepared baking sheet, spacing about 3\" apart (you can also form dough into ping pong–size balls with your hands). Do not flatten; cookies will spread as they bake. Sprinkle with flaky sea salt.",
+        "Bake cookies until edges are golden brown and firm but centers are still soft, 9–11 minutes. Let cool on baking sheets 10 minutes, then transfer to a wire rack and let cool completely. Repeat with remaining dough, using a cool baking sheet lined with fresh parchment paper.",
+        "Do ahead: Cookie dough can be made 3 days ahead; cover and chill in the refrigerator—or freeze for up to 3 months. Let dough come to room temperature before baking.",
+        "Editor’s note: This recipe was first printed in our 2017 special issue ‘The Food We Crave’ as ‘Brown Butter and Toffee Chocolate Chip Cookies.’ Head this way for more of our favorite cookie recipes →"
+      ],
+      "note": "",
+      "source": "https://www.bonappetit.com/recipe/brown-butter-and-toffee-chocolate-chip-cookies",
+      "recipe": true
+    },
+    {
+      "key": "b0f9ddb271c1",
+      "id": "explore-b0f9ddb271c1",
+      "url": "https://www.bonappetit.com/recipe/new-years-day-black-eyed-peas",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-16T18:06:44.000Z",
+      "fetched": "2026-12-16T21:26:22.435Z",
+      "name": "Southern Black-Eyed Peas",
+      "image": "https://assets.bonappetit.com/photos/5a05fc0d3388d32a6ed54eba/16:9/w_4591,h_2582,c_limit/new-years-day-black-eyed-peas.jpg",
+      "icon": "🥓",
+      "course": "dinner",
+      "tags": [],
+      "meta": "Stovetop · Serves 8",
+      "ingredients": [
+        "2 Tbsp. extra-virgin olive oil, plus more for drizzling",
+        "4 oz. slab bacon, cut into ½\" pieces (optional)",
+        "1 medium onion, finely chopped",
+        "5 sprigs thyme, plus leaves for serving",
+        "4 garlic cloves, smashed",
+        "2 cups dried black-eyed peas, soaked overnight, drained",
+        "Kosher salt and freshly ground black pepper"
+      ],
+      "steps": [
+        "Warm 2 Tbsp. extra-virgin olive oil in a large saucepan on the stovetop over medium heat. Add 4 oz. slab bacon, cut into ½\" pieces (if using), and cook, stirring occasionally, until some of the fat begins to collect in the pan and bacon starts to look shiny, about 5 minutes.",
+        "Add 1 medium onion, finely chopped and cook, stirring occasionally, until golden and tender, about 5 minutes. Add 5 sprigs thyme, 4 garlic cloves, smashed, 2 cups dried black-eyed peas, soaked overnight, drained, and 8 cups cold water and bring to a simmer over medium-high.",
+        "Reduce heat to medium-low and simmer gently, skimming any foam from surface, until peas are tender, 35–45 minutes. Discard thyme; season with kosher salt.",
+        "To serve, drizzle peas with extra-virgin olive oil and top with thyme leaves and freshly ground black pepper. Do Ahead: Dried peas can be cooked 3 days ahead. Let cool; cover and chill. Editor’s note: This recipe was first printed in our December 2017 issue. Head this way for our Best New Year’s bites, sips, and tips →"
+      ],
+      "note": "",
+      "source": "https://www.bonappetit.com/recipe/new-years-day-black-eyed-peas",
+      "recipe": true
+    },
+    {
+      "key": "dfe8787acdfd",
+      "id": "explore-dfe8787acdfd",
+      "url": "https://www.skinnytaste.com/beef-ragu/",
+      "site": "Skinnytaste",
+      "sourceId": "skinnytaste",
+      "published": "2026-12-16T15:30:29.000Z",
+      "fetched": "2026-12-16T21:26:22.435Z",
+      "name": "Beef Ragu Recipe",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Chuck-Roast-Pasta-33-Skinnytaste-111226.jpg",
+      "icon": "🥩",
+      "course": "dinner",
+      "tags": [
+        "Pasta",
+        "Italian"
+      ],
+      "meta": "3 hrs 55 min · Stovetop · Serves 8",
+      "ingredients": [
+        "2 pounds chuck roast (cut into 2-inch pieces and trimmed of any excess fat)",
+        "2 ½ teaspoons kosher salt (divided)",
+        "¼ teaspoon black pepper",
+        "2 teaspoons olive oil (extra virgin )",
+        "1 medium yellow onion (diced)",
+        "3 medium carrots (peeled and diced (1 heaping cup))",
+        "2 celery ribs (diced)",
+        "6 cloves garlic (chopped)",
+        "3 tablespoons tomato paste",
+        "14-ounce can diced tomatoes",
+        "28-ounce can crushed tomatoes (Tuttorosso or San Marzano)",
+        "¾ cup water",
+        "1 teaspoon Italian seasoning",
+        "½ teaspoon red pepper flakes (optional, or less to taste)",
+        "1 large Parmesan cheese rind",
+        "1 ¼ pounds rigatoni (mezze rigatoni, pappardelle, or gluten-free pasta of choice)",
+        "Parmesan cheese and ricotta (optional, for serving)"
+      ],
+      "steps": [
+        "Pat the meat dry and season on all sides with 1 ½ teaspoons of salt and the pepper.",
+        "Heat the oil in a large dutch oven over medium high heat. Once the oil is shimmering, add the meat in an even layer. You may need to do this in batches to not overcrowd the pan. Sear the meat on all sides until evenly browned, about 8 minutes per batch. Remove the meat to a plate.",
+        "Add the onion, carrot, and celery to the pot and season with ½ teaspoon of salt. Cook, stirring occasionally, until the vegetables are beginning to soften, about 7 minutes. Add the garlic and the tomato paste and cook for 3-5 minutes, until evenly coating the vegetables. .",
+        "Add the browned meat, tomatoes, water, Italian seasoning, red pepper flakes (if using), parmesan cheese rind, and ½ teaspoon of salt to the pot. Bring the mixture up to a boil, then reduce the heat to low. Cover and cook, stirring occasionally, adding water if it gets too thick, until the meat is tender and easily shreds with a fork, about 2 ½ to 3 hours",
+        "When it’s almost ready, bring a large pot of salted water to a boil. Cook the pasta according to the box instructions for al dente. Reserve ½ cup of pasta water before draining.",
+        "Remove and discard the cheese rind. Use 2 forks to shred the meat into small pieces.",
+        "Add the cooked pasta to the pot and stir to combine. Cook for 2 minutes. Remove from heat. Serve the pasta topped with parmesan cheese and ricotta, if desired."
+      ],
+      "note": "",
+      "source": "https://www.skinnytaste.com/beef-ragu/",
+      "recipe": true
+    },
+    {
+      "key": "6e60f3aee221",
+      "id": "explore-6e60f3aee221",
+      "url": "https://www.budgetbytes.com/grape-jelly-meatballs/",
+      "site": "Budget Bytes",
+      "sourceId": "budgetbytes",
+      "published": "2026-12-16T14:30:00.000Z",
+      "fetched": "2026-12-16T21:26:22.435Z",
+      "name": "Grape Jelly Meatballs",
+      "image": "https://www.budgetbytes.com/wp-content/uploads/2026/12/1-Overhead-Wide-Crockpot-Grape-Jelly-Meatballs.jpg",
+      "icon": "🌶️",
+      "course": "side",
+      "tags": [
+        "Skillet Dinner",
+        "American"
+      ],
+      "meta": "1 hr 25 min · Slow cooker · Serves 6",
+      "ingredients": [
+        "1 lb. ground beef and pork 50/50 blend, $3.94*",
+        "1 large egg",
+        "⅓ cup plain breadcrumbs",
+        "1 Tbsp Worcestershire sauce 0.5 oz.,",
+        "½ tsp garlic powder",
+        "½ tsp onion powder",
+        "½ tsp salt",
+        "½ tsp black pepper",
+        "1 Tbsp cooking oil for stovetop method only, (0.5 oz.)",
+        "¾ cup grape jelly",
+        "¾ cup tomato based Chili sauce such as Heinz, $1.04**",
+        "2 tsp Worcestershire sauce"
+      ],
+      "steps": [
+        "Gather all ingredients and preheat the oven to 400°F.",
+        "Add the ground beef and pork, egg, breadcrumbs, Worcestershire sauce, garlic powder, onion powder, salt, and black pepper to a large bowl. Mix gently with your hands until just combined, being careful not to overwork the meat.",
+        "Divide the mixture into 24 equal portions (about 0.8 oz or 24 g each) and roll each portion into a meatball.",
+        "Arrange the meatballs in a single layer on a parchment-lined baking sheet. Bake for 10-12 minutes, until browned on the outside. They do not need to be fully cooked through at this stage. (If you'd rather use the stovetop, see my instructions below).",
+        "While the meatballs bake, combine the grape jelly, chili sauce, and Worcestershire sauce in a small bowl or measuring cup. Stir until the sauce is well combined.",
+        "Add the meatballs to the slow cooker and pour prepared sauce over meatballs. Gently stir to coat them in the sauce.",
+        "Cover and cook on LOW for 1 hour, gently stirring once or twice, until the meatballs are cooked through and the sauce is hot and glossy.",
+        "Serve warm with the sauce spooned over the meatballs.",
+        "After forming the meatballs, heat 1 Tbsp cooking oil in a large skillet over medium heat. Add the meatballs and cook for 5-6 minutes, turning occasionally, until browned on the outside but not cooked through.",
+        "Combine the grape jelly, chili sauce, and Worcestershire sauce in a bowl. Pour the sauce over the meatballs and gently stir to coat.",
+        "Reduce the heat to medium-low, cover, and simmer for 10-12 minutes, gently turning the meatballs occasionally, until cooked through and the sauce has thickened."
+      ],
+      "note": "",
+      "source": "https://www.budgetbytes.com/grape-jelly-meatballs/",
+      "recipe": true
+    },
+    {
       "key": "9553c3754f90",
       "id": "explore-9553c3754f90",
       "url": "https://damndelicious.net/2026/12/15/cranberry-brie-bites/",
@@ -187,7 +375,7 @@
       "name": "29 Easy Chicken Breast Recipes for Dinner",
       "image": "https://assets.bonappetit.com/photos/5fdbe110607088d75a57bc54/master/pass/BA0221coverfinal01_rev.jpg",
       "recipe": false,
-      "tries": 2
+      "tries": 3
     },
     {
       "key": "c675adb81a6a",
@@ -363,7 +551,7 @@
       "name": "9 Party Dips that Take 10 Minutes or Less",
       "image": "https://www.themediterraneandish.com/wp-content/uploads/2026/04/TMD-Haydari-Leads-01.jpg",
       "recipe": false,
-      "tries": 2
+      "tries": 3
     },
     {
       "key": "91e6ea544fdf",
