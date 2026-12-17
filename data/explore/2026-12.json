@@ -2,6 +2,64 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "f392b64ddc10",
+      "id": "explore-f392b64ddc10",
+      "url": "https://www.recipetineats.com/christmas-salad-mango-salad/",
+      "site": "RecipeTin Eats",
+      "sourceId": "recipetineats",
+      "published": "2026-12-17T05:00:00.000Z",
+      "fetched": "2026-12-17T18:06:29.467Z",
+      "name": "Christmas Salad",
+      "image": "https://www.recipetineats.com/tachyon/2026/12/Christmas-Salad-Mango-8.jpg",
+      "icon": "🥗",
+      "course": "side",
+      "tags": [
+        "Salad",
+        "Mediterranean"
+      ],
+      "meta": "1 hr 27 min · Oven · Serves 8",
+      "ingredients": [
+        "2 medium mangoes , ripe and juicy! Honey Gold, Kensington Pide and R2E2's are my favourite",
+        "½ pomegranate , or ¾ cup pomegranate arils (Note 1 for alternatives) – use other half for Christmas Baked Salmon!",
+        "8 lightly packed cups (120g) baby spinach (or baby rocket/arugula)",
+        "100g/3.5 oz goats cheese , crumbled yourself – substitute Danish feta (Note 2)",
+        "5 kale stems , big and leafy, leaves stripped off stems (5 tightly packed cups), torn into bite size pieces – sub baby rocket/arugula but skip marinating",
+        "1 tsp extra virgin olive oil",
+        "Pinch of salt and pepper",
+        "1 cup macadamia nuts , roughly chopped so the largest pieces are ~5mm/ 0.2\" (use the fine crumbs / dust too, they might be the best part!) (Note 4)",
+        "1 ½ tbsp (20g) unsalted butter",
+        "¼ cup white sugar regular/granulated or caster sugar / superfine",
+        "⅛ tsp cooking salt / kosher salt",
+        "2 ½ tbsp apple cider vinegar (Note 5)",
+        "⅓ cup extra virgin olive oil",
+        "1 tsp dijon mustard (or white wine vinegar or cider vinegar)",
+        "2 tsp honey",
+        "½ tsp cooking salt / kosher salt (halve for table salt, +50% for salt flakes)",
+        "¼ tsp black pepper",
+        "½ red onion , halved then finely sliced",
+        "¾ cup apple cider vinegar (enough to just cover onion)",
+        "1 tsp cooking salt / kosher salt (halve for table salt, +50% for salt flakes)",
+        "2 tsp white sugar"
+      ],
+      "steps": [
+        "Pickled onion: Put everything in bowl, leave 1 hr+. Marinated kale: Scrunch kale with oil, salt & pepper, set aside 30 min+. Toffee nuts: Stir over medium / medium high 5 – 7 min until candied, cool. Dressing: Shake in jar. Assemble layered, per directions below.",
+        "Quick pickled red onion – Dissolve sugar and salt in the vinegar Place ingredients in a bowl and mix. Set aside for 1 hour+ or until onion is softened (if in a rush, heat vinegar + make sure the onion is finely sliced = faster pickle ~30 min). Drain.",
+        "Marinated kale – Place kale in a bowl, drizzle with the olive oil, sprinkle with the salt and pepper. Use your hands to scrunch firmly for 20 seconds, then leave for 30 minutes. This will soften the kale leaves – much tastier than plain raw!",
+        "Candied macadamia nuts – Put the macadamia nuts (including all the dust / crumbs from chopping), butter, sugar and salt in a medium saucepan over medium high heat. Stir to combine, then leave for 5 to 7 minutes, stirring every now and then, until the sugar melts and coats the nuts (lower heat if you see sugar turning golden). Spread onto a piece of baking paper to cool, they will crisp up.",
+        "Dressing – Shake ingredients well in a jar, ensuring there is no honey left on the bottom of the jar. (I find shaking effective, but you can whisk in a jug if you prefer).",
+        "Remove pomegranate seeds – Cut pomegranate in half. Over a bowl, turn cut face downwards in your hand, then use a wooden spoon to (very!) firmly smack the back of the pomegranate. The seeds will fly out through your fingers into the bowl. It's very satisfying!!!",
+        "Keep smacking until all seeds are out. Pick out any white pith that fell out, then use seeds per recipe. (We only need ½ a pomegranate, use the other half for Christmas Baked Salmon or Pavlova!)",
+        "Slice mango (video helpful!) – Cut the cheeks off the mango. Stand it upright, pointy side up, then slice down either side of the large, flat seed, cutting as close to the seed as possible to remove the two fleshy cheeks. Using a large (preferably thin-edged) spoon to scoop the flesh out, then slice thinly (~3 – 5mm / ⅛ – 1/5\").",
+        "Dress greens lightly – Place kale, spinach leaves, 1 sliced mango cheek and ½ the red onion in a giant bowl. Drizzle with about ⅔ of the Dressing then toss very well.",
+        "Layer half – Pour half kale/spinach into a large serving bowl. Sprinkle/scatter with ⅓ EACH of macadamia, goats cheese (crumbled) and pomegranates.",
+        "Presentation layer – Top with remaining kale & spinach. Fan remaining mango out across surface, sprinkle with remaining goats cheese, macadamia nuts and pomegranate seeds. Drizzle over remaining dressing just before serving.",
+        "Serving – Best served freshly assembled but this salad will hold up much better than most because kale doesn't go as soggy once dressing, it's even good the next day!"
+      ],
+      "note": "",
+      "source": "https://www.recipetineats.com/christmas-salad-mango-salad/",
+      "recipe": true
+    },
+    {
       "key": "e70c258cd36f",
       "id": "explore-e70c258cd36f",
       "url": "https://www.bonappetit.com/gallery/lasagna-recipes",
@@ -12,7 +70,7 @@
       "name": "19 Lasagna Recipes, From Sunday Projects to Weeknight Shortcuts",
       "image": "https://assets.bonappetit.com/photos/63dadf5316330e47d621f630/master/pass/0201023-spinach-ricotta-lasagna-lede.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "4ff90b485449",
