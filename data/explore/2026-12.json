@@ -2,6 +2,105 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "0b8d7d490953",
+      "id": "explore-0b8d7d490953",
+      "url": "https://www.wellplated.com/christmas-mimosa-ice-cubes/",
+      "site": "Well Plated",
+      "sourceId": "wellplated",
+      "published": "2026-12-19T16:34:05.000Z",
+      "fetched": "2026-12-19T17:23:11.807Z",
+      "name": "Christmas Mimosa Ice Cubes",
+      "image": "https://www.wellplated.com/wp-content/uploads/2026/12/Christmas-Mimosa-Ice-Cubes.jpg",
+      "icon": "🍽️",
+      "course": "drink",
+      "tags": [],
+      "meta": "6 hrs 5 min · Serves 1",
+      "ingredients": [
+        "Fresh rosemary sprigs",
+        "Fresh cranberries",
+        "Orange juice",
+        "Dry sparkling wine (brut) such as cava, prosecco, or champagne"
+      ],
+      "steps": [
+        "Snip the rosemary into 1-inch pieces. Arrange in a circle in the molds of a donut pan.",
+        "Scatter fresh cranberries in a circle on top of the rosemary.",
+        "Pour in orange juice, filling almost to the top. Freeze overnight.",
+        "To serve, place an ice cube in the bottom of a glass. Top with sparkling wine."
+      ],
+      "note": "",
+      "source": "https://www.wellplated.com/christmas-mimosa-ice-cubes/",
+      "recipe": true
+    },
+    {
+      "key": "6601a4d89225",
+      "id": "explore-6601a4d89225",
+      "url": "https://www.bonappetit.com/gallery/puff-pastry-recipes",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-19T00:04:40.000Z",
+      "fetched": "2026-12-19T17:23:11.807Z",
+      "name": "29 Puff Pastry Recipes, Both Sweet and Savory",
+      "image": "https://assets.bonappetit.com/photos/65948a32987934d8959558b5/master/pass/BA0224onions02-LEDE.jpg",
+      "recipe": false,
+      "tries": 1
+    },
+    {
+      "key": "69cb4ca82555",
+      "id": "explore-69cb4ca82555",
+      "url": "https://www.bonappetit.com/recipe/best-chicken-and-dumplings",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-18T20:40:27.000Z",
+      "fetched": "2026-12-19T17:23:11.807Z",
+      "name": "BA’s Best Chicken and Dumplings",
+      "image": "https://assets.bonappetit.com/photos/58a35448476e2c92337165d3/16:9/w_4991,h_2807,c_limit/bas-best-chicken-and-dumplings.jpg",
+      "icon": "🍗",
+      "course": "dinner",
+      "tags": [
+        "Soup"
+      ],
+      "meta": "Stovetop · Serves 6",
+      "ingredients": [
+        "4 chicken legs (thigh and drumstick; about 3 lb.)",
+        "1 leek, pale-green and white parts only",
+        "4 carrots, 1 whole, 3 chopped into ½\" rounds",
+        "4 celery stalks, 1 whole, 3 chopped into ½\" pieces",
+        "1 medium yellow onion, chopped, divided",
+        "3 garlic cloves, smashed",
+        "4 sprigs fresh thyme",
+        "Parsley stems from ½ bunch",
+        "1 bay leaf",
+        "2 tsp. whole black peppercorns",
+        "1 Tbsp. plus 2 tsp. Diamond Crystal or 2½ tsp. Morton kosher salt, divided, plus more",
+        "½ cup chicken fat (schmaltz) or unsalted butter, melted, divided",
+        "Freshly ground black pepper",
+        "1½ cups (188 g) all-purpose flour, divided",
+        "2 tsp. baking powder",
+        "¼ tsp. baking soda",
+        "½ cup plus 2 Tbsp. buttermilk",
+        "½ cup heavy cream",
+        "Chopped chives (for serving)"
+      ],
+      "steps": [
+        "Bring 4 chicken legs (thigh and drumstick; about 3 lb.), 1 leek, pale-green and white parts only, 1 whole carrot, 1 whole celery stalk, ½ medium yellow onion, chopped, 3 garlic cloves, smashed, 4 sprigs thyme, parsley stems from ½ bunch, 1 bay leaf, 2 tsp.",
+        "whole peppercorns, and 3 quarts water to a simmer in a large Dutch oven or wide pot over medium-high heat. Cook, uncovered, reducing heat as needed to maintain a simmer, until chicken is cooked through and meat pulls easily from the bones, 40–50 minutes.",
+        "Transfer cooked chicken to a plate and let sit until cool enough to handle. Shred chicken into bite-size pieces, discarding skin, bones, and excess fat. Cover shredded chicken with foil to keep warm; set aside.",
+        "Strain chicken stock through a fine-mesh sieve into a large bowl; discard solids. Wipe out pot, pour stock back in, and bring to a simmer. Stir in 1 Tbsp. plus 1 tsp. Diamond Crystal or 2 tsp. Morton kosher salt.",
+        "Heat ¼ cup plus 1 Tbsp. chicken fat (schmaltz) or unsalted butter, melted, in a large skillet over medium.",
+        "Cook 3 carrots, chopped into ½\" rounds, 3 celery stalks, chopped into ½\" pieces, and remaining ½ medium yellow onion, chopped, stirring occasionally, until vegetables are softened but not completely tender, 8–10 minutes; season with salt and freshly ground black pepper.",
+        "Add ½ cup (63 g) all-purpose flour and cook, stirring, until vegetables are coated, about 1 minute. Scrape vegetable mixture into simmering stock and whisk until liquid is slightly thickened and no lumps remain; continue to cook until vegetables are tender, 10–15 minutes.",
+        "Meanwhile, whisk 2 tsp. baking powder, ¼ tsp. baking soda, 1 tsp. Diamond Crystal or ½ tsp. Morton kosher salt, ¼ tsp. freshly ground pepper, and remaining 1 cup (125 g) all-purpose flour in a medium bowl. Whisk ½ cup plus 2 Tbsp. buttermilk and remaining 3 Tbsp.",
+        "chicken fat (schmaltz) or unsalted butter, melted, in a small bowl. Fold buttermilk mixture into dry ingredients just until dumpling dough comes together (be careful not to overmix or dumplings will be tough).",
+        "Add ½ cup heavy cream and reserved chicken to stew and return to a simmer. Drop tablespoon-size portions of dough into stew (don’t worry if they aren’t perfect, they will puff up as they cook). Reduce heat to low, cover, and cook 10 minutes.",
+        "Uncover and check dumplings for doneness: They should be puffed and cover the surface of the stew. To check that they’re cooked through, remove a dumpling and cut it in half; the interior should resemble a soft dinner roll. If dumplings aren’t fully cooked, cover and cook 2 minutes more.",
+        "Divide chicken soup and dumplings among bowls, then top with chopped chives. Do Ahead: Chicken stew (without dumplings) can be made 3 days ahead. Let cool; cover and chill. Return to a simmer before adding freshly prepared dumpling dough.",
+        "Editor’s note: This recipe was first published in February 2017 as part of BA’s Best, our vault of the Test Kitchen’s definitive takes on iconic dishes. It has been updated with additional cooking guidance. Head this way for more of our favorite comfort food recipes →"
+      ],
+      "note": "",
+      "source": "https://www.bonappetit.com/recipe/best-chicken-and-dumplings",
+      "recipe": true
+    },
+    {
       "key": "59a069d1c66a",
       "id": "explore-59a069d1c66a",
       "url": "https://www.skinnytaste.com/free-7-day-healthy-meal-plan-dec-21-27/",
@@ -12,7 +111,7 @@
       "name": "Free 7 Day Healthy Meal Plan (Dec 21-27)",
       "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Week_573_Dec-21-Dec-27-600x750.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "ea5e7ec7aea2",
@@ -1218,6 +1317,39 @@
       ],
       "note": "",
       "source": "https://www.skinnytaste.com/slow-cooker-lemon-feta-chicken/",
+      "recipe": true
+    },
+    {
+      "key": "cd8b9ba8bed1",
+      "id": "explore-cd8b9ba8bed1",
+      "url": "https://pinchofyum.com/3-ingredient-apple-dip",
+      "site": "Pinch of Yum",
+      "sourceId": "pinchofyum",
+      "published": "2026-12-10T15:29:21.000Z",
+      "fetched": "2026-12-19T17:23:11.807Z",
+      "name": "3-Ingredient Apple Dip",
+      "image": "https://pinchofyum.com/tachyon/3-Ingredient-Apple-Dip-scaled.jpg",
+      "icon": "🍽️",
+      "course": "side",
+      "tags": [
+        "Sauce",
+        "Mediterranean"
+      ],
+      "meta": "5 min · Serves 4",
+      "ingredients": [
+        "1 cup plain whole milk Greek yogurt",
+        "¼ cup peanut butter",
+        "2 tablespoons honey (more or less to taste)",
+        "1–2 tablespoons water"
+      ],
+      "steps": [
+        "Melt Peanut Butter: Melt your peanut butter in a microwave safe bowl for about 15 seconds, until soft and runny.",
+        "Mix Dip Together: Add yogurt, honey, and peanut butter to a bowl. Mix until it comes together.",
+        "Add Water As Needed: Add the water as needed to get a smooth consistency. (This is somewhat dependent on how thick your yogurt is, but I find that this is where the magic happens – the texture changes into more of an emulsion that is light and fluffy.)",
+        "Serve: Serve with apple slices!"
+      ],
+      "note": "",
+      "source": "https://pinchofyum.com/3-ingredient-apple-dip",
       "recipe": true
     },
     {
