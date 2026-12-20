@@ -73,5 +73,335 @@
   "title": "Week of December 20",
   "updatedAt": 1797751186669,
   "weekOf": "2026-12-20",
-  "groceriesRequested": "2026-12-20T07:19:46.579Z"
+  "groceriesRequested": "2026-12-20T07:19:46.579Z",
+  "groceries": [
+    {
+      "icon": "🥦",
+      "label": "Produce",
+      "items": [
+        {
+          "name": "1 medium yellow onion",
+          "detail": "diced into the soup base",
+          "amazon": "yellow onion",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "3 celery stalks",
+          "detail": "diced into the soup base",
+          "amazon": "celery",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "3 medium carrots",
+          "detail": "peeled and diced into the soup base",
+          "amazon": "carrots",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "8 cloves garlic",
+          "detail": "4 cloves sliced and sautéed into the soup, half reserved for finishing drizzle · 4 cloves minced into the curry sauce",
+          "amazon": "garlic bulb",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic",
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        },
+        {
+          "name": "3–4 cups shredded Swiss chard or kale",
+          "detail": "stirred in at the end until tender",
+          "amazon": "swiss chard",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "1 pint cherry tomatoes",
+          "detail": "cooked in a pan until jammy and served alongside",
+          "amazon": "cherry tomatoes",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "2 limes",
+          "detail": "juice of 1 squeezed into the curry sauce; remaining for serving",
+          "amazon": "limes",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 small piece fresh ginger",
+          "detail": "1 tsp grated into the curry sauce",
+          "amazon": "fresh ginger root",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 small bunch fresh cilantro or basil",
+          "detail": "torn over the top to garnish",
+          "amazon": "fresh cilantro",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        }
+      ]
+    },
+    {
+      "icon": "🥩",
+      "label": "Protein",
+      "items": [
+        {
+          "name": "4 large links (1 lb) sweet Italian sausage",
+          "detail": "browned and broken into the soup",
+          "amazon": "sweet italian sausage links",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "4 salmon fillets (5–6 oz each)",
+          "detail": "seasoned, seared, and finished in the coconut curry sauce",
+          "amazon": "salmon fillets skin on",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        }
+      ]
+    },
+    {
+      "icon": "🧈",
+      "label": "Dairy & Refrigerated",
+      "items": [
+        {
+          "name": "Pecorino Romano, wedge or pre-grated",
+          "detail": "grated over bowls to finish",
+          "amazon": "pecorino romano cheese",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "2 Tbsp butter",
+          "detail": "melted in the pan to start the curry sauce",
+          "amazon": "unsalted butter",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        }
+      ]
+    },
+    {
+      "icon": "🫙",
+      "label": "Pantry & Canned",
+      "items": [
+        {
+          "name": "¼ cup + 1 Tbsp olive oil",
+          "detail": "¼ cup divided for browning sausage, sautéing vegetables, and finishing garlic drizzle · 1 Tbsp for searing the salmon",
+          "amazon": "extra virgin olive oil",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic",
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        },
+        {
+          "name": "2 cups brown lentils",
+          "detail": "sorted, rinsed, and simmered until tender",
+          "amazon": "brown lentils dried",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "1 (28 oz) can crushed tomatoes",
+          "detail": "stirred into the soup to build the base",
+          "amazon": "crushed tomatoes canned",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "6 cups chicken broth",
+          "detail": "the liquid base of the soup",
+          "amazon": "chicken broth low sodium",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "2 (13.5 oz) cans full-fat coconut milk",
+          "detail": "1 can used to cook the rice · 1 can whisked into the curry sauce",
+          "amazon": "coconut milk full fat canned",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 Tbsp tomato paste",
+          "detail": "stirred into the curry sauce for depth",
+          "amazon": "tomato paste",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 tsp honey or maple syrup",
+          "detail": "balanced into the curry sauce",
+          "amazon": "honey",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 Tbsp soy sauce",
+          "detail": "whisked into the curry sauce for umami",
+          "amazon": "soy sauce",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "2 cups jasmine rice",
+          "detail": "cooked in coconut milk and served as the base",
+          "amazon": "jasmine rice",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        }
+      ]
+    },
+    {
+      "icon": "🌿",
+      "label": "Spices",
+      "items": [
+        {
+          "name": "Kosher salt",
+          "detail": "seasoning throughout the soup and to taste",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic",
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        },
+        {
+          "name": "Black pepper",
+          "detail": "seasoning throughout the soup · ½ tsp to season the salmon",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic",
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        },
+        {
+          "name": "Red pepper flakes",
+          "detail": "optional pinch added to the soup base",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "2 bay leaves",
+          "detail": "simmered in the soup and discarded before serving",
+          "from": [
+            "lentil-soup-with-sausage-chard-and-garlic"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "1 tsp curry powder",
+          "detail": "toasted in butter with the aromatics for the sauce",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "½ tsp turmeric",
+          "detail": "toasted with the curry powder for color and warmth",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "½ tsp paprika",
+          "detail": "rubbed onto the salmon before searing",
+          "from": [
+            "one-pan-coconut-curry-salmon"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        }
+      ],
+      "note": "Check pantry before ordering — you likely have most of these."
+    }
+  ],
+  "groceriesFor": [
+    "lentil-soup-with-sausage-chard-and-garlic",
+    "one-pan-coconut-curry-salmon"
+  ],
+  "groceriesIngs": {
+    "lentil-soup-with-sausage-chard-and-garlic": "1:wccq13u4kh",
+    "one-pan-coconut-curry-salmon": "1:5mmzw9k837"
+  },
+  "groceriesAt": "2026-12-20T07:20:42.812Z",
+  "groceriesServed": "2026-12-20T07:19:46.579Z"
 }
