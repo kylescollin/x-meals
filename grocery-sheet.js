@@ -346,22 +346,36 @@
     return 'pantry';
   }
 
-  // Keyword → section. Order matters: earlier, more specific phrases win.
+  // Keyword → section, for hand-added items. No model call: this runs on the
+  // phone the moment the item is typed. The LONGEST keyword found in the name
+  // wins ("peanut butter" beats "butter", "eggplant" beats "egg"), and a keyword
+  // only counts at the start of a word ("tea" is not in "steak"). On a tie the
+  // earlier group wins. Nothing matched → pantry.
   var CLASSIFY = [
-    ['spices', ['black pepper','peppercorn','ground pepper','white pepper','cayenne','chili powder','chilli powder','garlic powder','onion powder','cumin','paprika','cinnamon','oregano','thyme','rosemary','turmeric','coriander','nutmeg','bay leaf','seasoning','spice','salt']],
-    ['protein',['chicken','beef','pork','turkey','salmon','tuna','shrimp','prawn','tofu','tempeh','bacon','sausage','steak','ground ','mince','lamb','cod','tilapia','meatball','hot dog','deli','ham ','meat']],
-    ['dairy',  ['milk','cheese','yogurt','yoghurt','butter','heavy cream','sour cream','half-and-half','half and half','cream cheese','kefir','egg']],
-    ['produce',['bell pepper','jalapeno','jalapeño','lettuce','spinach','kale','arugula','cucumber','tomato','onion','garlic','shallot','scallion','green onion','carrot','celery','broccoli','cauliflower','potato','sweet potato','avocado','lemon','lime','orange','apple','banana','grape','berry','berries','strawberr','blueberr','mushroom','zucchini','squash','cilantro','parsley','basil','mint','ginger','cabbage','corn','pepper','fruit','vegetable','veggie','greens','herb']],
-    ['pantry', ['rice','pasta','noodle','bean','lentil','chickpea','canned','can of','sauce','olive oil','oil','vinegar','flour','sugar','broth','stock','soy sauce','bread','tortilla','cereal','oat','peanut butter','almond butter','honey','maple','chip','cracker','coconut milk','tomato paste','salsa','ketchup','mustard','mayo','jam','jelly','snack','water','coffee','tea','wine','soda','paper towel','napkin','foil','wrap','bag','soap','detergent']]
+    ['spices', ['black pepper','peppercorn','ground pepper','white pepper','red pepper flake','cayenne','chili powder','chilli powder','garlic powder','onion powder','garlic salt','cumin','paprika','cinnamon','oregano','thyme','rosemary','turmeric','coriander','nutmeg','bay leaf','bay leaves','seasoning','spice','salt','vanilla','clove','cardamom','curry powder','italian herb','dried ']],
+    ['protein',['chicken','beef','pork','turkey','salmon','tuna','shrimp','prawn','tofu','tempeh','bacon','sausage','steak','ground ','mince','lamb','cod','tilapia','halibut','trout','fish','crab','lobster','scallop','meatball','hot dog','deli','ham ','meat','chorizo','pepperoni','salami','prosciutto','brisket','rib','wing','thigh','drumstick','duck']],
+    ['dairy',  ['milk','cheese','yogurt','yoghurt','butter','cream','heavy cream','sour cream','half-and-half','half and half','cream cheese','kefir','egg','mozzarella','parmesan','cheddar','feta','ricotta','margarine','hummus','juice','orange juice','apple juice','frozen','ice cream','pizza dough','pie crust','puff pastry']],
+    ['produce',['bell pepper','jalapeno','jalapeño','lettuce','romaine','spinach','kale','arugula','chard','cucumber','tomato','onion','garlic','shallot','scallion','green onion','leek','chive','carrot','celery','broccoli','cauliflower','brussels sprout','brussel sprout','sprout','asparagus','green bean','snap pea','snow pea','eggplant','artichoke','beet','radish','fennel','bok choy','turnip','parsnip','okra','potato','sweet potato','yam','pumpkin','butternut','avocado','lemon','lime','orange','apple','banana','grape','grapefruit','pear','peach','plum','mango','pineapple','melon','watermelon','cantaloupe','kiwi','cherry','cherries','pomegranate','berry','berries','strawberr','blueberr','raspberr','blackberr','cranberr','mushroom','zucchini','squash','cilantro','parsley','basil','mint','dill','ginger','cabbage','corn','pepper','fruit','vegetable','veggie','greens','herb','salad','slaw']],
+    ['pantry', ['rice','pasta','noodle','bean','lentil','chickpea','canned','can of','sauce','olive oil','oil','vinegar','flour','sugar','broth','stock','chicken broth','chicken stock','beef broth','beef stock','vegetable broth','vegetable stock','soy sauce','fish sauce','bread','tortilla','cereal','oat','peanut butter','almond butter','nut butter','honey','maple','chip','cracker','coconut milk','tomato paste','tomato sauce','canned tomato','crushed tomato','diced tomato','lemon juice','lime juice','applesauce','apple sauce','corn starch','cornstarch','cornmeal','corn tortilla','popcorn','salsa','ketchup','mustard','mayo','jam','jelly','snack','water','coffee','tea','wine','soda','soup','cream of mushroom','cream of chicken','pie','cake','cookie','bun','bagel','muffin','paper towel','napkin','foil','wrap','bag','soap','detergent']]
   ];
 
   function classify(name) {
     var n = ' ' + (name || '').toLowerCase() + ' ';
+    var best = 'pantry', bestLen = 0;
     for (var i = 0; i < CLASSIFY.length; i++) {
-      var sect = CLASSIFY[i][0], words = CLASSIFY[i][1];
-      for (var j = 0; j < words.length; j++) { if (n.indexOf(words[j]) > -1) return sect; }
+      var words = CLASSIFY[i][1];
+      for (var j = 0; j < words.length; j++) {
+        var w = words[j];
+        if (w.length <= bestLen) continue;
+        var at = n.indexOf(w);
+        while (at > -1) {
+          var prev = n.charAt(at - 1);
+          if (!(prev >= 'a' && prev <= 'z')) { best = CLASSIFY[i][0]; bestLen = w.length; break; }
+          at = n.indexOf(w, at + 1);
+        }
+      }
     }
-    return 'pantry';
+    return best;
   }
 
   function getOrCreateSection(key) {
@@ -395,7 +409,9 @@
     Object.keys(map).sort().forEach(function (id) {
       var it = map[id];
       if (!it || !it.name) return;
-      var sec = getOrCreateSection(it.section || 'pantry');
+      // Sorted by name every time it's drawn, not by the section stored when it
+      // was added — so a better keyword list fixes items already on the list.
+      var sec = getOrCreateSection(classify(it.name));
       var row = document.createElement('div');
       row.className = 'item custom';
       row.setAttribute('data-id', id);
