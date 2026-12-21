@@ -43,6 +43,17 @@ html{
   -webkit-tap-highlight-color:transparent;
 }
 
+/* Text stays the size it was designed at when the phone is rotated. Without
+   this, iOS Safari inflates text in landscape ("text autosizing") and, in the
+   home-screen app especially, leaves it inflated after rotating back to
+   portrait. Set on the root so it covers every page and every overlay
+   (grocery sheet, cooking mode, recipe detail). Pinch-zoom and the system
+   text-size setting are unaffected. */
+html{
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+}
+
 /* Chrome and controls shouldn't be text-selectable — long-pressing a nav tab
    or a button should feel like a native control, not a web page.
    Deliberately NOT applied to recipe text, ingredients, steps or notes, which
