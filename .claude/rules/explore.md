@@ -15,9 +15,39 @@ paths:
 
 Loads when you touch the Explore tab or the feed script.
 
-A Pinterest-style grid of new recipes pulled from food blogs, on its own tab (`explore.html`). The
-feed is **static JSON written by CI** and read straight from GitHub Pages; Firebase holds only what
-the two of you do with it.
+New recipes pulled from food blogs, on its own tab (`explore.html`). It opens on a **card stack**
+for sorting them one at a time, with a Pinterest-style grid one tap away. The feed is **static JSON
+written by CI** and read straight from GitHub Pages; Firebase holds only what the two of you do
+with it.
+
+## Three views: Sort, Browse, Passed
+
+A segmented control under the title switches between them. Nothing about the view is persisted;
+the tab always opens on Sort.
+
+- **Sort** (the default). One undecided dinner at a time, newest first: big photo, name, blog and
+  time. Swipe right or tap **I'd cook this** and it is **starred** — the very same
+  `/explore/starred/<key>` the star in the recipe view writes, so there is one list of wanted
+  recipes, not two. Swipe left or tap **Pass** and it is passed (below). **Later** sends the card
+  to the back for this visit only (in memory; it is back in its place next time). **Undo** steps
+  back through this visit's decisions. A tap on the card opens the recipe view. The stack is
+  `queue()` in `explore.js`: readable, a dinner, not hidden, not starred, not passed by this
+  person, not already in the collection. It ignores the search field and the filter sheet. When it
+  runs out: "All caught up" and a button to Browse.
+- **Browse**. The grid: **starred recipes first, then the rest, newest first**, without anything
+  this person passed. Search and the filter sheet act here.
+- **Passed**. The same grid over only what this person passed, each tile with a **Put back** pill
+  that returns it to the stack. Search and filters act here too.
+
+**A pass is the soft no.** `/explore/passed/<uid>/<key> = <ms>` — **per person** (keyed by the
+Firebase uid), reversible for ever, never hides anything from the other phone. A pass stops
+counting the moment the recipe is starred by either of you or saved (`isPassed`), and starring a
+recipe deletes your own pass on it. "Not for us" is unchanged: shared, permanent after its Undo
+toast, and reached only from the recipe view.
+
+The page loads the newest month, shows the stack, then loads every other month in the background
+so the counts on the control are whole; entering Browse or Passed waits for that, because the grid
+orders across all months. There is no infinite scroll any more.
 
 ## How it's built
 
@@ -87,7 +117,8 @@ grid to the starred recipes — star or un-star with it on and the grid redraws 
 AND-ed with Course like any other group, so a starred dessert needs its course picked too),
 **Course** (one chip per course, **Dinners picked by default**), **Blog** (one chip per entry in `sources.json`), then Type of dish, Cuisine, Total time,
 How it cooks and Main protein, read from each item's `tags`, `meta` and ingredients exactly as the
-Recipes page reads them. A group sitting on its defaults counts as no filter, so the button's badge
+Recipes page reads them. The pool the chip counts are taken over is the current view's (Browse:
+everything not passed; Passed: only the passed). A group sitting on its defaults counts as no filter, so the button's badge
 reads 0 with only Dinners picked; un-ticking Dinners shows every course. **Clear all** returns to
 Dinners, not to nothing. Opening the sheet, searching, or picking anything loads every month first
 so the chip counts are complete (the feed is a handful of small files). Blog recipes often carry
@@ -95,6 +126,7 @@ no time ("Oven · Serves 12"), so `parseMethods` finds the method wherever it si
 one way the shared parser differs from what `recipes.html` used to do inline.
 
 ```
+/explore/passed/<uid>/<key> = <ms>        "Pass" — out of that person's stack and grid only
 /explore/hidden/<key>   = <ms>            "Not for us" — gone from both phones
 /explore/starred/<key>  = <ms>            starred: kept for later, NOT in the collection
 /explore/saved/<key>    = "<recipe id>"   in the collection

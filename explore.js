@@ -8,6 +8,15 @@
  *   /explore/starred/<key> = <ms>         starred — kept for later, NOT saved
  *   /explore/saved/<key>  = "<recipe id>" in the collection (added from the
  *                                         starred list on the Recipes tab)
+ *   /explore/passed/<uid>/<key> = <ms>    "Pass" — a soft, per-person no:
+ *                                         out of that person's stack and grid,
+ *                                         kept under Passed, never deleted
+ *
+ * The page has three views, switched by the control under the title:
+ *   Sort    (the default) one card at a time — swipe right "I'd cook this"
+ *           (the star), left "Pass", or put it off with Later
+ *   Browse  the grid: starred first, then everything not passed, newest first
+ *   Passed  the grid of what this person passed on, each with "Put back"
  *
  * Filtering is the same sheet the Recipes tab uses (recipe-filters.js), with
  * three groups of its own: a ★ Favorites chip (the starred ones), Course
@@ -54,13 +63,14 @@ function canonical(url) {
 }
 
 // ── Load everything the page needs, in parallel ─────────────────────────
-const [recipesData, sources, manifest, hiddenMap, savedMap, starredMap] = await Promise.all([
+const [recipesData, sources, manifest, hiddenMap, savedMap, starredMap, passedMap] = await Promise.all([
   fetch('data/recipes.json').then((r) => r.json()).catch(() => ({ recipes: [] })),
   fetch('data/explore/sources.json').then((r) => r.ok ? r.json() : []).catch(() => []),
   fetch('data/explore/manifest.json', { cache: 'no-cache' }).then((r) => r.ok ? r.json() : null).catch(() => null),
   fbGet('/hidden'),
   fbGet('/saved'),
-  fbGet('/starred')
+  fbGet('/starred'),
+  fbGet('/passed/' + user.uid)
 ]);
 
 const RECIPES  = recipesData.recipes || [];
@@ -73,6 +83,10 @@ RECIPES.forEach((r) => {
 const hidden = hiddenMap && typeof hiddenMap === 'object' ? hiddenMap : {};
 const saved  = savedMap  && typeof savedMap  === 'object' ? savedMap  : {};
 const starred = starredMap && typeof starredMap === 'object' ? starredMap : {};
+// Passes are per person (the star and "Not for us" are shared): what one of
+// you waves past is still in the other's stack.
+const passed = passedMap && typeof passedMap === 'object' ? passedMap : {};
+const PASSED_PATH = '/passed/' + user.uid + '/';
 
 const months = (manifest && manifest.months) || [];
 const items  = [];           // every loaded item, newest first
@@ -81,6 +95,7 @@ const byUrl  = {};
 let nextMonth = 0;
 let loading = false;
 let query = '';
+let view = 'sort';           // 'sort' | 'browse' | 'passed'
 
 const els = {
   hm:      document.getElementById('hm'),
@@ -90,8 +105,13 @@ const els = {
   empty:   document.getElementById('empty'),
   grid:    document.getElementById('grid'),
   cols:    [document.getElementById('col-a'), document.getElementById('col-b')],
-  more:    document.getElementById('more'),
   foot:    document.getElementById('foot'),
+  seg:     document.getElementById('seg'),
+  nSort:   document.getElementById('n-sort'),
+  nPassed: document.getElementById('n-passed'),
+  deck:    document.getElementById('deck'),
+  done:    document.getElementById('deck-done'),
+  acts:    document.getElementById('acts'),
   toast:   document.getElementById('toast')
 };
 
@@ -122,6 +142,7 @@ function toggleStar(it) {
   if (on) {
     starred[it.key] = Date.now();
     fbPut('/starred/' + it.key, starred[it.key]);
+    clearPass(it);             // a star outranks an earlier pass
   } else {
     delete starred[it.key];
     fbDelete('/starred/' + it.key);
@@ -130,9 +151,16 @@ function toggleStar(it) {
   if (tile) tile.classList.toggle('starred', on);
   // With ★ Favorites picked, the grid is the starred ones: redraw it now
   // (the recipe view is open over it). Either way the chip's count moved.
-  if (Object.keys(filters.selected.fav || {}).length) render(true);
+  if (view === 'passed' || Object.keys(filters.selected.fav || {}).length) render();
   filters.refresh();
+  refreshSort();
   return on;
+}
+
+function clearPass(it) {
+  if (!passed[it.key]) return;
+  delete passed[it.key];
+  fbDelete(PASSED_PATH + it.key);
 }
 
 function hide(it) {
@@ -142,13 +170,14 @@ function hide(it) {
   if (tile) tile.remove();
   fbPut('/hidden/' + it.key, hidden[it.key]);
   refreshEmpty();
-  refreshCount();
+  refreshSort();
   toast('Hidden', {
     label: 'Undo',
     onClick() {
       delete hidden[it.key];
       fbDelete('/hidden/' + it.key);
-      render(true);
+      render();
+      refreshSort();
     }
   });
 }
@@ -207,7 +236,16 @@ function facetOf(it) {
   return it._facet;
 }
 
-function pool() { return items.filter((it) => it.recipe && !hidden[it.key]); }
+// A pass only counts while the recipe is neither starred (by either of you)
+// nor already in the collection.
+function isPassed(it) { return !!passed[it.key] && !starred[it.key] && !savedId(it); }
+// What the grid can show at all: readable, not hidden, and on the right side
+// of the Browse / Passed split.
+function inView(it) {
+  if (!it.recipe || hidden[it.key]) return false;
+  return (view === 'passed') === isPassed(it);
+}
+function pool() { return items.filter(inView); }
 function textOK(it) { return !query || haystack(it).indexOf(query) !== -1; }
 
 const G = RecipeFilters.groups;
@@ -233,17 +271,14 @@ const filters = RecipeFilters.attach({
   onOpen:    loadAll,
   onChange:  async () => {
     if (filters.activeCount()) await loadAll();
-    render(true);
+    render();
     filters.refresh();
   }
 });
 
 // ── Rendering ───────────────────────────────────────────────────────────
-let renderedUpTo = 0;
-
 function visible(it) {
-  if (!it.recipe || hidden[it.key]) return false;
-  return filters.matches(it.key) && textOK(it);
+  return inView(it) && filters.matches(it.key) && textOK(it);
 }
 
 function haystack(it) {
@@ -274,6 +309,7 @@ function tile(it) {
     '<div class="xt-body"><div class="xt-name">' + escHtml(it.name) + '</div>' +
       '<div class="xt-sub">' + escHtml(subline(it)) + '</div></div>' +
     '<span class="xt-saved">Saved</span>' +
+    '<button type="button" class="xt-back">Put back</button>' +
     '<span class="xt-star" aria-label="Favorite">' + RecipeCard.STAR_SVG + '</span>';
   const im = el.querySelector('img');
   if (im) {
@@ -290,6 +326,15 @@ function tile(it) {
       im.remove();
     });
   }
+  el.querySelector('.xt-back').addEventListener('click', (e) => {
+    e.stopPropagation();
+    clearPass(it);
+    el.remove();
+    refreshEmpty();
+    refreshSort();
+    filters.refresh();
+    toast('Back in your stack');
+  });
   el.addEventListener('click', () => open(it));
   return el;
 }
@@ -302,15 +347,14 @@ function shorterCol() {
   return els.cols[0].offsetHeight <= els.cols[1].offsetHeight ? els.cols[0] : els.cols[1];
 }
 
-/** Append whatever is new; `reset` rebuilds from scratch (after a filter). */
-function render(reset) {
-  if (reset) {
-    els.cols.forEach((c) => { c.innerHTML = ''; });
-    renderedUpTo = 0;
-  }
-  for (; renderedUpTo < items.length; renderedUpTo++) {
-    const it = items[renderedUpTo];
-    if (visible(it)) shorterCol().appendChild(tile(it));
+/** Rebuild the grid: the starred ones first, then the rest, newest first. */
+function render() {
+  els.cols.forEach((c) => { c.innerHTML = ''; });
+  if (view !== 'sort') {
+    const shown = items.filter(visible);
+    shown.filter((it) => starred[it.key])
+      .concat(shown.filter((it) => !starred[it.key]))
+      .forEach((it) => shorterCol().appendChild(tile(it)));
   }
   refreshEmpty();
   refreshFoot();
@@ -319,9 +363,11 @@ function render(reset) {
 
 function refreshEmpty() {
   const shown = els.grid.querySelectorAll('.xt').length;
-  if (shown) { els.empty.style.display = 'none'; return; }
+  if (shown || view === 'sort') { els.empty.style.display = 'none'; return; }
   const allLoaded = nextMonth >= months.length;
-  if (!months.length) {
+  if (view === 'passed' && allLoaded && !pool().length) {
+    els.empty.innerHTML = '<strong>Nothing passed</strong>Recipes you pass on wait here, and you can put any of them back.';
+  } else if (!months.length) {
     els.empty.innerHTML = '<strong>Nothing here yet</strong>The first batch of recipes arrives tomorrow morning.';
   } else if (allLoaded && (query || filters.activeCount())) {
     // The match may be sitting under another course.
@@ -347,6 +393,17 @@ function refreshFoot() {
 
 function refreshCount() {
   if (!manifest) { els.hm.textContent = 'Nothing pulled in yet'; return; }
+  if (view === 'sort') {
+    const n = queue().length;
+    els.hm.textContent = (n ? n + (n === 1 ? ' dinner' : ' dinners') + ' to sort' : 'All sorted') +
+      ' · updated ' + whenText(manifest.updatedAt);
+    return;
+  }
+  if (view === 'passed' && !query && !filters.activeCount()) {
+    const n = pool().length;
+    els.hm.textContent = n + (n === 1 ? ' recipe' : ' recipes') + ' passed · only you see these';
+    return;
+  }
   if (query || filters.activeCount()) {
     const all = pool();
     const shown = all.filter(visible).length;
@@ -377,19 +434,13 @@ els.srch.addEventListener('input', async () => {
   query = els.srch.value.trim().toLowerCase();
   els.srchX.style.display = query ? 'block' : 'none';
   if (query) await loadAll();
-  render(true);
+  render();
 });
 els.srchX.addEventListener('click', () => {
   els.srch.value = '';
   els.srch.dispatchEvent(new Event('input'));
   els.srch.focus();
 });
-
-// ── Infinite scroll ─────────────────────────────────────────────────────
-const sentinel = new IntersectionObserver(async (entries) => {
-  if (!entries.some((en) => en.isIntersecting)) return;
-  if (await loadNext()) render(false);
-}, { rootMargin: '600px' });
 
 // ── Toast ───────────────────────────────────────────────────────────────
 let toastTimer = null;
@@ -410,7 +461,216 @@ function clearToast() {
   els.toast.classList.remove('show');
 }
 
+// ── Sort: the card stack ────────────────────────────────────────────────
+// One undecided dinner at a time. Right is the star, left is a pass, Later
+// sends the card to the back for this visit. Nothing here deletes anything.
+const X_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
+const skipped = [];          // keys put off with Later, in the order they were
+const decided = [];          // [{ key, action }] for Undo, this visit only
+const cardEls = {};          // key → card element, so a card keeps its photo
+let shownKeys = '';
+
+function sortable(it) {
+  return it.recipe && !hidden[it.key] && !starred[it.key] && !passed[it.key] &&
+    !savedId(it) && courseLabel(it) === 'Dinners';
+}
+
+/** What's left to sort: newest first, with the put-off ones at the back. */
+function queue() {
+  const later = {};
+  skipped.forEach((k) => { later[k] = true; });
+  return items.filter((it) => sortable(it) && !later[it.key])
+    .concat(skipped.map((k) => byKey[k]).filter((it) => it && sortable(it)));
+}
+
+function card(it) {
+  if (cardEls[it.key]) return cardEls[it.key];
+  const el = document.createElement('div');
+  el.className = 'card' + (it.image ? '' : ' no-img');
+  el.innerHTML =
+    (it.image ? '<img referrerpolicy="no-referrer" alt="" draggable="false" src="' + escHtml(it.image) + '">' : '') +
+    '<span class="card-emoji">' + escHtml(it.icon || '🍽') + '</span>' +
+    '<span class="stamp stamp-yes">I’d cook this</span>' +
+    '<span class="stamp stamp-no">Pass</span>' +
+    '<div class="card-txt"><div class="card-name">' + escHtml(it.name) + '</div>' +
+      '<div class="card-sub">' + escHtml(subline(it)) + '</div></div>';
+  const im = el.querySelector('img');
+  if (im) im.addEventListener('error', () => { el.classList.add('no-img'); im.remove(); });
+  drag(el, it);
+  cardEls[it.key] = el;
+  return el;
+}
+
+function resetCard(el) {
+  el.classList.remove('dragging', 'under');
+  el.style.transform = '';
+  el.querySelectorAll('.stamp').forEach((s) => { s.style.opacity = ''; });
+}
+
+/** Swipe sideways to decide; a tap opens the recipe. */
+function drag(el, it) {
+  let start = null, dx = 0, moved = false;
+  const stamp = (x) => {
+    el.querySelector('.stamp-yes').style.opacity = String(Math.max(0, Math.min(1, x / 90)));
+    el.querySelector('.stamp-no').style.opacity = String(Math.max(0, Math.min(1, -x / 90)));
+  };
+  el.addEventListener('pointerdown', (e) => {
+    if (el.classList.contains('under') || (e.button && e.button !== 0)) return;
+    start = { x: e.clientX, y: e.clientY, id: e.pointerId };
+    dx = 0; moved = false;
+  });
+  el.addEventListener('pointermove', (e) => {
+    if (!start || e.pointerId !== start.id) return;
+    dx = e.clientX - start.x;
+    const dy = e.clientY - start.y;
+    if (!moved) {
+      if (Math.abs(dx) < 8 || Math.abs(dx) < Math.abs(dy)) return;
+      moved = true;
+      el.classList.add('dragging');
+      try { el.setPointerCapture(start.id); } catch (err) { /* fine */ }
+    }
+    el.style.transform = 'translate(' + dx + 'px,' + (dy * 0.25) + 'px) rotate(' + (dx / 20) + 'deg)';
+    stamp(dx);
+  });
+  const end = (e, cancelled) => {
+    if (!start || e.pointerId !== start.id) return;
+    const wasMoved = moved, dy = e.clientY - start.y;
+    start = null;
+    if (!wasMoved) {
+      if (!cancelled && Math.abs(dy) < 8) open(it);
+      return;
+    }
+    if (!cancelled && Math.abs(dx) > 90) decide(it, dx > 0 ? 'cook' : 'pass');
+    else resetCard(el);
+  };
+  el.addEventListener('pointerup', (e) => end(e, false));
+  el.addEventListener('pointercancel', (e) => end(e, true));
+}
+
+/** Draw the top two cards. Leaves the DOM alone when they haven't changed. */
+function renderDeck() {
+  const q = queue();
+  const allLoaded = nextMonth >= months.length;
+  const keys = q.slice(0, 2).map((it) => it.key).join(',');
+  els.acts.classList.toggle('off', !q.length);
+  els.acts.querySelector('[data-act="undo"]').disabled = !decided.length;
+  els.acts.querySelector('[data-act="later"]').disabled = q.length < 2;
+  els.done.style.display = q.length ? 'none' : '';
+  els.done.querySelector('.done-msg').innerHTML = !allLoaded
+    ? 'Loading…'
+    : '<strong>All caught up</strong>You’ve been through every new dinner. More arrive each morning.';
+  els.done.querySelector('button').style.display = allLoaded ? '' : 'none';
+  if (keys === shownKeys) return;
+  shownKeys = keys;
+  els.deck.querySelectorAll('.card:not(.leaving)').forEach((c) => c.remove());
+  // Under card first, so the top one sits above it.
+  q.slice(0, 2).reverse().forEach((it, i, arr) => {
+    const el = card(it);
+    resetCard(el);
+    if (arr.length === 2 && i === 0) el.classList.add('under');
+    els.deck.appendChild(el);
+  });
+  if (q[2] && q[2].image) { const pre = new Image(); pre.referrerPolicy = 'no-referrer'; pre.src = q[2].image; }
+}
+
+function refreshSort() {
+  renderDeck();
+  const n = queue().length;
+  els.nSort.textContent = n ? String(n) : '';
+  const p = items.filter((it) => it.recipe && !hidden[it.key] && isPassed(it)).length;
+  els.nPassed.textContent = p ? String(p) : '';
+  refreshCount();
+}
+
+function decide(it, action) {
+  const el = cardEls[it.key];
+  if (action === 'cook') {
+    starred[it.key] = Date.now();
+    fbPut('/starred/' + it.key, starred[it.key]);
+  } else if (action === 'pass') {
+    passed[it.key] = Date.now();
+    fbPut(PASSED_PATH + it.key, passed[it.key]);
+  } else {
+    skipped.push(it.key);
+  }
+  decided.push({ key: it.key, action });
+  // The card flies off on its own while the next one takes its place.
+  if (el && el.parentNode) {
+    delete cardEls[it.key];
+    el.classList.remove('dragging');
+    el.classList.add('leaving');
+    const dir = action === 'cook' ? 1 : action === 'pass' ? -1 : 0;
+    el.querySelector('.stamp-yes').style.opacity = dir > 0 ? '1' : '0';
+    el.querySelector('.stamp-no').style.opacity = dir < 0 ? '1' : '0';
+    requestAnimationFrame(() => {
+      el.style.transform = dir
+        ? 'translate(' + (dir * 130) + '%,20px) rotate(' + (dir * 18) + 'deg)'
+        : 'translate(0,-40px) scale(.9)';
+      el.style.opacity = '0';
+    });
+    setTimeout(() => el.remove(), 320);
+  }
+  filters.refresh();
+  refreshSort();
+}
+
+function undo() {
+  const last = decided.pop();
+  if (!last) return;
+  const it = byKey[last.key];
+  if (last.action === 'cook') {
+    delete starred[last.key];
+    fbDelete('/starred/' + last.key);
+  } else if (last.action === 'pass') {
+    delete passed[last.key];
+    fbDelete(PASSED_PATH + last.key);
+  } else {
+    const i = skipped.lastIndexOf(last.key);
+    if (i !== -1) skipped.splice(i, 1);
+  }
+  // It was the top card when it was decided, so it comes back as the top card.
+  if (it) delete cardEls[it.key];
+  filters.refresh();
+  refreshSort();
+}
+
+els.acts.querySelector('[data-act="pass"]').innerHTML = X_SVG + '<span>Pass</span>';
+els.acts.querySelector('[data-act="cook"]').innerHTML = RecipeCard.STAR_SVG + '<span>I’d cook this</span>';
+els.acts.addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-act]');
+  if (!b || b.disabled) return;
+  const act = b.getAttribute('data-act');
+  if (act === 'undo') return undo();
+  const top = queue()[0];
+  if (top) decide(top, act);
+});
+els.done.querySelector('button').addEventListener('click', () => setView('browse'));
+
+// ── Sort / Browse / Passed ──────────────────────────────────────────────
+async function setView(v) {
+  view = v;
+  document.body.setAttribute('data-view', v);
+  els.seg.querySelectorAll('button').forEach((b) => {
+    b.classList.toggle('on', b.getAttribute('data-view') === v);
+  });
+  window.scrollTo(0, 0);
+  if (v !== 'sort') await loadAll();     // the grid orders across every month
+  if (view !== v) return;
+  render();
+  filters.refresh();
+  refreshSort();
+}
+els.seg.addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-view]');
+  if (b && b.getAttribute('data-view') !== view) setView(b.getAttribute('data-view'));
+});
+
 // ── Go ──────────────────────────────────────────────────────────────────
+// The newest month is enough to start swiping; the rest follow so the counts
+// are whole.
 await loadNext();
-render(true);
-sentinel.observe(els.more);
+await setView('sort');
+await loadAll();
+if (view !== 'sort') render();
+filters.refresh();
+refreshSort();

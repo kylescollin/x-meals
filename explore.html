@@ -20,7 +20,7 @@
 <style>
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
   body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--ink);min-height:100vh;-webkit-font-smoothing:antialiased;}
-  .hd{max-width:680px;margin:0 auto 22px;border-bottom:1px solid var(--border);padding:28px 20px 22px;}
+  .hd{max-width:680px;margin:0 auto 14px;border-bottom:1px solid var(--border);padding:22px 20px 16px;}
   .ey{font-weight:500;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent);margin-bottom:10px;}
   h1{font-family:'Playfair Display',serif;font-size:36px;font-weight:700;line-height:1.1;margin-bottom:8px;}
   .hm{font-size:13px;color:var(--muted);font-weight:300;}
@@ -50,6 +50,9 @@
   .xt-sub{font-size:11px;color:var(--muted);margin-top:4px;font-weight:300;}
   .xt-saved{display:none;position:absolute;top:8px;left:8px;background:var(--accent);color:#fff;font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:99px;}
   .xt.saved .xt-saved{display:inline-block;}
+  /* Passed view only: put a recipe back in the stack. */
+  .xt-back{display:none;position:absolute;top:8px;left:8px;background:rgba(20,19,17,.62);color:#fff;border:none;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:500;padding:6px 11px;border-radius:99px;cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);}
+  body[data-view="passed"] .xt-back{display:inline-block;}
   /* Starred for later: the gold favorite star, top right (the Saved pill is top left). */
   .xt-star{display:none;position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;background:rgba(20,19,17,.5);align-items:center;justify-content:center;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);}
   .xt-star svg{display:block;width:14px;height:14px;fill:#f0b429;stroke:#f0b429;stroke-width:1.5;stroke-linejoin:round;}
@@ -58,7 +61,56 @@
   .foot{max-width:680px;margin:0 auto;padding:22px 20px 40px;text-align:center;font-size:12px;color:var(--muted);font-weight:300;}
   .empty{max-width:680px;margin:0 auto;padding:48px 20px;text-align:center;color:var(--muted);font-size:14px;font-weight:300;line-height:1.5;}
   .empty strong{display:block;font-family:'Playfair Display',serif;font-size:20px;font-weight:500;color:var(--ink);margin-bottom:8px;}
-  #more{height:1px;}
+
+  /* Sort / Browse / Passed — one control under the title, always in the same place. */
+  .seg{max-width:680px;margin:0 auto 14px;padding:0 20px;}
+  .seg-in{display:flex;background:#f0ebe2;border-radius:12px;padding:3px;gap:3px;}
+  .seg button{flex:1;border:none;background:none;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;color:var(--muted);padding:9px 6px;border-radius:9px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;-webkit-tap-highlight-color:transparent;}
+  .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1);}
+  .seg-n{font-size:11px;font-weight:500;color:var(--muted);background:rgba(0,0,0,.06);border-radius:99px;padding:1px 7px;}
+  .seg-n:empty{display:none;}
+  .seg button.on .seg-n{background:var(--accent-light);color:var(--accent);}
+
+  /* What shows in which view. */
+  #sort{display:none;}
+  body[data-view="sort"] #sort{display:block;}
+  body[data-view="sort"] .srch-wrap,body[data-view="sort"] .grid,body[data-view="sort"] .foot,body[data-view="passed"] .foot{display:none;}
+
+  /* The card stack. The height is whatever the screen has left over, so the
+     card and its buttons fit without scrolling on a phone. */
+  #sort{max-width:680px;margin:0 auto;padding:0 20px 16px;}
+  .deck{position:relative;max-width:440px;margin:0 auto;height:clamp(300px,calc(100dvh - 392px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px)),580px);}
+  .card{position:absolute;inset:0;border-radius:18px;overflow:hidden;background:#3a332b;box-shadow:0 10px 30px rgba(40,30,20,.16);cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;transition:transform .28s ease,opacity .28s ease;will-change:transform;}
+  .card.dragging{transition:none;cursor:grabbing;}
+  .card.under{transform:translateY(20px) scale(.95);box-shadow:none;pointer-events:none;}
+  .card.leaving{pointer-events:none;z-index:3;}
+  .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;}
+  .card-emoji{display:none;position:absolute;inset:0 0 60px;align-items:center;justify-content:center;font-size:72px;}
+  .card.no-img .card-emoji{display:flex;}
+  .card-txt{position:absolute;left:0;right:0;bottom:0;padding:70px 20px 18px;color:#fff;background:linear-gradient(to top,rgba(15,12,9,.88) 0%,rgba(15,12,9,.6) 45%,rgba(15,12,9,0) 100%);}
+  .card-name{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;line-height:1.18;text-wrap:balance;}
+  .card-sub{font-size:13px;font-weight:300;margin-top:6px;opacity:.85;}
+  .stamp{position:absolute;top:20px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:99px;color:#fff;opacity:0;pointer-events:none;}
+  .stamp-yes{left:16px;background:var(--accent);}
+  .stamp-no{right:16px;background:rgba(20,19,17,.78);}
+
+  .acts{max-width:440px;margin:22px auto 0;}
+  .acts.off{display:none;}
+  .acts-main{display:flex;gap:10px;}
+  .acts-main button{border-radius:99px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:500;padding:14px 12px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;-webkit-tap-highlight-color:transparent;transition:transform .1s;}
+  .acts-main button:active{transform:scale(.97);}
+  .acts-main svg{width:17px;height:17px;display:block;}
+  .act-pass{flex:2;background:#fff;border:1.5px solid var(--border);color:var(--ink);}
+  .act-pass svg{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;}
+  .act-cook{flex:3;background:var(--accent);border:1.5px solid var(--accent);color:#fff;}
+  .act-cook svg{fill:#fff;stroke:#fff;stroke-width:1.5;stroke-linejoin:round;}
+  .acts-minor{display:flex;justify-content:space-between;margin-top:6px;}
+  .acts-minor button{background:none;border:none;font-family:'DM Sans',sans-serif;font-size:13px;color:var(--muted);padding:10px 6px;cursor:pointer;}
+  .acts-minor button:disabled{opacity:.35;cursor:default;}
+
+  .deck-done{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:14px;font-weight:300;line-height:1.5;padding:0 24px;}
+  .deck-done strong{display:block;font-family:'Playfair Display',serif;font-size:22px;font-weight:500;color:var(--ink);margin-bottom:8px;}
+  .deck-done button{margin-top:20px;background:var(--accent);color:#fff;border:none;border-radius:99px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:500;padding:13px 26px;cursor:pointer;}
 
   /* One toast at a time; it always clears itself. */
   .toast{position:fixed;left:50%;transform:translateX(-50%) translateY(8px);bottom:calc(78px + env(safe-area-inset-bottom,0px));background:var(--ink);color:#fff;border-radius:100px;padding:11px 18px;font-size:13px;z-index:900;display:flex;gap:16px;align-items:center;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.18);}
@@ -67,12 +119,32 @@
   @media(min-width:561px){.toast{bottom:28px;}}
 </style>
 </head>
-<body>
+<body data-view="sort">
 <script src="nav.js"></script>
 <div class="hd">
   <div class="ey">Fox &amp; Bear Kitchen</div>
   <h1>Explore</h1>
   <div class="hm" id="hm">Loading…</div>
+</div>
+<div class="seg" id="seg"><div class="seg-in">
+  <button type="button" data-view="sort" class="on">Sort <span class="seg-n" id="n-sort"></span></button>
+  <button type="button" data-view="browse">Browse</button>
+  <button type="button" data-view="passed">Passed <span class="seg-n" id="n-passed"></span></button>
+</div></div>
+<div id="sort">
+  <div class="deck" id="deck">
+    <div class="deck-done" id="deck-done" style="display:none"><div class="done-msg">Loading…</div><button type="button" style="display:none">Browse recipes</button></div>
+  </div>
+  <div class="acts off" id="acts">
+    <div class="acts-main">
+      <button type="button" class="act-pass" data-act="pass"></button>
+      <button type="button" class="act-cook" data-act="cook"></button>
+    </div>
+    <div class="acts-minor">
+      <button type="button" data-act="undo" disabled>Undo</button>
+      <button type="button" data-act="later">Later</button>
+    </div>
+  </div>
 </div>
 <div class="srch-wrap">
   <div class="srch-field">
@@ -86,7 +158,6 @@
   <div class="col" id="col-a"></div>
   <div class="col" id="col-b"></div>
 </div>
-<div id="more"></div>
 <div class="foot" id="foot"></div>
 <div class="toast" id="toast" role="status"></div>
 

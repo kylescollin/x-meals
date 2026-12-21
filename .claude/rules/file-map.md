@@ -16,9 +16,11 @@ Loads when you touch a page, a script or a workflow. Script order in the pages m
   dock and grocery sheet, the recipe detail overlay and full cooking mode. Reads Firebase
   `/meals/weeks/{weekOf}`. Takes `?week=`, `?view=timeline` and `?groceries=1`.
 - `recipes.html` — Browsable recipe collection. Fetches `data/recipes.json` on load.
-- `explore.html` + `explore.js` — The Explore tab: a photo grid of new recipes pulled in from
-  food blogs each morning, with a star to keep one for later. Search field and the same
-  filter sheet as Recipes (`recipe-filters.js`), opening on dinners only. Reads `data/explore/`
+- `explore.html` + `explore.js` — The Explore tab: new recipes pulled in from food blogs each
+  morning. Opens on a card stack for sorting them (swipe right to star, left to pass), with a
+  photo grid (Browse) and the passed ones (Passed) behind a control under the title. The grid has
+  the search field and the same filter sheet as Recipes (`recipe-filters.js`), opening on dinners
+  only. Reads `data/explore/`
   and Firebase `/explore`. See **Explore feed** below.
 - `explore-stars.js` — The starred Explore recipes for pages that aren't Explore
   (`/explore/starred` joined with the feed). Used by Add recipe's "From Explore" screen and the
