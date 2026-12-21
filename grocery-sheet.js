@@ -328,14 +328,11 @@
   }
 
   // ── Custom (user-added) grocery items ─────────────────────────────────────
-  // Canonical sections, in display order. Matches CLAUDE.md.
-  var SECTIONS = [
-    { key: 'produce', icon: '🥦', label: 'Produce' },
-    { key: 'protein', icon: '🥩', label: 'Protein' },
-    { key: 'dairy',   icon: '🧈', label: 'Dairy & Refrigerated' },
-    { key: 'pantry',  icon: '🫙', label: 'Pantry & Canned' },
-    { key: 'spices',  icon: '🌿', label: 'Spices' }
-  ];
+  // Sections and the name → section sorter live in grocery-classify.js, which
+  // must load first. The first five are the ones CI generates; "Everything
+  // else" only ever holds hand-added items and appears only when it has one.
+  var SECTIONS = window.GroceryClassify.SECTIONS;
+  var classify = window.GroceryClassify.classify;
 
   function keyForLabel(label) {
     var l = (label || '').toLowerCase();
@@ -343,39 +340,8 @@
     if (l.indexOf('protein') > -1) return 'protein';
     if (l.indexOf('dairy') > -1 || l.indexOf('refrigerat') > -1) return 'dairy';
     if (l.indexOf('spice') > -1) return 'spices';
+    if (l.indexOf('everything else') > -1) return 'other';
     return 'pantry';
-  }
-
-  // Keyword → section, for hand-added items. No model call: this runs on the
-  // phone the moment the item is typed. The LONGEST keyword found in the name
-  // wins ("peanut butter" beats "butter", "eggplant" beats "egg"), and a keyword
-  // only counts at the start of a word ("tea" is not in "steak"). On a tie the
-  // earlier group wins. Nothing matched → pantry.
-  var CLASSIFY = [
-    ['spices', ['black pepper','peppercorn','ground pepper','white pepper','red pepper flake','cayenne','chili powder','chilli powder','garlic powder','onion powder','garlic salt','cumin','paprika','cinnamon','oregano','thyme','rosemary','turmeric','coriander','nutmeg','bay leaf','bay leaves','seasoning','spice','salt','vanilla','clove','cardamom','curry powder','italian herb','dried ']],
-    ['protein',['chicken','beef','pork','turkey','salmon','tuna','shrimp','prawn','tofu','tempeh','bacon','sausage','steak','ground ','mince','lamb','cod','tilapia','halibut','trout','fish','crab','lobster','scallop','meatball','hot dog','deli','ham ','meat','chorizo','pepperoni','salami','prosciutto','brisket','rib','wing','thigh','drumstick','duck']],
-    ['dairy',  ['milk','cheese','yogurt','yoghurt','butter','cream','heavy cream','sour cream','half-and-half','half and half','cream cheese','kefir','egg','mozzarella','parmesan','cheddar','feta','ricotta','margarine','hummus','juice','orange juice','apple juice','frozen','ice cream','pizza dough','pie crust','puff pastry']],
-    ['produce',['bell pepper','jalapeno','jalapeño','lettuce','romaine','spinach','kale','arugula','chard','cucumber','tomato','onion','garlic','shallot','scallion','green onion','leek','chive','carrot','celery','broccoli','cauliflower','brussels sprout','brussel sprout','sprout','asparagus','green bean','snap pea','snow pea','eggplant','artichoke','beet','radish','fennel','bok choy','turnip','parsnip','okra','potato','sweet potato','yam','pumpkin','butternut','avocado','lemon','lime','orange','apple','banana','grape','grapefruit','pear','peach','plum','mango','pineapple','melon','watermelon','cantaloupe','kiwi','cherry','cherries','pomegranate','berry','berries','strawberr','blueberr','raspberr','blackberr','cranberr','mushroom','zucchini','squash','cilantro','parsley','basil','mint','dill','ginger','cabbage','corn','pepper','fruit','vegetable','veggie','greens','herb','salad','slaw']],
-    ['pantry', ['rice','pasta','noodle','bean','lentil','chickpea','canned','can of','sauce','olive oil','oil','vinegar','flour','sugar','broth','stock','chicken broth','chicken stock','beef broth','beef stock','vegetable broth','vegetable stock','soy sauce','fish sauce','bread','tortilla','cereal','oat','peanut butter','almond butter','nut butter','honey','maple','chip','cracker','coconut milk','tomato paste','tomato sauce','canned tomato','crushed tomato','diced tomato','lemon juice','lime juice','applesauce','apple sauce','corn starch','cornstarch','cornmeal','corn tortilla','popcorn','salsa','ketchup','mustard','mayo','jam','jelly','snack','water','coffee','tea','wine','soda','soup','cream of mushroom','cream of chicken','pie','cake','cookie','bun','bagel','muffin','paper towel','napkin','foil','wrap','bag','soap','detergent']]
-  ];
-
-  function classify(name) {
-    var n = ' ' + (name || '').toLowerCase() + ' ';
-    var best = 'pantry', bestLen = 0;
-    for (var i = 0; i < CLASSIFY.length; i++) {
-      var words = CLASSIFY[i][1];
-      for (var j = 0; j < words.length; j++) {
-        var w = words[j];
-        if (w.length <= bestLen) continue;
-        var at = n.indexOf(w);
-        while (at > -1) {
-          var prev = n.charAt(at - 1);
-          if (!(prev >= 'a' && prev <= 'z')) { best = CLASSIFY[i][0]; bestLen = w.length; break; }
-          at = n.indexOf(w, at + 1);
-        }
-      }
-    }
-    return best;
   }
 
   function getOrCreateSection(key) {
@@ -383,7 +349,7 @@
     if (existing) return existing;
     var meta = null;
     for (var i = 0; i < SECTIONS.length; i++) { if (SECTIONS[i].key === key) { meta = SECTIONS[i]; break; } }
-    if (!meta) meta = SECTIONS[3];
+    if (!meta) meta = SECTIONS[SECTIONS.length - 1];
     var sec = document.createElement('div');
     sec.className = 'section';
     sec.setAttribute('data-section', key);

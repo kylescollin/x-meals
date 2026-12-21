@@ -45,3 +45,4 @@ jobs:
           node scripts/test-cooked-index.js
           node scripts/test-grocery-status.js
           node scripts/test-recipe-filters.js
+          node scripts/test-grocery-classify.js

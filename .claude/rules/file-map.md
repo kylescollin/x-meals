@@ -56,6 +56,10 @@ Loads when you touch a page, a script or a workflow. Script order in the pages m
   (`isOwed`), whether it is **behind** its meals (`listBehind`), the per-meal ingredient
   fingerprint, and `groceryPlan` — the one decision that decides whether CI spends a model call.
   Must load after `ingredient-format.js`. See **Grocery Lists**.
+- `grocery-classify.js` — Which section a hand-added grocery item belongs in
+  (`window.GroceryClassify`, and `require`-able from `scripts/`). Pure, no model call: keyword
+  lists plus a typo-forgiving pass. Also owns the section table, including **Everything else**.
+  Must load before `grocery-sheet.js`. See **Grocery Lists**.
 - `week-utils.js` — All week math (`window.Week`, and `require`-able from `scripts/`). Weeks run
   **Sunday → Saturday**.
 - `week-store.js` — Reading and writing weeks from the browser (`window.WeekStore`). Owns
@@ -109,8 +113,8 @@ Loads when you touch a page, a script or a workflow. Script order in the pages m
   `scripts/test-model-json.js`, `scripts/test-refresh-meals.js`,
   `scripts/test-recipe-overlay.js`, `scripts/test-explore-feed.js`,
   `scripts/test-cooked-index.js`, `scripts/test-grocery-status.js`,
-  `scripts/test-recipe-filters.js` — the repo's test suite.
-  All twelve run in CI before anything is written. `test-grocery-status.js` is the one that stands
+  `scripts/test-grocery-classify.js`, `scripts/test-recipe-filters.js` — the repo's test suite.
+  All thirteen run in CI before anything is written. `test-grocery-status.js` is the one that stands
   between "Kyle saved a half-planned week" and a model call. `test-recipe-import.js` covers the guessing
   rules; the ones that matter most are the tag cases, because recipe method text is full of
   words that mean something else in a title. `test-ingredient-format.js` leans the other way —

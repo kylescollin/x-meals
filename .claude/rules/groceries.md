@@ -1,6 +1,8 @@
 ---
 paths:
   - "grocery-sheet.js"
+  - "grocery-classify.js"
+  - "scripts/test-grocery-classify.js"
   - "grocery-status.js"
   - "index.html"
   - "week-store.js"
@@ -38,11 +40,15 @@ hidden in timeline view and while editing meals.
 - **An unplanned week can have a grocery list.** Hand-added items live at
   `/groceries/{weekOf}/_custom/{id}` in Firebase, which doesn't require the week document to
   exist. This is how you start a shopping list before picking any meals.
-- **Hand-added items are sorted into a section by a keyword list on the phone, not by a model.**
-  `classify()` in `grocery-sheet.js`: the longest keyword found at the start of a word wins
-  ("peanut butter" beats "butter"), and a name that matches nothing lands in Pantry & Canned. The
-  section is worked out from the name every time the list is drawn — the `section` stored on the
-  `_custom` entry is no longer read — so adding a keyword re-sorts items already on a list.
+- **Hand-added items are sorted into a section by keyword lists on the phone, not by a model.**
+  `GroceryClassify.classify()` in `grocery-classify.js`: keywords match whole words (plurals
+  allowed), the one that ends latest in the name wins ("apple pie" is a pie, "potato chips" are
+  chips), and a one-letter typo is forgiven. A name that matches nothing — and bakery sweets and
+  household items, which are listed on purpose — lands in a sixth section, **Everything else**
+  (🛒), which is drawn only when it holds something; CI never generates it. The section is worked
+  out from the name every time the list is drawn — the `section` stored on the `_custom` entry is
+  not read — so adding a keyword re-sorts items already on a list. When an item lands in the
+  wrong place, add it to `scripts/test-grocery-classify.js` first, then to the word lists.
 - **Every item has a shop button, and a chip row under the progress bar picks the store:**
   Amazon Grocery (the default — Amazon retired the Fresh name for it in late 2025), Amazon
   Fresh, Target or Safeway. The choice is saved per phone in `localStorage` under
