@@ -2,6 +2,53 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "a5d3b921b1ec",
+      "id": "explore-a5d3b921b1ec",
+      "url": "https://www.recipetineats.com/merry-christmas-2026-recipetin/",
+      "site": "RecipeTin Eats",
+      "sourceId": "recipetineats",
+      "published": "2026-12-22T03:55:48.000Z",
+      "fetched": "2026-12-22T19:41:32.545Z",
+      "name": "Merry Christmas from team RecipeTin!",
+      "image": "https://www.recipetineats.com/tachyon/2026/12/Merry-Christmas-RecipeTin-Team-2026-5.jpg",
+      "recipe": false,
+      "tries": 1
+    },
+    {
+      "key": "d2fba1cf7226",
+      "id": "explore-d2fba1cf7226",
+      "url": "https://www.skinnytaste.com/skinny-frozen-hot-chocolate/",
+      "site": "Skinnytaste",
+      "sourceId": "skinnytaste",
+      "published": "2026-12-22T00:47:24.000Z",
+      "fetched": "2026-12-22T19:41:32.545Z",
+      "name": "Frozen Hot Chocolate",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2012/12/Frozen-Hot-Chocolate-11.jpg",
+      "icon": "🍽️",
+      "course": "dessert",
+      "tags": [
+        "American"
+      ],
+      "meta": "10 min · Serves 2",
+      "ingredients": [
+        "1 ½ cups fat free milk",
+        "1 cup ice",
+        "4 tbsp Ovaltine Rich Chocolate (or Chocolate Malt flavor)",
+        "1 tbsp unsweetened cocoa powder",
+        "2 tbsp fat free whipped topping (optional)",
+        "drop of peppermint extract (optional)"
+      ],
+      "steps": [
+        "Pour the milk and ice into your blender.",
+        "Add in the ovaltine, cocoa powder, and whipped topping (optional – you could also leave this for the top instead).",
+        "Blend 3-4 minutes until the ice is completely chopped and the mixture is thick and icy.",
+        "Pour into two glasses, and serve immediately."
+      ],
+      "note": "",
+      "source": "https://www.skinnytaste.com/skinny-frozen-hot-chocolate/",
+      "recipe": true
+    },
+    {
       "key": "5ace430df21e",
       "id": "explore-5ace430df21e",
       "url": "https://www.budgetbytes.com/manicotti/",
