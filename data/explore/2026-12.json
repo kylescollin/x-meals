@@ -2,6 +2,103 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "64cdd445f010",
+      "id": "explore-64cdd445f010",
+      "url": "https://www.budgetbytes.com/dutch-baby/",
+      "site": "Budget Bytes",
+      "sourceId": "budgetbytes",
+      "published": "2026-12-23T14:30:00.000Z",
+      "fetched": "2026-12-23T19:22:41.759Z",
+      "name": "Dutch Baby",
+      "image": "https://www.budgetbytes.com/wp-content/uploads/2024/02/1-Overhead-Wide-Dutch-Baby.jpg",
+      "icon": "🍳",
+      "course": "breakfast",
+      "tags": [
+        "Skillet Dinner"
+      ],
+      "meta": "30 min · Oven · Serves 4",
+      "ingredients": [
+        "3 large eggs",
+        "⅔ cup whole milk",
+        "⅔ cup all-purpose flour $0.15*",
+        "2 Tbsp granulated sugar",
+        "¼ tsp salt",
+        "½ tsp vanilla extract",
+        "2 Tbsp butter for the skillet,"
+      ],
+      "steps": [
+        "Prepare the batter first. In a large blender, add the eggs, milk, all-purpose flour, sugar, salt, and vanilla extract (reserve the butter for the skillet). Blend until completely smooth and no lumps remain. Let the batter sit at room temperature to warm.",
+        "Place a 10-inch cast iron skillet in the oven and begin preheating to 425ºF. Let the skillet heat in the oven for an additional 10-15 minutes once the oven reaches the set temperature. Remove any upper oven racks if needed to allow room for the pancake to rise.",
+        "Using an oven mitt, carefully remove the skillet from the oven and add the butter. Swirl the butter around in the skillet and place it back in the oven for 30-60 more seconds until the butter begins to brown (be careful not to let it burn).",
+        "Carefully remove the skillet from the oven again and swirl the butter evenly across the bottom and up the sides of the skillet. Quickly pour the prepared batter into the hot skillet.",
+        "Return the hot skillet to the hot oven and bake for 14-15 minutes, or until it is golden brown and has puffed along the edges and in the center. The edges will be crisp and the center should be set with no wet batter. Keep the oven door closed while it bakes.",
+        "Once the Dutch baby has finished baking, it'll naturally begin to deflate as it cools. Slice the pancake into four (or six smaller pieces) and serve with maple syrup and fresh berries on top (optional)."
+      ],
+      "note": "",
+      "source": "https://www.budgetbytes.com/dutch-baby/",
+      "recipe": true
+    },
+    {
+      "key": "4f5cffe60bdb",
+      "id": "explore-4f5cffe60bdb",
+      "url": "https://www.wellplated.com/croissant-breakfast-casserole/",
+      "site": "Well Plated",
+      "sourceId": "wellplated",
+      "published": "2026-12-22T23:29:49.000Z",
+      "fetched": "2026-12-23T19:22:41.759Z",
+      "name": "Croissant Breakfast Casserole",
+      "image": "https://www.wellplated.com/wp-content/uploads/2026/12/best-croissant-breakfast-casserole-recipe.jpg",
+      "icon": "🥘",
+      "course": "breakfast",
+      "tags": [
+        "Bake",
+        "Mediterranean"
+      ],
+      "meta": "1 hr 20 min · Sheet pan · Serves 6",
+      "ingredients": [
+        "10 to 12 mini croissants about 14 to 16 ounces",
+        "½ tablespoon unsalted butter for greasing the pan",
+        "8 ounces very thinly sliced deli ham or chopped leftover ham",
+        "6 ounces Gruyere cheese cut into slices, or Swiss, sharp white cheddar, or emmental cheese",
+        "8 large eggs",
+        "1 ¼ cups whole milk",
+        "½ cup plain Greek yogurt or heavy cream",
+        "1 ½ tablespoons Dijon mustard",
+        "¼ teaspoon kosher salt",
+        "¼ teaspoon ground black pepper plus additional for serving",
+        "¼ teaspoon ground nutmeg",
+        "2 tablespoons chopped fresh chives"
+      ],
+      "steps": [
+        "Cut the croissants in half crosswise. If your croissants are fresh and soft, dry them out: Place a rack in the center of your oven and preheat to 325°F. Arrange the pieces in a single layer on a rimmed baking sheet and toast for 6 to 8 minutes, until lightly dry to the touch but not browned further. Set aside to cool. If your croissants are a day or two old, you can skip this step.",
+        "Rub the butter generously all over the inside of a deep 9×9-inch baking dish, an 8×10-inch dish, or a similarly sized dish. Arrange the croissant pieces in the dish in an even layer, nestling them snugly against each other.",
+        "In a large mixing bowl, whisk together the eggs, milk, Greek yogurt, mustard, salt, pepper, and nutmeg until no egg streaks remain. Pour evenly over the croissants.",
+        "Tuck the cheese slices down in between the croissants.",
+        "Tear the ham into small pieces and tuck it into the spaces between the croissants. Lightly press down on the tops of the croissants to submerge them a bit.",
+        "Sprinkle half of the chives on top.",
+        "Coat a piece of aluminum foil large enough to cover the pan with nonstick spray, then use it to cover the dish, placing it spray side down. Let rest 10 minutes for the custard to absorb, or refrigerate for up to 12 hours.",
+        "When you're ready to bake, remove the casserole from the refrigerator. Bake the casserole covered at 325°F for 40 minutes.",
+        "Uncover and bake for 15 to 25 minutes more, until the top is deep golden, the center is puffed, and the custard is set when you check it with a butter knife.",
+        "Remove the casserole from the oven and top with remaining fresh chives. Let rest a few minutes before serving"
+      ],
+      "note": "",
+      "source": "https://www.wellplated.com/croissant-breakfast-casserole/",
+      "recipe": true
+    },
+    {
+      "key": "6e82fa6ced20",
+      "id": "explore-6e82fa6ced20",
+      "url": "https://www.bonappetit.com/gallery/soup-recipes-ideas",
+      "site": "Bon Appétit",
+      "sourceId": "bonappetit",
+      "published": "2026-12-22T22:51:28.000Z",
+      "fetched": "2026-12-23T19:22:41.759Z",
+      "name": "43 Best Soup Recipes for Every Season",
+      "image": "https://assets.bonappetit.com/photos/656f4af5e5b0764454c6acc5/master/pass/20231120-WEB-Chicken-Pot-Pie-Soup-6522%20copy2.jpg",
+      "recipe": false,
+      "tries": 1
+    },
+    {
       "key": "a5d3b921b1ec",
       "id": "explore-a5d3b921b1ec",
       "url": "https://www.recipetineats.com/merry-christmas-2026-recipetin/",
@@ -12,7 +109,7 @@
       "name": "Merry Christmas from team RecipeTin!",
       "image": "https://www.recipetineats.com/tachyon/2026/12/Merry-Christmas-RecipeTin-Team-2026-5.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "d2fba1cf7226",
