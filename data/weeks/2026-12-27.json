@@ -1,0 +1,108 @@
+{
+  "weekOf": "2026-12-27",
+  "title": "Week of December 27",
+  "meals": [
+    {
+      "id": "sausage-white-bean-soup",
+      "icon": "🥣",
+      "name": "Sausage White Bean Soup",
+      "meta": "~30 min · Stovetop",
+      "ings": [
+        "1 lb Italian sausage, crumbled",
+        "1 Tbsp olive oil",
+        "1 medium onion, diced",
+        "3 cloves garlic, minced",
+        "2 carrots, peeled and sliced",
+        "2 stalks celery, chopped",
+        "1 (15 oz) can white beans, drained",
+        "4 cups chicken broth",
+        "1 tsp dried thyme, 1 tsp dried rosemary",
+        "Salt and pepper, fresh parsley"
+      ],
+      "steps": [
+        "Cook sausage in oil over medium until browned, breaking apart. Remove and set aside.",
+        "Add onion, garlic, carrots, and celery to same pot. Cook until softened, 5–7 min.",
+        "Return sausage. Add beans, broth, thyme, rosemary, salt and pepper. Simmer covered 20–25 min.",
+        "Serve garnished with fresh parsley."
+      ],
+      "day": "Monday",
+      "note": "💡 Mash some of the white beans before adding for a creamier texture.",
+      "label": "Meal A",
+      "date": "12/28"
+    },
+    {
+      "id": "sweet-potato-taco-bowls",
+      "icon": "🌮",
+      "name": "Sweet Potato Taco Bowls",
+      "meta": "45 min · Sheet pan",
+      "ings": [
+        "2 large sweet potatoes, peeled and cubed",
+        "2 tablespoons olive oil",
+        "1 teaspoon ground cumin",
+        "1 teaspoon smoked paprika",
+        "½ teaspoon chili powder",
+        "Salt and pepper to taste",
+        "1 can (15 oz) black beans, drained and rinsed",
+        "1 cup cherry tomatoes, halved",
+        "½ red onion, finely diced",
+        "1 avocado, diced",
+        "1 cup corn kernels (fresh, frozen, or canned)",
+        "Juice of 1 lime",
+        "¼ cup chopped fresh cilantro",
+        "4 small flour or corn tortillas",
+        "¼ cup crumbled feta or cotija cheese (optional)",
+        "Salsa or hot sauce, for serving"
+      ],
+      "steps": [
+        "Preheat your oven to 400°F (200°C).",
+        "In a large bowl, toss the cubed sweet potatoes with olive oil, ground cumin, smoked paprika, chili powder, salt, and pepper until they are well coated.",
+        "Spread the sweet potatoes in an even layer on a baking sheet. Roast them in the preheated oven for 20-25 minutes, or until they are tender and lightly browned, stirring halfway through cooking.",
+        "While the sweet potatoes are roasting, prepare the other components. In a medium bowl, combine the black beans, cherry tomatoes, red onion, avocado, corn, lime juice, and cilantro. Mix gently to combine and add salt and pepper to taste.",
+        "Heat the tortillas in a dry skillet over medium heat for about 30 seconds on each side or until warm and pliable.",
+        "To assemble the taco bowls, start by placing a warm tortilla in a bowl or on a plate. Add a generous scoop of the roasted sweet potatoes followed by the black bean and vegetable mixture.",
+        "If using, sprinkle some crumbled cheese on top for added flavor.",
+        "Serve with your favorite salsa or hot sauce on the side."
+      ],
+      "day": "Tuesday",
+      "label": "Meal B",
+      "date": "12/29"
+    },
+    {
+      "id": "garlic-shrimp-scampi-linguine",
+      "icon": "🍝",
+      "name": "Garlic Shrimp Scampi Linguine",
+      "meta": "~30 min · Stovetop · Serves 4",
+      "ings": [
+        "1 lb large shrimp, peeled and deveined",
+        "8 oz linguine",
+        "4 Tbsp unsalted butter",
+        "2 Tbsp olive oil",
+        "6 cloves garlic, minced",
+        "½ cup dry white wine",
+        "Juice of 1 lemon",
+        "¼ cup reserved pasta water",
+        "¼ cup fresh parsley, chopped",
+        "Salt and black pepper",
+        "Red pepper flakes (optional, on the side for adults)",
+        "Grated Parmesan for serving"
+      ],
+      "steps": [
+        "Bring a large pot of salted water to boil. Cook linguine al dente per package. Reserve ¼ cup pasta water before draining.",
+        "Pat shrimp dry. Season with salt and pepper.",
+        "Heat 1 Tbsp butter and olive oil in a large skillet over medium-high. Add shrimp in a single layer — don't crowd. Cook 1–2 min per side until just pink. Remove and set aside.",
+        "Lower heat to medium. Add remaining butter and garlic. Cook 1 min until fragrant — don't let it brown.",
+        "Add white wine and lemon juice. Let simmer 2–3 min, scraping up any bits, until slightly reduced.",
+        "Add pasta and reserved pasta water. Toss to coat — the starchy water helps emulsify the sauce.",
+        "Return shrimp to the pan. Toss everything together. Add parsley, taste, adjust salt.",
+        "Serve immediately with Parmesan and red pepper flakes on the side for adults."
+      ],
+      "day": "Wednesday",
+      "note": "💡 The key is not overcooking the shrimp — pull them the moment they turn pink. They'll finish in the sauce.",
+      "label": "Meal C",
+      "date": "12/30"
+    }
+  ],
+  "groceries": [],
+  "subhead": "3 dinners",
+  "updatedAt": 1798097091052
+}
