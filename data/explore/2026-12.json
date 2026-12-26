@@ -2,6 +2,32 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "7aa64fae4901",
+      "id": "explore-7aa64fae4901",
+      "url": "https://www.skinnytaste.com/top-25-most-popular-skinnytaste-recipes-of-2026/",
+      "site": "Skinnytaste",
+      "sourceId": "skinnytaste",
+      "published": "2026-12-26T16:03:14.000Z",
+      "fetched": "2026-12-26T17:52:07.921Z",
+      "name": "Top 25 Most Popular Skinnytaste Recipes of 2026",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Skinnytaste-Top-25-Recipes-of-2026-600x1000.jpg",
+      "recipe": false,
+      "tries": 1
+    },
+    {
+      "key": "31554b286c60",
+      "id": "explore-31554b286c60",
+      "url": "https://www.budgetbytes.com/new-years-eve-recipes/",
+      "site": "Budget Bytes",
+      "sourceId": "budgetbytes",
+      "published": "2026-12-26T14:30:00.000Z",
+      "fetched": "2026-12-26T17:52:07.921Z",
+      "name": "19 Easy and Budget-Friendly New Year’s Eve Recipes",
+      "image": "https://www.budgetbytes.com/wp-content/uploads/2026/12/new-years-eve-Recipes-Featured.jpg",
+      "recipe": false,
+      "tries": 1
+    },
+    {
       "key": "33060cb0ded2",
       "id": "explore-33060cb0ded2",
       "url": "https://www.skinnytaste.com/7-day-high-protein-diet-meal-plan-60/",
@@ -12,7 +38,7 @@
       "name": "7 Day High Protein Diet Meal Plan",
       "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Week_574_Dec-28-Jan-3_High-Protein-600x750.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "e8c4b1e8856c",
