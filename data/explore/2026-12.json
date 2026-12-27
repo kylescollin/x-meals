@@ -2,6 +2,19 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "369759f4c9ee",
+      "id": "explore-369759f4c9ee",
+      "url": "https://www.themediterraneandish.com/healthy-air-fryer-recipes/",
+      "site": "The Mediterranean Dish",
+      "sourceId": "mediterraneandish",
+      "published": "2026-12-27T13:00:00.000Z",
+      "fetched": "2026-12-27T18:16:29.019Z",
+      "name": "9 Healthy Air Fryer Recipes for Easy Dinners",
+      "image": "https://www.themediterraneandish.com/wp-content/uploads/2025/08/TMD-Air-Fryer-Chicken-Thighs-Leads-04.jpg",
+      "recipe": false,
+      "tries": 1
+    },
+    {
       "key": "7aa64fae4901",
       "id": "explore-7aa64fae4901",
       "url": "https://www.skinnytaste.com/top-25-most-popular-skinnytaste-recipes-of-2026/",
@@ -12,7 +25,7 @@
       "name": "Top 25 Most Popular Skinnytaste Recipes of 2026",
       "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Skinnytaste-Top-25-Recipes-of-2026-600x1000.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "31554b286c60",
@@ -25,7 +38,7 @@
       "name": "19 Easy and Budget-Friendly New Year’s Eve Recipes",
       "image": "https://www.budgetbytes.com/wp-content/uploads/2026/12/new-years-eve-Recipes-Featured.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "33060cb0ded2",
@@ -38,7 +51,7 @@
       "name": "7 Day High Protein Diet Meal Plan",
       "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Week_574_Dec-28-Jan-3_High-Protein-600x750.jpg",
       "recipe": false,
-      "tries": 2
+      "tries": 3
     },
     {
       "key": "e8c4b1e8856c",
