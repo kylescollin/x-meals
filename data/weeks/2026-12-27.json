@@ -150,5 +150,608 @@
   "title": "Week of December 27",
   "updatedAt": 1798446166905,
   "weekOf": "2026-12-27",
-  "groceriesRequested": "2026-12-28T08:22:46.802Z"
+  "groceriesRequested": "2026-12-28T08:22:46.802Z",
+  "groceries": [
+    {
+      "icon": "🥦",
+      "label": "Produce",
+      "items": [
+        {
+          "name": "1 small yellow onion",
+          "detail": "chopped into the base",
+          "amazon": "small yellow onion",
+          "from": [
+            "white-chicken-chili"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "1 large yellow onion",
+          "detail": "diced into the base",
+          "amazon": "large yellow onion",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "1 small sweet onion",
+          "detail": "finely diced into the base",
+          "amazon": "small sweet onion",
+          "from": [
+            "corn-chowder"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "8 cloves garlic",
+          "detail": "2 minced for the chili · 3 minced for the stir fry · 3 diced for the chowder",
+          "amazon": "garlic bulb",
+          "from": [
+            "white-chicken-chili",
+            "chicken-ramen-stir-fry",
+            "corn-chowder"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals A+B+C"
+        },
+        {
+          "name": "3 cloves garlic (additional)",
+          "detail": "minced into the base",
+          "amazon": "garlic bulb",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "½ small lime",
+          "detail": "juiced into the chili",
+          "amazon": "fresh lime",
+          "from": [
+            "white-chicken-chili"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "Small bunch fresh cilantro",
+          "detail": "served as a topping",
+          "amazon": "fresh cilantro",
+          "from": [
+            "white-chicken-chili"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "2 avocados",
+          "detail": "served as a topping",
+          "amazon": "hass avocado",
+          "from": [
+            "white-chicken-chili"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "1 red bell pepper",
+          "detail": "thinly sliced into the stir fry",
+          "amazon": "red bell pepper",
+          "from": [
+            "chicken-ramen-stir-fry"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 green bell pepper",
+          "detail": "diced into the base",
+          "amazon": "green bell pepper",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "1 medium carrot",
+          "detail": "cut into matchsticks for the stir fry",
+          "amazon": "carrots",
+          "from": [
+            "chicken-ramen-stir-fry"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "2 cups broccoli florets",
+          "detail": "added to the stir fry",
+          "amazon": "broccoli florets",
+          "from": [
+            "chicken-ramen-stir-fry"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "5 green onions",
+          "detail": "3 sliced for the stir fry · 2 diced for the chowder",
+          "amazon": "green onions scallions",
+          "from": [
+            "chicken-ramen-stir-fry",
+            "corn-chowder"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals B+C"
+        },
+        {
+          "name": "3 green onions (additional)",
+          "detail": "sliced for garnish",
+          "amazon": "green onions scallions",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "4 stalks celery",
+          "detail": "2 finely diced into the chowder · 2 diced into the base",
+          "amazon": "celery",
+          "from": [
+            "corn-chowder",
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals C+D"
+        },
+        {
+          "name": "2 medium russet potatoes",
+          "detail": "cubed into the chowder",
+          "amazon": "russet potatoes",
+          "from": [
+            "corn-chowder"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "1 jalapeño",
+          "detail": "seeded and minced into the base",
+          "amazon": "fresh jalapeno pepper",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "1 bunch collard greens or kale",
+          "detail": "stems removed, chopped and stirred in near the end",
+          "amazon": "collard greens fresh",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        }
+      ]
+    },
+    {
+      "icon": "🥩",
+      "label": "Protein",
+      "items": [
+        {
+          "name": "2 heaping cups cooked shredded chicken",
+          "detail": "stirred in at the end",
+          "amazon": "rotisserie chicken",
+          "from": [
+            "white-chicken-chili"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "2 boneless skinless chicken breasts",
+          "detail": "cut into bite-sized pieces for the stir fry",
+          "amazon": "boneless skinless chicken breasts",
+          "from": [
+            "chicken-ramen-stir-fry"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "8 slices thick-cut bacon",
+          "detail": "4 slices diced and crisped for the chowder · 4 slices chopped and crisped for the peas",
+          "amazon": "thick cut bacon",
+          "from": [
+            "corn-chowder",
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals C+D"
+        },
+        {
+          "name": "12 oz smoked sausage (andouille or kielbasa)",
+          "detail": "sliced into half-moons and browned into the base",
+          "amazon": "andouille smoked sausage",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        }
+      ]
+    },
+    {
+      "icon": "🧈",
+      "label": "Dairy & Refrigerated",
+      "items": [
+        {
+          "name": "1 cup sour cream or Greek yogurt",
+          "detail": "stirred in off heat",
+          "amazon": "sour cream",
+          "from": [
+            "white-chicken-chili"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "2 Tbsp butter",
+          "detail": "added after bacon fat for the chowder base",
+          "amazon": "unsalted butter",
+          "from": [
+            "corn-chowder"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "1 cup heavy cream",
+          "detail": "stirred in after blending",
+          "amazon": "heavy whipping cream",
+          "from": [
+            "corn-chowder"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "1 cup shredded cheddar cheese",
+          "detail": "melted into the chowder",
+          "amazon": "shredded cheddar cheese",
+          "from": [
+            "corn-chowder"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        }
+      ]
+    },
+    {
+      "icon": "🫙",
+      "label": "Pantry & Canned",
+      "items": [
+        {
+          "name": "1 Tbsp olive oil",
+          "detail": "used to sauté the base",
+          "amazon": "olive oil",
+          "from": [
+            "white-chicken-chili"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "1½ Tbsp canola oil",
+          "detail": "used to cook the chicken and stir fry",
+          "amazon": "canola oil",
+          "from": [
+            "chicken-ramen-stir-fry"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "2 (4 oz) cans diced green chilies",
+          "detail": "stirred into the chili",
+          "amazon": "diced green chilies mild canned",
+          "from": [
+            "white-chicken-chili"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "2 (15 oz) cans great northern beans",
+          "detail": "drained, rinsed and added — one ladleful pureed for creaminess",
+          "amazon": "great northern beans canned",
+          "from": [
+            "white-chicken-chili"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "1 lb dried black-eyed peas",
+          "detail": "soaked if possible, then simmered as the main base",
+          "amazon": "dried black eyed peas",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "1 (14.5 oz) can diced tomatoes",
+          "detail": "added with juice into the pot",
+          "amazon": "diced tomatoes canned",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "13½ cups low-sodium chicken broth",
+          "detail": "2½ cups for the chili · ⅓ cup for the stir fry sauce · 5 cups for the chowder · 6 cups for the peas",
+          "amazon": "low sodium chicken broth",
+          "from": [
+            "white-chicken-chili",
+            "chicken-ramen-stir-fry",
+            "corn-chowder",
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        },
+        {
+          "name": "4 cups corn kernels (frozen)",
+          "detail": "1 cup added to the chili · 3 cups added to the chowder",
+          "amazon": "frozen corn kernels",
+          "from": [
+            "white-chicken-chili",
+            "corn-chowder"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals A+C"
+        },
+        {
+          "name": "9 oz dry ramen noodles (3 packets, flavor packets discarded)",
+          "detail": "cooked and tossed into the stir fry",
+          "amazon": "ramen noodles dry",
+          "from": [
+            "chicken-ramen-stir-fry"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "3 Tbsp hoisin sauce",
+          "detail": "whisked into the stir fry sauce",
+          "amazon": "hoisin sauce",
+          "from": [
+            "chicken-ramen-stir-fry"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "2 Tbsp soy sauce",
+          "detail": "whisked into the stir fry sauce",
+          "amazon": "soy sauce",
+          "from": [
+            "chicken-ramen-stir-fry"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1½ tsp rice wine vinegar",
+          "detail": "whisked into the stir fry sauce",
+          "amazon": "rice wine vinegar",
+          "from": [
+            "chicken-ramen-stir-fry"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "1 tsp sesame oil",
+          "detail": "whisked into the stir fry sauce",
+          "amazon": "toasted sesame oil",
+          "from": [
+            "chicken-ramen-stir-fry"
+          ],
+          "tagClass": "tag-cauliflower",
+          "tag": "Meal B"
+        },
+        {
+          "name": "¼ cup all-purpose flour",
+          "detail": "sprinkled in to thicken the chowder base",
+          "amazon": "all purpose flour",
+          "from": [
+            "corn-chowder"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "1 Tbsp honey",
+          "detail": "stirred into the chowder",
+          "amazon": "honey",
+          "from": [
+            "corn-chowder"
+          ],
+          "tagClass": "tag-pasta",
+          "tag": "Meal C"
+        },
+        {
+          "name": "Cooked white or brown rice",
+          "detail": "served as the base",
+          "amazon": "long grain white rice",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "Hot sauce",
+          "detail": "served alongside for topping",
+          "amazon": "louisiana hot sauce",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "Apple cider vinegar",
+          "detail": "splash served alongside at the table",
+          "amazon": "apple cider vinegar",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "Tortilla chips",
+          "detail": "served as a topping",
+          "amazon": "tortilla chips",
+          "from": [
+            "white-chicken-chili"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        }
+      ]
+    },
+    {
+      "icon": "🌿",
+      "label": "Spices",
+      "items": [
+        {
+          "name": "Ground cumin",
+          "detail": "1½ tsp stirred into the chili",
+          "from": [
+            "white-chicken-chili"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "Cayenne pepper",
+          "detail": "¼ tsp in the chili · pinch optional in the peas",
+          "from": [
+            "white-chicken-chili",
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals A+D"
+        },
+        {
+          "name": "Paprika",
+          "detail": "½ tsp in the chili",
+          "from": [
+            "white-chicken-chili"
+          ],
+          "tagClass": "tag-chili",
+          "tag": "Meal A"
+        },
+        {
+          "name": "Smoked paprika",
+          "detail": "1 tsp stirred into the spice blend",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "Dried oregano",
+          "detail": "½ tsp in the chili · ½ tsp in the peas",
+          "from": [
+            "white-chicken-chili",
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals A+D"
+        },
+        {
+          "name": "Dried thyme",
+          "detail": "¼ tsp in the chowder · 1 tsp in the peas",
+          "from": [
+            "corn-chowder",
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals C+D"
+        },
+        {
+          "name": "Chili powder",
+          "detail": "1 tsp stirred into the spice blend",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "Creole seasoning",
+          "detail": "1½ tsp stirred into the spice blend",
+          "from": [
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-d",
+          "tag": "Meal D"
+        },
+        {
+          "name": "Bay leaves",
+          "detail": "2 added to the chowder · 2 added to the peas",
+          "from": [
+            "corn-chowder",
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-shared",
+          "tag": "Meals C+D"
+        },
+        {
+          "name": "Salt & black pepper",
+          "detail": "seasoning throughout all four meals",
+          "from": [
+            "white-chicken-chili",
+            "chicken-ramen-stir-fry",
+            "corn-chowder",
+            "moms-new-years-black-eyed-peas"
+          ],
+          "tagClass": "tag-all",
+          "tag": "All meals"
+        }
+      ],
+      "note": "Check pantry before ordering — you likely have most of these."
+    }
+  ],
+  "groceriesFor": [
+    "white-chicken-chili",
+    "chicken-ramen-stir-fry",
+    "corn-chowder",
+    "moms-new-years-black-eyed-peas"
+  ],
+  "groceriesIngs": {
+    "white-chicken-chili": "1:2gbz3e4b9db",
+    "chicken-ramen-stir-fry": "1:jrom9tftyq",
+    "corn-chowder": "1:1bl41c7ld6g",
+    "moms-new-years-black-eyed-peas": "1:8ls8lfue7r"
+  },
+  "groceriesAt": "2026-12-28T08:23:56.133Z",
+  "groceriesServed": "2026-12-28T08:22:46.802Z"
 }
