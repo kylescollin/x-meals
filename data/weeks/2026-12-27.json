@@ -1,10 +1,10 @@
 {
   "meals": [
     {
-      "id": "moms-new-years-black-eyed-peas",
+      "date": "12/27",
+      "day": "Sunday",
       "icon": "🫘",
-      "name": "Mom's New Year's Black-Eyed Peas",
-      "meta": "1 hr 30 min · Stovetop · Serves 6",
+      "id": "moms-new-years-black-eyed-peas",
       "ings": [
         "1 lb dried black-eyed peas",
         "4 slices thick-cut bacon, chopped",
@@ -29,6 +29,10 @@
         "3 green onions, sliced",
         "Hot sauce and a splash of apple cider vinegar"
       ],
+      "label": "Meal A",
+      "meta": "1 hr 30 min · Stovetop · Serves 6",
+      "name": "Mom's New Year's Black-Eyed Peas",
+      "note": "💡 Mom's New Year's Day tradition — the peas stand for coins and the greens for paper money. Vegetarian: skip the bacon and sausage, start with 2 Tbsp olive oil, use vegetable broth, and the smoked paprika keeps it smoky.",
       "steps": [
         "Rinse the peas and pick out any stones. If you have time, soak them in cold water for 2–3 hours or overnight, then drain. Unsoaked works too — just add about 20 minutes to the simmer.",
         "In a large Dutch oven over medium heat, cook the bacon until crisp, 4–5 min. Add the sausage and brown it 3 min more. Lift both out with a slotted spoon and set aside, leaving about 2 Tbsp of fat in the pot.",
@@ -36,17 +40,13 @@
         "Add the peas, tomatoes with their juice, broth and bay leaves. Bring to a boil and skim off any foam, then reduce to a simmer, partly cover, and cook 45–60 min (closer to 40 if soaked), stirring now and then, until the peas are tender. Add a splash of water if it looks dry.",
         "Stir in the greens, bacon and sausage. Simmer uncovered 10–15 min until the greens are tender and the pot has thickened — somewhat creamy, not watery. Mash a few peas against the side of the pot to thicken it further.",
         "Remove the bay leaves. Season with salt and pepper at the end — the bacon, sausage and Creole seasoning are already salty. Serve over rice with green onions, hot sauce and a splash of vinegar."
-      ],
-      "day": "Sunday",
-      "note": "💡 Mom's New Year's Day tradition — the peas stand for coins and the greens for paper money. Vegetarian: skip the bacon and sausage, start with 2 Tbsp olive oil, use vegetable broth, and the smoked paprika keeps it smoky.",
-      "label": "Meal A",
-      "date": "12/27"
+      ]
     },
     {
-      "id": "white-chicken-chili",
+      "date": "12/28",
+      "day": "Monday",
       "icon": "🫕",
-      "name": "White Chicken Chili",
-      "meta": "45 min · Stovetop · Serves 5",
+      "id": "white-chicken-chili",
       "ings": [
         "1 Tbsp olive oil",
         "1 small yellow onion, chopped",
@@ -65,61 +65,22 @@
         "#Optional Toppings",
         "Cilantro, cheese, tortilla chips, avocado"
       ],
+      "label": "Meal B",
+      "meta": "45 min · Stovetop · Serves 5",
+      "name": "White Chicken Chili",
+      "note": "💡 For less spice: use 1 can green chilies, omit cayenne. Slow cooker: add raw chicken on low 5 hrs, shred, stir in sour cream at the end.",
       "steps": [
         "Sauté onion in oil over medium-high 3–5 min. Add garlic 30 sec.",
         "Add broth, green chilies, all spices, lime juice, salt and pepper.",
         "Drain and rinse beans. Puree a ladleful with broth for creaminess. Add all beans and corn. Simmer uncovered 15–30 min.",
         "Remove from heat. Stir in sour cream and chicken. Serve with toppings."
-      ],
-      "day": "Monday",
-      "note": "💡 For less spice: use 1 can green chilies, omit cayenne. Slow cooker: add raw chicken on low 5 hrs, shred, stir in sour cream at the end.",
-      "label": "Meal B",
-      "date": "12/28"
+      ]
     },
     {
-      "id": "black-bean-soup",
-      "icon": "🍲",
-      "name": "Black Bean Soup",
-      "meta": "33 min · Stovetop · Serves 6",
-      "ings": [
-        "2 tablespoons extra virgin olive oil, plus more to serve",
-        "1 large yellow onion, chopped",
-        "2 medium carrots, chopped",
-        "1 stalk celery, chopped",
-        "1 medium green bell pepper, chopped",
-        "1 medium red bell pepper, chopped",
-        "Kosher salt",
-        "Black pepper",
-        "4 garlic cloves, minced",
-        "2 ½ teaspoons ground cumin",
-        "½ teaspoon dried oregano",
-        "½ teaspoon cayenne pepper",
-        "4 (15-ounce) cans black beans, rinsed and drained (about 6 cups)",
-        "4 to 5 cups low-sodium vegetable broth",
-        "1 bay leaf",
-        "1 to 2 limes, plus more to serve",
-        "½ cup chopped fresh cilantro",
-        "1 to 2 avocados, sliced",
-        "Greek yogurt or sour cream",
-        "Fresh cilantro leaves",
-        "1 to 2 green onions trimmed and sliced (both white and green parts)"
-      ],
-      "steps": [
-        "Sauté the vegetables. Heat olive oil in a large Dutch oven over medium-high heat until it shimmers. Add the onion, carrots, celery, and both bell peppers. Season with a big pinch of kosher salt and black pepper. Cook, stirring regularly, until softened, about 5 to 7 minutes.",
-        "Bloom the aromatics. Add the garlic, cumin, oregano, and cayenne and cook, stirring,until fragrant, about 1 minute.",
-        "Simmer. Add the black beans, 4 cups broth, and the bay leaf. Bring to a boil, then lower the heat and simmer, partially covered, for 20 minutes, stirring occasionally.",
-        "Blend. Remove the bay leaf. Use an immersion blender to purée part of the soup, leaving plenty of whole beans. (Or blend 2 cups in a blender and stir it back in.) If it's too thick, add up to 1 more cup of broth.",
-        "Finish and serve. Stir in juice of 1 lime and the cilantro. Taste and adjust salt and pepper or add more lime juice if needed. Ladle into bowls, drizzle with olive oil, and serve with the toppings of your choice."
-      ],
-      "day": "Tuesday",
-      "label": "Meal C",
-      "date": "12/29"
-    },
-    {
-      "id": "chicken-ramen-stir-fry",
+      "date": "12/30",
+      "day": "Wednesday",
       "icon": "🍜",
-      "name": "Chicken Ramen Stir Fry",
-      "meta": "22 min · Stovetop · Serves 4",
+      "id": "chicken-ramen-stir-fry",
       "ings": [
         "9 ounces dry ramen noodles (flavor packets discarded (3 packets))",
         "⅓ cup chicken broth",
@@ -136,6 +97,9 @@
         "3 green onions (sliced)",
         "3 cloves garlic (minced)"
       ],
+      "label": "Meal C",
+      "meta": "22 min · Stovetop · Serves 4",
+      "name": "Chicken Ramen Stir Fry",
       "steps": [
         "Cook the ramen according to package directions, then drain and set aside.",
         "In a small bowl, whisk together broth, hoisin sauce, soy sauce, vinegar, and sesame oil, then set aside.",
@@ -144,16 +108,13 @@
         "Add garlic and green onion, and cook for 30 seconds to 1 minute until fragrant.",
         "Add cooked ramen and stir-fry sauce to the pan and toss well to combine. Cook for another minute until the noodles are heated through and the sauce thickens.",
         "Serve hot, garnished with sesame seeds and more sliced green onions."
-      ],
-      "day": "Wednesday",
-      "label": "Meal D",
-      "date": "12/30"
+      ]
     },
     {
-      "id": "vegetarian-quesadillas",
+      "date": "12/31",
+      "day": "Thursday",
       "icon": "🫓",
-      "name": "Vegetarian Quesadillas",
-      "meta": "25 min · Stovetop · Serves 4",
+      "id": "vegetarian-quesadillas",
       "ings": [
         "8 medium flour tortillas",
         "1 large sweet potato",
@@ -169,46 +130,55 @@
         "2 tsp olive oil, divided",
         "Cilantro, lime, salsa, sour cream to serve"
       ],
+      "label": "Meal D",
+      "meta": "25 min · Stovetop · Serves 4",
+      "name": "Vegetarian Quesadillas",
       "steps": [
         "Poke holes in sweet potato, drizzle with oil, wrap in paper towels, microwave 8 min until very tender.",
         "Dice peppers and jalapeño. Cook in pan until tender, 5–7 min. Add beans, corn, and taco seasoning. Cook 3 more min. Set aside.",
         "Butter one side of tortilla. Spread sweet potato on the other, mash ½ avocado over it, add veggie filling, sprinkle cheese.",
         "Cook butter-side down over medium heat until browned and cheese melts. Fold in half. Repeat. Slice and serve warm."
-      ],
-      "day": "Thursday",
-      "label": "Meal E",
-      "date": "12/31"
+      ]
     },
     {
-      "id": "pesto-chicken-tortellini-and-veggies",
-      "icon": "🌿",
-      "name": "Pesto Chicken Tortellini and Veggies",
-      "meta": "40 min · One Pan · Serves 4",
+      "id": "corn-chowder",
+      "icon": "🌽",
+      "name": "Corn Chowder",
+      "meta": "45 min · Stovetop · Serves 6",
       "ings": [
-        "2 Tbsp olive oil",
-        "1 lb boneless skinless chicken thighs, sliced into strips",
-        "Salt to taste",
-        "½ cup sun-dried tomatoes, drained and chopped, divided",
-        "1 lb asparagus, ends trimmed, cut in half",
-        "¼ cup basil pesto (or more)",
-        "1 cup cherry tomatoes, halved",
-        "1 cup refrigerated tortellini, uncooked"
+        "4 slices thick-cut bacon, diced",
+        "2 Tbsp butter",
+        "1 small sweet onion, finely diced",
+        "2 stalks celery, finely diced",
+        "3 cloves garlic, diced",
+        "1 tsp coarse salt, ½ tsp black pepper",
+        "¼ cup all-purpose flour",
+        "5 cups low-sodium chicken broth",
+        "2 medium russet potatoes, ½-inch cubes",
+        "3 cups corn kernels (frozen or fresh)",
+        "1 Tbsp honey",
+        "¼ tsp dried thyme",
+        "2 bay leaves",
+        "1 cup heavy cream",
+        "1 cup shredded cheddar cheese",
+        "2 scallions, diced"
       ],
       "steps": [
-        "Heat oil over medium. Cook seasoned chicken with ¼ cup sun-dried tomatoes 5–10 min until cooked through. Remove, leave oil in pan.",
-        "Add asparagus with remaining sun-dried tomatoes; cook 5–10 min until tender. Remove to serving plate.",
-        "Cook tortellini per package. Drain.",
-        "Return chicken to skillet with pesto. Stir to coat and warm, 1–2 min.",
-        "Add tortellini and cherry tomatoes. Stir to combine, add more pesto if desired. Plate alongside asparagus."
+        "Cook bacon in heavy pot over medium until crispy. Remove, leaving ~3 Tbsp fat in the pot.",
+        "Add butter; cook onion and celery ~5 min. Add garlic 30 sec. Season with salt and pepper.",
+        "Sprinkle flour; cook 1–2 min. Pour in broth with potato, corn, honey, thyme, bay leaves. Bring to boil, simmer until potatoes tender, 10–12 min.",
+        "Discard bay leaves. Add cream. Blend to desired consistency with immersion blender (leave some chunks).",
+        "Stir in cheese until melted. Add most of bacon. Garnish bowls with remaining bacon and scallions."
       ],
-      "day": "Saturday",
-      "label": "Meal F",
-      "date": "1/2"
+      "day": "Friday",
+      "note": "💡 Naturally not spicy, super kid-friendly. Leave a bit chunky — kids love the corn kernels. Leftovers freeze well.",
+      "label": "Meal E",
+      "date": "1/1"
     }
   ],
-  "subhead": "6 dinners",
+  "subhead": "5 dinners",
   "title": "Week of December 27",
-  "updatedAt": 1798429153132,
+  "updatedAt": 1798429518170,
   "weekOf": "2026-12-27",
   "groceries": []
 }
