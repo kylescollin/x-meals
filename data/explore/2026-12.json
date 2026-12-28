@@ -2,6 +2,96 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "d6247e0e8c68",
+      "id": "explore-d6247e0e8c68",
+      "url": "https://www.budgetbytes.com/5-minute-nacho-cheese-sauce/",
+      "site": "Budget Bytes",
+      "sourceId": "budgetbytes",
+      "published": "2026-12-28T14:30:00.000Z",
+      "fetched": "2026-12-28T23:03:43.538Z",
+      "name": "5 Minute Nacho Cheese Sauce",
+      "image": "https://www.budgetbytes.com/wp-content/uploads/2024/12/1-Five-Minute-Nacho-Cheese-Sauce-Front-Dip-Cropped.jpg",
+      "icon": "🧀",
+      "course": "side",
+      "tags": [
+        "Sauce",
+        "American"
+      ],
+      "meta": "5 min · Stovetop · Serves 6",
+      "ingredients": [
+        "2 Tbsp butter",
+        "2 Tbsp all-purpose flour $0.02*",
+        "1 cup whole milk 8 fl oz., $0.20**",
+        "6 oz. medium cheddar freshly shredded, (about 1.5 cups) $1.56***",
+        "¼ tsp salt",
+        "¼ tsp chili powder",
+        "Optional add-ins: garlic powder, onion powder, cumin, smoked paprika, cayenne, black pepper, dried oregano, jalapeno brine see notes"
+      ],
+      "steps": [
+        "Gather and prepare all ingredients.",
+        "Add the butter and flour to a small sauce pot over medium heat. Heat and whisk the butter and flour together until they become bubbly and foamy. Continue to cook and whisk the bubbly mixture for about 60 seconds.",
+        "Whisk the milk into the flour and butter mixture. Be patient and allow the milk to come to a simmer while whisking. When it reaches a simmer, the mixture will thicken. Once it’s thick enough to coat a spoon, turn off the heat.",
+        "Stir in the shredded cheddar, one handful at a time, until melted into the sauce. If needed, place the pot over a low flame to help the cheese melt. Do not overheat the cheese sauce.",
+        "Once all the cheese is melted into the sauce, stir in the salt and chili powder. Taste and adjust the seasoning as needed. If the sauce becomes too thick, simply whisk in an additional splash of milk. Serve fresh for the best consistency."
+      ],
+      "note": "",
+      "source": "https://www.budgetbytes.com/5-minute-nacho-cheese-sauce/",
+      "recipe": true
+    },
+    {
+      "key": "5f03a4d29895",
+      "id": "explore-5f03a4d29895",
+      "url": "https://www.wellplated.com/tater-tot-hot-dish/",
+      "site": "Well Plated",
+      "sourceId": "wellplated",
+      "published": "2026-12-28T11:05:00.000Z",
+      "fetched": "2026-12-28T23:03:43.538Z",
+      "name": "Tater Tot Hot Dish",
+      "image": "https://www.wellplated.com/wp-content/uploads/2026/12/Best-Tater-Tot-Hot-Dish.jpg",
+      "icon": "🍲",
+      "course": "dinner",
+      "tags": [
+        "Skillet Dinner",
+        "Asian"
+      ],
+      "meta": "1 hr 30 min · Sheet pan · Serves 8",
+      "ingredients": [
+        "1 tablespoon unsalted butter",
+        "2 pounds lean ground beef I used 90% lean",
+        "1 medium yellow onion chopped",
+        "½ teaspoon black pepper",
+        "1 tablespoon Worcestershire sauce",
+        "1 (1-ounce packet) dry onion soup mix",
+        "1 (12-ounce bag) frozen mixed vegetables, do not thaw",
+        "1 (32-ounce bag) frozen tater tots, do not thaw",
+        "4 tablespoons unsalted butter",
+        "½ cup all-purpose flour",
+        "2 cups low-sodium chicken broth",
+        "1 ½ cups milk",
+        "1 tablespoon soy sauce",
+        "½ teaspoon garlic powder",
+        "½ teaspoon onion powder",
+        "½ teaspoon dried thyme",
+        "¼ teaspoon kosher salt",
+        "¼ teaspoon black pepper",
+        "1 cup shredded sharp cheddar cheese"
+      ],
+      "steps": [
+        "Place a rack in the center of your oven and preheat to 400°F. Set a 9×13-inch baking dish on a rimmed baking sheet.",
+        "Cook the beef: Melt 1 tablespoon butter in a large skillet over medium-high heat. Add the ground beef, onion, and ½ teaspoon pepper. Brown, breaking the meat into small pieces, until no pink remains, 8 to 10 minutes.",
+        "Stir in the Worcestershire sauce and onion soup mix.",
+        "With a slotted spoon, transfer the beef to the baking dish. Scatter the frozen mixed vegetables over the top.",
+        "Make the sauce: Melt the 4 tablespoons butter in the same skillet over medium heat. Sprinkle the flour over the butter and whisk constantly for 1 minute. The mixture will smell nutty and look thick and pasty.",
+        "Pour in the chicken broth a little at a time, whisking to dissolve any lumps before you add the next pour. Whisk in the milk, soy sauce, garlic powder, onion powder, thyme, salt, and pepper. Bring to a simmer and cook, whisking often, until the sauce thickens to the consistency of a thick gravy, 3 to 5 minutes.",
+        "Pour the sauce evenly over the vegetables. Use the back of a spoon to spread it in an even layer, pressing down slightly.",
+        "Arrange the frozen tater tots in rows over the sauce in a single layer. You may not need the whole bag.",
+        "Cover the pan with foil. Bake for 45 minutes. Uncover, sprinkle with cheese (if using), and continue baking until the tots are deep golden brown and the hotdish is bubbling around the edges, 10 to 15 minutes more. Let rest a few minutes prior to serving."
+      ],
+      "note": "",
+      "source": "https://www.wellplated.com/tater-tot-hot-dish/",
+      "recipe": true
+    },
+    {
       "key": "369759f4c9ee",
       "id": "explore-369759f4c9ee",
       "url": "https://www.themediterraneandish.com/healthy-air-fryer-recipes/",
@@ -12,7 +102,7 @@
       "name": "9 Healthy Air Fryer Recipes for Easy Dinners",
       "image": "https://www.themediterraneandish.com/wp-content/uploads/2025/08/TMD-Air-Fryer-Chicken-Thighs-Leads-04.jpg",
       "recipe": false,
-      "tries": 1
+      "tries": 2
     },
     {
       "key": "7aa64fae4901",
@@ -25,7 +115,7 @@
       "name": "Top 25 Most Popular Skinnytaste Recipes of 2026",
       "image": "https://www.skinnytaste.com/wp-content/uploads/2026/12/Skinnytaste-Top-25-Recipes-of-2026-600x1000.jpg",
       "recipe": false,
-      "tries": 2
+      "tries": 3
     },
     {
       "key": "31554b286c60",
@@ -38,7 +128,7 @@
       "name": "19 Easy and Budget-Friendly New Year’s Eve Recipes",
       "image": "https://www.budgetbytes.com/wp-content/uploads/2026/12/new-years-eve-Recipes-Featured.jpg",
       "recipe": false,
-      "tries": 2
+      "tries": 3
     },
     {
       "key": "33060cb0ded2",
