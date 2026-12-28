@@ -104,36 +104,6 @@
       ]
     },
     {
-      "date": "12/31",
-      "day": "Thursday",
-      "icon": "🫓",
-      "id": "vegetarian-quesadillas",
-      "ings": [
-        "8 medium flour tortillas",
-        "1 large sweet potato",
-        "2 avocados",
-        "½ cup black beans, rinsed",
-        "¼ cup corn, rinsed",
-        "1 mini red pepper",
-        "1 mini orange pepper",
-        "1 tsp jalapeño, diced (optional)",
-        "1 Tbsp taco seasoning",
-        "1 cup cheddar or pepper jack cheese",
-        "1 Tbsp butter",
-        "2 tsp olive oil, divided",
-        "Cilantro, lime, salsa, sour cream to serve"
-      ],
-      "label": "Meal D",
-      "meta": "25 min · Stovetop · Serves 4",
-      "name": "Vegetarian Quesadillas",
-      "steps": [
-        "Poke holes in sweet potato, drizzle with oil, wrap in paper towels, microwave 8 min until very tender.",
-        "Dice peppers and jalapeño. Cook in pan until tender, 5–7 min. Add beans, corn, and taco seasoning. Cook 3 more min. Set aside.",
-        "Butter one side of tortilla. Spread sweet potato on the other, mash ½ avocado over it, add veggie filling, sprinkle cheese.",
-        "Cook butter-side down over medium heat until browned and cheese melts. Fold in half. Repeat. Slice and serve warm."
-      ]
-    },
-    {
       "date": "1/1",
       "day": "Friday",
       "icon": "🫘",
@@ -162,7 +132,7 @@
         "3 green onions, sliced",
         "Hot sauce and a splash of apple cider vinegar"
       ],
-      "label": "Meal E",
+      "label": "Meal D",
       "meta": "1 hr 30 min · Stovetop · Serves 6",
       "name": "Mom's New Year's Black-Eyed Peas",
       "note": "💡 Mom's New Year's Day tradition — the peas stand for coins and the greens for paper money. Vegetarian: skip the bacon and sausage, start with 2 Tbsp olive oil, use vegetable broth, and the smoked paprika keeps it smoky.",
@@ -176,9 +146,9 @@
       ]
     }
   ],
-  "subhead": "5 dinners",
+  "subhead": "4 dinners",
   "title": "Week of December 27",
-  "updatedAt": 1798431532236,
+  "updatedAt": 1798431585894,
   "weekOf": "2026-12-27",
   "groceries": []
 }
