@@ -2,6 +2,51 @@
   "month": "2026-12",
   "items": [
     {
+      "key": "f1eed3385302",
+      "id": "explore-f1eed3385302",
+      "url": "https://www.budgetbytes.com/instant-pot-congee-jook/",
+      "site": "Budget Bytes",
+      "sourceId": "budgetbytes",
+      "published": "2026-12-31T14:30:00.000Z",
+      "fetched": "2026-12-31T20:16:50.754Z",
+      "name": "Instant Pot Congee (Rice Porridge)",
+      "image": "https://www.budgetbytes.com/wp-content/uploads/2016/03/1-Instant-Pot-Congee-Overhead-Wide.jpg",
+      "icon": "🍚",
+      "course": "dinner",
+      "tags": [
+        "Rice",
+        "Asian"
+      ],
+      "meta": "1 hr 10 min · Instant Pot · Serves 6",
+      "ingredients": [
+        "1 cup uncooked jasmine rice $0.56*",
+        "2 garlic cloves",
+        "1-2 inches fresh ginger",
+        "3 shiitake mushrooms $1.20**",
+        "2 lbs. bone-in chicken pieces",
+        "7 cups water $0.00***",
+        "1½ tsp salt or to taste,",
+        "3 green onions sliced,",
+        "¼ bunch cilantro optional,",
+        "⅓ cup peanuts chopped,",
+        "1 Tbsp soy sauce",
+        "1 Tbsp toasted sesame oil"
+      ],
+      "steps": [
+        "Gather all of your ingredients.",
+        "Peel and slice the ginger, and crush the cloves of garlic. Slice the mushrooms into thin strips. Remove the skin from the chicken pieces.",
+        "Place the uncooked rice in the bottom of the Instant Pot and add the crushed garlic, sliced ginger, and sliced mushrooms on top. Lay the chicken pieces over the rice and aromatics. Finally, add seven cups of water.",
+        "Close and lock the lid of the Instant Pot. Turn the steam release valve to the “sealing” position. Press the “porridge” button to begin cooking (no need to adjust the time or pressure). After ten seconds the pot will begin to heat and build pressure. Once it reaches the required temperature and pressure, the display will begin to count down 20 minutes.",
+        "After 20 minutes, the pot will switch to the “keep warm” setting and begin to drop in pressure. Allow the pot to reduce in pressure naturally, without opening the steam release valve. When the float valve falls back to the down position, open the steam valve, and then open the lid.",
+        "Using tongs, carefully remove the chicken pieces and place them on a clean cutting board. Use two forks to shred the meat and remove the bones. Return the shredded meat to the pot.",
+        "Stir and taste the porridge, and add salt as needed (I added 1½ tsp). Only add enough salt to amplify the flavors, but leave room for the addition of soy sauce as a topping.",
+        "Ladle the congee into six bowls and drizzle a small amount of toasted sesame oil and soy sauce on top of each bowl. Sprinkle the sliced green onions, cilantro leaves, and chopped peanuts over top, then serve."
+      ],
+      "note": "",
+      "source": "https://www.budgetbytes.com/instant-pot-congee-jook/",
+      "recipe": true
+    },
+    {
       "key": "fd36f867de81",
       "id": "explore-fd36f867de81",
       "url": "https://www.themediterraneandish.com/melitzanosalata-recipe/",
